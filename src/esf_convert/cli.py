@@ -311,9 +311,13 @@ def parse_result_chapter(chapter: etree._Element) -> dict:
         'sector': '',
         'subsector': '',
         'amount': '',
+        'final_amount': '',
         'indicators': [],
         'activities': [],
-        'interim_update': '',
+        'comments_on_indicators': '',
+        'indicators_interim_update': '',
+        'indicators_final_report': '',
+        'activities_interim_update': '',
         'final_report': '',
     }
     
@@ -322,9 +326,15 @@ def parse_result_chapter(chapter: etree._Element) -> dict:
         ref = elem.get('ref', '')
         if ref == 'RT' and elem.text:
             result['title'] = clean_html_content(elem.text)
-        elif ref == 'RIr' and elem.text:  # Interim update on activities
-            result['interim_update'] = clean_html_content(elem.text)
-        elif ref == 'RFr' and elem.text:  # Final report
+        elif ref == 'RICo' and elem.text:
+            result['comments_on_indicators'] = clean_html_content(elem.text)
+        elif ref == 'RIIr' and elem.text:
+            result['indicators_interim_update'] = clean_html_content(elem.text)
+        elif ref == 'RIFr' and elem.text:
+            result['indicators_final_report'] = clean_html_content(elem.text)
+        elif ref == 'RIr' and elem.text:
+            result['activities_interim_update'] = clean_html_content(elem.text)
+        elif ref == 'RFr' and elem.text:
             result['final_report'] = clean_html_content(elem.text)
     
     # Find RESULT_TAB element (search all descendants)
@@ -352,6 +362,8 @@ def parse_result_chapter(chapter: etree._Element) -> dict:
                         result['subsector'] = clean_html_content(elem.text)
                     elif ref == 'RAm' and elem.text:
                         result['amount'] = format_number(elem.text)
+                    elif ref == 'RAmFr' and elem.text:
+                        result['final_amount'] = format_number(elem.text)
                     elif ref == 'RI':
                         result['indicators'] = parse_result_indicators(elem)
                     elif ref == 'RA':
@@ -376,6 +388,48 @@ def build_ref_to_label_mapping(root: etree._Element) -> tuple[dict, dict]:
                 if guideline_id:
                     ref_to_guideline[elem_ref] = guideline_id
     return ref_to_label, ref_to_guideline
+
+
+def has_numbered_section_label(label: str) -> bool:
+    """Return whether a label starts with an ESF section number."""
+    section_num, _ = extract_section_number(clean_html_content(label))
+    return bool(section_num)
+
+
+def is_template_element(elem: etree._Element, chapter: etree._Element) -> bool:
+    """Return whether an element belongs to an ESF template row/group."""
+    current = elem
+    while current is not None and current is not chapter:
+        if current.tag == 'tpl' or '{{' in current.get('uid', ''):
+            return True
+        current = current.getparent()
+    return False
+
+
+def iter_chapter_elements(
+    chapter: etree._Element,
+    labels: dict,
+    ref_to_label: dict,
+):
+    """Yield top-level fields plus numbered fields in concrete nested rows.
+
+    ESF stores ordinary fields directly under a chapter, but repeaters and
+    tables place their fields inside ``data/row/grp`` structures.  Numbered
+    nested fields are report sections in their own right and must not vanish
+    merely because their response is blank.  Template rows are excluded.
+    """
+    for elem in chapter.findall('element'):
+        yield elem
+
+        if elem.find('data') is None:
+            continue
+
+        for nested in elem.iterdescendants('element'):
+            if is_template_element(nested, chapter):
+                continue
+            label_id = ref_to_label.get(nested.get('ref', ''), '')
+            if has_numbered_section_label(labels.get(label_id, '')):
+                yield nested
 
 
 def parse_esf_xml(xml_source: Path | bytes) -> dict:
@@ -450,7 +504,7 @@ def parse_esf_xml(xml_source: Path | bytes) -> dict:
         if chapter_name == 'chapter7':
             outcome_indicators = parse_outcome_indicators(chapter)
         
-        for elem in chapter.findall('element'):
+        for elem in iter_chapter_elements(chapter, labels, ref_to_label):
             elem_ref = elem.get('ref', '')
             elem_content = elem.text
             
@@ -458,19 +512,29 @@ def parse_esf_xml(xml_source: Path | bytes) -> dict:
             if elem_ref in ('SOI', 'RESULT_TAB', 'RI', 'RA'):
                 continue
             
-            # Skip elements with nested data
-            if elem.find('data') is not None:
-                continue
-            
             if elem_content and '{{' in elem_content:
                 continue
-            
-            if not elem_content or elem_content.strip() in ('', '.', '-1'):
-                continue
-            
+
             label_id = ref_to_label.get(elem_ref, elem_ref)
             elem_label = labels.get(label_id, '')
-            cleaned_content = clean_html_content(elem_content)
+            is_numbered_section = has_numbered_section_label(elem_label)
+
+            # A numbered container is still a real report section even when
+            # its content lives in a nested table or its response is blank.
+            if elem.find('data') is not None:
+                if not is_numbered_section:
+                    continue
+                cleaned_content = ''
+            else:
+                cleaned_content = clean_html_content(elem_content or '')
+
+            # Heading fields use the value 1 as an internal visibility flag.
+            # Preserve their label, but do not print that implementation value.
+            if (
+                cleaned_content == '1'
+                and (elem_ref.lower().startswith('heading') or elem_ref.endswith('_HEAD'))
+            ):
+                cleaned_content = ''
 
             # Convert enumerated field values to their labels
             cleaned_content = convert_enum_value(elem_ref, cleaned_content)
@@ -479,7 +543,7 @@ def parse_esf_xml(xml_source: Path | bytes) -> dict:
             guideline_id = ref_to_guideline.get(elem_ref, '')
             guideline_text = clean_html_content(labels.get(guideline_id, '')) if guideline_id else ''
 
-            if cleaned_content:
+            if cleaned_content or is_numbered_section:
                 elements.append({
                     'ref': elem_ref,
                     'label': elem_label,
@@ -533,6 +597,11 @@ def generate_yaml_frontmatter(metadata: dict) -> str:
 def should_skip_element(label: str) -> bool:
     if not label:
         return False
+    # Validation text can contain phrases such as "please select", but so can
+    # legitimate numbered questions (for example section 5.3.3).  Numbered
+    # report sections must always survive this presentation-only filter.
+    if has_numbered_section_label(label):
+        return False
     skip_patterns = [
         'cannot be empty', 'please select', 'bytes limit',
         'click', 'please add', 'please specify',
@@ -583,8 +652,6 @@ def generate_markdown(data: dict) -> str:
 
             if should_skip_element(elem_label) or elem_ref == 'AT':
                 continue
-            if elem_ref.startswith('heading') and not elem_content:
-                continue
 
             elem_section, elem_title = extract_section_number(elem_label)
 
@@ -625,6 +692,9 @@ def generate_markdown(data: dict) -> str:
                     lines.append(f"**Target:** {ind['target']}")
                 if ind.get('progress'):
                     lines.append(f"**Progress:** {ind['progress']}")
+                lines.append(
+                    f"**Achieved Value:** {ind.get('achieved', '')}".rstrip()
+                )
                 lines.append("")
                 if ind.get('comments'):
                     lines.append(f"**Comments:** {ind['comments']}")
@@ -632,6 +702,13 @@ def generate_markdown(data: dict) -> str:
                 if ind.get('interim_update'):
                     lines.append(f"**Interim Update:** {ind['interim_update']}")
                     lines.append("")
+                lines.append(
+                    "**[FIN] Report on indicator, baseline, progress, "
+                    "target and achieved value:**"
+                )
+                if ind.get('final_report'):
+                    lines.append(ind['final_report'])
+                lines.append("")
 
         # Process results (section 7.3) - output after Chapter 7's content
         if chapter['name'] == 'chapter7' and data['results']:
@@ -648,6 +725,11 @@ def generate_markdown(data: dict) -> str:
                     lines.append(f"**Estimated Amount:** €{result['amount']}")
                 lines.append("")
 
+                lines.append(
+                    f"**[FIN] Final Total Amount:** {result.get('final_amount', '')}".rstrip()
+                )
+                lines.append("")
+
                 # Result indicators
                 if result['indicators']:
                     lines.append("##### Result Indicators")
@@ -658,15 +740,39 @@ def generate_markdown(data: dict) -> str:
                         lines.append("")
                         if ind.get('source'):
                             lines.append(f"- **Source:** {ind['source']}")
+                        lines.append(
+                            f"- **[FIN] Source:** {ind.get('source_final', '')}".rstrip()
+                        )
                         if ind.get('baseline'):
                             lines.append(f"- **Baseline:** {ind['baseline']}")
                         if ind.get('target'):
                             lines.append(f"- **Target:** {ind['target']}")
                         if ind.get('progress'):
                             lines.append(f"- **Progress:** {ind['progress']}")
+                        lines.append(
+                            f"- **Achieved Value:** {ind.get('achieved', '')}".rstrip()
+                        )
                         if ind.get('comments'):
                             lines.append(f"- **Comments:** {ind['comments']}")
                         lines.append("")
+
+                if result.get('comments_on_indicators'):
+                    lines.append("##### Comments on All Indicators")
+                    lines.append("")
+                    lines.append(result['comments_on_indicators'])
+                    lines.append("")
+
+                if result.get('indicators_interim_update'):
+                    lines.append("##### [INT] Update on All Indicators")
+                    lines.append("")
+                    lines.append(result['indicators_interim_update'])
+                    lines.append("")
+
+                lines.append("##### [FIN] Report on All Indicators")
+                lines.append("")
+                if result.get('indicators_final_report'):
+                    lines.append(result['indicators_final_report'])
+                    lines.append("")
 
                 # Activities
                 if result['activities']:
@@ -680,25 +786,23 @@ def generate_markdown(data: dict) -> str:
                             lines.append(act['detailed_description'])
                             lines.append("")
 
+                        lines.append("**[FIN] Report on the Activity:**")
+                        if act.get('final_report'):
+                            lines.append(act['final_report'])
+                        lines.append("")
+
                 # Interim update on activities
-                if result['interim_update']:
-                    lines.append("##### Interim Update on Activities")
+                if result.get('activities_interim_update'):
+                    lines.append("##### [INT] Update on All Activities")
                     lines.append("")
-                    lines.append(result['interim_update'])
+                    lines.append(result['activities_interim_update'])
                     lines.append("")
 
-            # Section 7.4 - Final Report on Results
-            has_final_reports = any(r.get('final_report') for r in data['results'])
-            if has_final_reports:
-                lines.append("### 7.4. Final Report on Results")
+                lines.append("##### [FIN] General Conclusions on This Result")
                 lines.append("")
-
-                for i, result in enumerate(data['results'], 1):
-                    if result.get('final_report'):
-                        lines.append(f"#### Result {i}: {result['title']}")
-                        lines.append("")
-                        lines.append(result['final_report'])
-                        lines.append("")
+                if result.get('final_report'):
+                    lines.append(result['final_report'])
+                    lines.append("")
 
     return '\n'.join(lines)
 
@@ -772,8 +876,6 @@ def generate_docx(data: dict, output_path: Path | None = None) -> bytes | None:
 
             if should_skip_element(elem_label) or elem_ref == 'AT':
                 continue
-            if elem_ref.startswith('heading') and not elem_content:
-                continue
 
             elem_section, elem_title = extract_section_number(elem_label)
 
@@ -823,6 +925,11 @@ def generate_docx(data: dict, output_path: Path | None = None) -> bytes | None:
                     p.add_run("Progress: ").bold = True
                     p.add_run(ind['progress'])
 
+                p = doc.add_paragraph()
+                p.add_run("Achieved Value: ").bold = True
+                if ind.get('achieved'):
+                    p.add_run(ind['achieved'])
+
                 if ind.get('comments'):
                     p = doc.add_paragraph()
                     p.add_run("Comments: ").bold = True
@@ -832,6 +939,14 @@ def generate_docx(data: dict, output_path: Path | None = None) -> bytes | None:
                     p = doc.add_paragraph()
                     p.add_run("Interim Update: ").bold = True
                     p.add_run(ind['interim_update'])
+
+                p = doc.add_paragraph()
+                p.add_run(
+                    "[FIN] Report on indicator, baseline, progress, "
+                    "target and achieved value: "
+                ).bold = True
+                if ind.get('final_report'):
+                    p.add_run(ind['final_report'])
 
         # Process results (section 7.3) - output after Chapter 7's content
         if chapter['name'] == 'chapter7' and data['results']:
@@ -850,6 +965,11 @@ def generate_docx(data: dict, output_path: Path | None = None) -> bytes | None:
                     p.add_run("Estimated Amount: ").bold = True
                     p.add_run(f"€{result['amount']}")
 
+                p = doc.add_paragraph()
+                p.add_run("[FIN] Final Total Amount: ").bold = True
+                if result.get('final_amount'):
+                    p.add_run(result['final_amount'])
+
                 # Result indicators
                 if result['indicators']:
                     doc.add_heading("Result Indicators", 4)
@@ -861,14 +981,34 @@ def generate_docx(data: dict, output_path: Path | None = None) -> bytes | None:
 
                         if ind.get('source'):
                             doc.add_paragraph(f"Source: {ind['source']}", style='List Bullet')
+                        p = doc.add_paragraph(style='List Bullet')
+                        p.add_run("[FIN] Source: ").bold = True
+                        if ind.get('source_final'):
+                            p.add_run(ind['source_final'])
                         if ind.get('baseline'):
                             doc.add_paragraph(f"Baseline: {ind['baseline']}", style='List Bullet')
                         if ind.get('target'):
                             doc.add_paragraph(f"Target: {ind['target']}", style='List Bullet')
                         if ind.get('progress'):
                             doc.add_paragraph(f"Progress: {ind['progress']}", style='List Bullet')
+                        p = doc.add_paragraph(style='List Bullet')
+                        p.add_run("Achieved Value: ").bold = True
+                        if ind.get('achieved'):
+                            p.add_run(ind['achieved'])
                         if ind.get('comments'):
                             doc.add_paragraph(f"Comments: {ind['comments']}", style='List Bullet')
+
+                if result.get('comments_on_indicators'):
+                    doc.add_heading("Comments on All Indicators", 4)
+                    doc.add_paragraph(result['comments_on_indicators'])
+
+                if result.get('indicators_interim_update'):
+                    doc.add_heading("[INT] Update on All Indicators", 4)
+                    doc.add_paragraph(result['indicators_interim_update'])
+
+                doc.add_heading("[FIN] Report on All Indicators", 4)
+                if result.get('indicators_final_report'):
+                    doc.add_paragraph(result['indicators_final_report'])
 
                 # Activities
                 if result['activities']:
@@ -882,20 +1022,19 @@ def generate_docx(data: dict, output_path: Path | None = None) -> bytes | None:
                         if act.get('detailed_description'):
                             doc.add_paragraph(act['detailed_description'])
 
+                        p = doc.add_paragraph()
+                        p.add_run("[FIN] Report on the Activity: ").bold = True
+                        if act.get('final_report'):
+                            p.add_run(act['final_report'])
+
                 # Interim update on activities
-                if result['interim_update']:
-                    doc.add_heading("Interim Update on Activities", 4)
-                    doc.add_paragraph(result['interim_update'])
+                if result.get('activities_interim_update'):
+                    doc.add_heading("[INT] Update on All Activities", 4)
+                    doc.add_paragraph(result['activities_interim_update'])
 
-            # Section 7.4 - Final Report on Results
-            has_final_reports = any(r.get('final_report') for r in data['results'])
-            if has_final_reports:
-                doc.add_heading("7.4. Final Report on Results", 2)
-
-                for i, result in enumerate(data['results'], 1):
-                    if result.get('final_report'):
-                        doc.add_heading(f"Result {i}: {result['title']}", 3)
-                        doc.add_paragraph(result['final_report'])
+                doc.add_heading("[FIN] General Conclusions on This Result", 4)
+                if result.get('final_report'):
+                    doc.add_paragraph(result['final_report'])
 
     if output_path:
         doc.save(str(output_path))

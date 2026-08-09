@@ -42,14 +42,15 @@ esf-convert form.xml -f md -o my-report
 ## Features
 
 - **Structured output** - Chapters, sections, and subsections with proper heading hierarchy
+- **Complete report structure** - Preserves numbered sections even when their response is blank, including final-report fields
 - **Field tips** - Form guidelines/tips displayed in italics below each field heading
 - **Enum labels** - Numeric values (0, 1, 2) converted to human-readable labels (No, Yes, Partially, etc.)
 - **Outcome indicators** - Section 7.2 indicators with definition, baseline, target, and progress values
 - **Results** - Section 7.3 results with indicators and activities
+- **Final-report details** - Achieved values, final sources and totals, indicator reports, activity reports, and result conclusions
 - **Metadata** - Reference numbers, dates, document type (YAML frontmatter in Markdown, table in DOCX)
 
 ## Development
 
 Requires Python 3.10+.
-
 
