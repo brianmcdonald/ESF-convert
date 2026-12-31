@@ -5,7 +5,13 @@ on:
     types: [published]
 
 jobs:
+  test:
+    uses: ./.github/workflows/tests.yml
+    permissions:
+      contents: read
+
   publish:
+    needs: test
     runs-on: ubuntu-latest
     environment: pypi
     permissions:

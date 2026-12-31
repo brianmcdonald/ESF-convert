@@ -38,6 +38,10 @@
             font-weight: 500;
             color: #333;
         }
+        label.checkbox {
+            margin-bottom: 0;
+            cursor: pointer;
+        }
         input[type="file"] {
             width: 100%;
             padding: 0.75rem;
@@ -142,6 +146,13 @@
                 <option value="docx">Word Document (.docx)</option>
                 <option value="md">Markdown (.md)</option>
             </select>
+        </div>
+
+        <div class="form-group" id="guidelinesGroup" hidden>
+            <label class="checkbox">
+                <input type="checkbox" id="guidelines" checked />
+                Include the form's tips and instructions
+            </label>
         </div>
 
         <button id="convertBtn" disabled>Convert</button>

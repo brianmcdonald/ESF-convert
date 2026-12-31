@@ -1,0 +1,3597 @@
+<?xml version='1.0' encoding='utf-8'?>
+<project version="1.1" export_date="20260101 09:00:00">
+ <config>
+  <labels>
+   <label ref="EMPTY_LABEL"></label>
+   <label ref="9975"><![CDATA[&nbsp;]]></label>
+   <label ref="10416"><![CDATA[€]]></label>
+   <label ref="10417"><![CDATA[%]]></label>
+   <label ref="11112"><![CDATA[1. General Information]]></label>
+   <label ref="11114"><![CDATA[1.1 Humanitarian organisation]]></label>
+   <label ref="11115"><![CDATA[1.2 Title of the action]]></label>
+   <label ref="11117"><![CDATA[Please ensure that the title reflects the action's purpose. (Bytes limit: 300)]]></label>
+   <label ref="11121"><![CDATA[3.1 Presence in the area]]></label>
+   <label ref="11122"><![CDATA[Describe your presence in the area (countries and/or sectors), for instance: number of years, type of intervention, type of structure, presence (either with an established office or through a local partner). (Bytes limit: 4000)<br/>]]></label>
+   <label ref="11124"><![CDATA[3.2 Synergies, links, complementarity with your other actions]]></label>
+   <label ref="11125"><![CDATA[Describe potential synergies, links, complementarities with your other initiatives, including non humanitarian projects. In your description, include non humanitarian project if relevant. Please explain the links and complementaries between actions and NOT to list projects. You are expected to reflect on lessons learned from previous projects.. (Bytes limit: 4000)]]></label>
+   <label ref="11130"><![CDATA[18. List of ECHO Pre-defined Annexes]]></label>
+   <label ref="11131"><![CDATA[17. Logframe]]></label>
+   <label ref="11133"><![CDATA[16. Conclusions and Lessons Learned]]></label>
+   <label ref="11135"><![CDATA[16.1 Comments at proposal stage]]></label>
+   <label ref="11136"><![CDATA[If needed, add comments you consider relevant for the analysis of the proposal and information which could not be inserted in other sections of the SF. Mention, if needed,  if information provided are sensitive or confidential. (Bytes limit: 4000)]]></label>
+   <label ref="11138"><![CDATA[16.2 [INT] Conclusions and lessons learned at interim report stage<br/>]]></label>
+   <label ref="11139"><![CDATA[If relevant, provide additional information on the action's state of play (info not covered by the other sections of  the Interim Report). Reflect on main lessons learnt at this stage, and those that could influence the design of potential future interventions (Bytes limit: 8000)]]></label>
+   <label ref="11148"><![CDATA[1.6 [MR] List of the modifications and their justifications]]></label>
+   <label ref="11149"><![CDATA[Indicate which chapters were modified and provide a justification for each modification. (Bytes limit: 4000)]]></label>
+   <label ref="11172"><![CDATA[1.3 Time frame of the action]]></label>
+   <label ref="11174"><![CDATA[Start date]]></label>
+   <label ref="11175"><![CDATA[Indicate the eligibility date of the expenditure (this date could preceed the action actual start date).]]></label>
+   <label ref="11179"><![CDATA[Duration of the action (in months)]]></label>
+   <label ref="11180"><![CDATA[Indicate, in months, the duration of the project from the expenses eligibility date to the end of the project implementation period. The expected duration of the Action may be mentioned in the HIP/TA or in the financing decision.]]></label>
+   <label ref="11189"><![CDATA[1.4 Executive summary of the action]]></label>
+   <label ref="11190"><![CDATA[Provide the executive summary of the action  (e.g., the main purpose of the project, the intervention logic, expected results, the objectives which the Action is aiming to reach), which could be used by ECHO for communication purpose. (Bytes limit: 2000)]]></label>
+   <label ref="11193"><![CDATA[1.4.1 [INT] Executive summary of the action]]></label>
+   <label ref="11194"><![CDATA[If necessary, update the executive summary with the changes in the Action since the submission of the proposal. Do not report on progress in this section.(Bytes limit: 2000)]]></label>
+   <label ref="11199"><![CDATA[1.5 HIP / Decision (if known)]]></label>
+   <label ref="11200"><![CDATA[Select HIP / Decision for which this action proposal is created.]]></label>
+   <label ref="11202"><![CDATA[15. Administrative Information]]></label>
+   <label ref="11204"><![CDATA[15.1 Name and title of legal representative signing the Agreement]]></label>
+   <label ref="11208"><![CDATA[15.2 Name, telephone, e-mail and title of the contact person(s)]]></label>
+   <label ref="11211"><![CDATA[Name]]></label>
+   <label ref="11216"><![CDATA[Office location]]></label>
+   <label ref="11223"><![CDATA[Phone]]></label>
+   <label ref="11225"><![CDATA[E-mail]]></label>
+   <label ref="11230"><![CDATA[14. Requests for Alternative Arrangements]]></label>
+   <label ref="11232"><![CDATA[14.2 Requests for specific derogation]]></label>
+   <label ref="11241"><![CDATA[14.3 Permanent derogations]]></label>
+   <label ref="11242"><![CDATA[If partner was granted a permanent derogation by ECHO, the text of this derogation will automatically appear in the Single Form. The permanent derogation can be waived by introducing specific derogation.]]></label>
+   <label ref="11244"><![CDATA[12. Visibility, Communication and Information Activities]]></label>
+   <label ref="11246"><![CDATA[12.1 Standard visibility]]></label>
+   <label ref="11247"><![CDATA[Standard visibility is a contractual obligation covering (A) the display of EU Humanitarian Aid visual identity and (B) the written and verbal acknowledgement of EU funding and partnership. DG ECHO makes available up to 1% of eligible cost with a maximum of 10,000 euros to cover  expenses related to these obligations. A report with photos, screenshots and links proving the fulfilment of this obligation (A and B) throughout the action cycle will have to be uploaded with the final report.]]></label>
+   <label ref="11249"><![CDATA[A. Compulsory display of EU Humanitarian Aid visual identity on (all points required):]]></label>
+   <label ref="11250"><![CDATA[To comply with ECHO visibility requirements, all activities described under this section A are compulsory and have to be implemented (evidences are required at Final Report stage). Failure to comply may impact negatively the assessment of the project or may result in the application of a penalty at the liquidation stage.]]></label>
+   <label ref="11252"><![CDATA[A1: Building signage (e.g. partner office buildings, health centers, distribution points) ]]></label>
+   <label ref="11254"><![CDATA[A2: Equipment (for e.g. vehicles, water tanks, containers)]]></label>
+   <label ref="11258"><![CDATA[Provide a justification if any of the above compulsory display of EU Humanitarian Aid visual identity items will be not implemented:]]></label>
+   <label ref="11259"><![CDATA[Justification should be provided in case if any of the 5 Compulsory Display of EU Humanitarian Aid visual will not be implemented. (Bytes limit: 3000)]]></label>
+   <label ref="11261"><![CDATA[B. External communication of EU funding and partnership through (select at least 5 points):]]></label>
+   <label ref="11262"><![CDATA[To comply with ECHO visibility requirements, minimum 5 activities among these described in this section B are compulsory and have to be implemented (evidences are required at Final Report stage). Failure to comply may impact negatively the assessment of the project or may result in the application of a penalty at the liquidation stage.]]></label>
+   <label ref="11264"><![CDATA[B1: Press releases, press conferences, other media outreach]]></label>
+   <label ref="11270"><![CDATA[B2: Videos]]></label>
+   <label ref="11273"><![CDATA[B3: Photos]]></label>
+   <label ref="11276"><![CDATA[B4: Human interest stories with visuals]]></label>
+   <label ref="11279"><![CDATA[B5: Social media posts]]></label>
+   <label ref="11282"><![CDATA[B6: Events]]></label>
+   <label ref="11285"><![CDATA[B7: Print materials (e.g. brochures, factsheets etc.)]]></label>
+   <label ref="11302"><![CDATA[Specify for each communication action: frequency, scope, timeline, channels to be used and number of people to be reached. If less than 5 options are selected, please justify:]]></label>
+   <label ref="11307"><![CDATA[Provide in few bullet points the key figures/elements to measure the impact of the communication campaign. In case less than 5 different types of communication media be used, please provide justification. (Bytes limit: 3000)]]></label>
+   <label ref="11309"><![CDATA[12.2 Do you foresee communication actions that go beyond standard obligations?]]></label>
+   <label ref="11310"><![CDATA[If foreseen budget for communication/visibility actions is bigger than 1% of total funding requested to ECHO, and/or is above 10.000 euros, a detailed communication plan has to be submitted to ECHO approval.]]></label>
+   <label ref="11311"><![CDATA[You are expected to upload to APPEL detailed communication plan, following this template:<br/><br/>- <a href='https://www.dgecho-partners-helpdesk.eu/reference-documents-visibility' target='_blank'>https://www.dgecho-partners-helpdesk.eu/reference-documents-visibility</a>]]></label>
+   <label ref="11313"><![CDATA[12.3 [INT] Update on the progress and on the challenges encountered]]></label>
+   <label ref="11314"><![CDATA[Provide an update on the difficulties in relation to sections above. (Bytes limit: 4000)]]></label>
+   <label ref="11318"><![CDATA[2. Project Data Overview by Country]]></label>
+   <label ref="11319"><![CDATA[4. Needs Assessment and Risks Analysis]]></label>
+   <label ref="11322"><![CDATA[4.1 Assessment dates and methodology]]></label>
+   <label ref="11323"><![CDATA[Provide details on the assessment dates and the methodology used: by whom, how,in which conditions. Explain if it was a joint  coordinated assessment / shared with other agencies? Did assessment used direct or indirect sources of information; was the information confirmed by a field visit. Explain if and how beneficiaries were directly involved. (Bytes limit: 4000)]]></label>
+   <label ref="11326"><![CDATA[4.2 Problem, needs and risk analysis]]></label>
+   <label ref="11327"><![CDATA[Describe the main problems, needs and risks identified by the needs assessment and risk analysis. Consider all kind of risks such as natural and man-made hazards, diseases/epidemics as well as climate change and environmental degradation. (Bytes limit: 8000) (Bytes limit: 8000)]]></label>
+   <label ref="11330"><![CDATA[4.3 Response analysis]]></label>
+   <label ref="11331"><![CDATA[Explain how the proposed response addresses the specific needs/risks identified. Include anticipatory responses to the risks identified if relevant and whether/how the minimum environmental requirements were addressed. Highlight response coherence with HIP priorities. (Bytes limit: 8000)]]></label>
+   <label ref="11334"><![CDATA[4.5 [INT] Update on needs assessment]]></label>
+   <label ref="11335"><![CDATA[If directly relevant for the action, provide information on assessment carried out after submission of the proposal. (Bytes limit: 4000)]]></label>
+   <label ref="11342"><![CDATA[&nbsp;]]></label>
+   <label ref="11345"><![CDATA[5. Beneficiaries]]></label>
+   <label ref="11346"><![CDATA[&nbsp;]]></label>
+   <label ref="11348"><![CDATA[5.1 Beneficiaries - identification criteria]]></label>
+   <label ref="11349"><![CDATA[Briefly explain the identification mechanisms and selection criteria. (Bytes limit: 4000)]]></label>
+   <label ref="11351"><![CDATA[5.2 Involvement of the beneficiaries in the design of / and in the action]]></label>
+   <label ref="11352"><![CDATA[Explain how all different groups of beneficiaries and affected populations have been and will be involved in the design, implementation and monitoring of the action.Provide a justification if certain groups of beneficiaries have not been involved. (Bytes limit: 4000)]]></label>
+   <label ref="11354"><![CDATA[5.4 [INT] Update on beneficiaries identification criteria and their involvement]]></label>
+   <label ref="11355"><![CDATA[Provide updated information on (1) beneficiaries targetting, (2) their involvement in the implementation and monitoring of the action, (3) difficulties encountered to involve them and proposed mitigation measures. Provide a justification if certain groups of beneficiaries have not been involved. (Bytes limit: 4000)]]></label>
+   <label ref="11360"><![CDATA[5.3 Does the proposed action provide a specific targeted response for groups or individuals with specific vulnerabilities?]]></label>
+   <label ref="11361"><![CDATA[Please select "Yes" only in case the action foresees specific activities specially designed (tailor-made) for groups or individuals with specific vulnerabilities. Do not refer to main-streaming activities.<br/>]]></label>
+   <label ref="11363"><![CDATA[5.3.2 Provide details on the targeted groups and on the specific responses tailored to their particular need.]]></label>
+   <label ref="11364"><![CDATA[Provide details on the targeted groups and elaborate on the the specific response, highlighting the differences vs. the standard response/activity. (Bytes limit: 4000)]]></label>
+   <label ref="11375"><![CDATA[6. Gender and Age Marker]]></label>
+   <label ref="11377"><![CDATA[6.1 Gender and Age]]></label>
+   <label ref="11379"><![CDATA[Refer to the "Gender and Age Marker Toolkit" and the Single Form Guidance. Marker criterion are only met, if ALL sub-criterion are sufficiently met. Information on the Marker should be included throughout different sections of the Single Form. If core information related to four Marker criteria is only included in the below section, but not in other sections of the Single Form, the criterion will not be considered sufficiently met by DG ECHO.]]></label>
+   <label ref="11381"><![CDATA[Is the marker applicable?]]></label>
+   <label ref="11383"><![CDATA[Q1: Does the proposal contain an adequate and brief gender and age analysis?]]></label>
+   <label ref="11386"><![CDATA[Q2: Is the assistance adapted to the specific needs and capacities of different gender and age groups?]]></label>
+   <label ref="11391"><![CDATA[Q3: Does the action prevent/mitigate negative effects?]]></label>
+   <label ref="11397"><![CDATA[Q4: Do relevant gender and age groups adequately participate in the design, implementation and evaluation of the action?]]></label>
+   <label ref="11400"><![CDATA[Initial mark]]></label>
+   <label ref="11403"><![CDATA[Provide additional information (e.g. why a criteria cannot be met). Core information should be detailled in the relevant sections of the SF. (Bytes limit: 2000)]]></label>
+   <label ref="11405"><![CDATA[6.2 Additional comments and challenges]]></label>
+   <label ref="11408"><![CDATA[Provide updated information on each of the criteria.<br/>NB: The "Mark" can not be updated at this stage. (Bytes limit: 2000)]]></label>
+   <label ref="11409"><![CDATA[6.3 [INT] Update on Gender and Age marker]]></label>
+   <label ref="11414"><![CDATA[8. Resilience Marker]]></label>
+   <label ref="11415"><![CDATA[8.1 Resilience]]></label>
+   <label ref="11417"><![CDATA[Refer to the Guideline on the Resillience Marker for guidance on the questions / responses to provide.]]></label>
+   <label ref="11419"><![CDATA[Q1: Do the proposed project activities adequately reflect an analysis of risks and vulnerabilities (including conflict, environment and climate risks)?]]></label>
+   <label ref="11422"><![CDATA[Q2: Does the project adopt a "do no harm and conflict sensitivity" approach, include specific measures to ensure that the identified risks and any environmental impacts of the project are addressed to the extent possible, and are not aggravated by the action? ]]></label>
+   <label ref="11425"><![CDATA[Q3: Does the project include measures to strengthen local preparedness capacities (of individuals and national or local institutions or organisations) to respond or adapt to identified risks?]]></label>
+   <label ref="11428"><![CDATA[Q4: Does the project contribute to long-term strategies to reduce humanitarian needs, underlying vulnerability and risks or identifies modalities to link up with ongoing development interventions (national or international stakeholders)?]]></label>
+   <label ref="11431"><![CDATA[Initial mark]]></label>
+   <label ref="11436"><![CDATA[If needed, provide information on relevant changes in any of the elements covered by the 4 questions above. (Bytes limit: 2000)]]></label>
+   <label ref="11437"><![CDATA[8.2 [INT] Update on Resilience marker]]></label>
+   <label ref="11449"><![CDATA[11. Field Coordination]]></label>
+   <label ref="11466"><![CDATA[11.1 Operational coordination with other humanitarian actors]]></label>
+   <label ref="11467"><![CDATA[Explain your participation in national and local humanitarian coordination fora relevant to the action, and your coordination with other humanitarian organisations.(Bytes limit: 4000)]]></label>
+   <label ref="11470"><![CDATA[11.2 Action listed in]]></label>
+   <label ref="11475"><![CDATA[Humanitarian Response Plan (HRP)]]></label>
+   <label ref="11477"><![CDATA[UN Flash Appeal]]></label>
+   <label ref="11479"><![CDATA[Red Cross / Red Crescent appeal]]></label>
+   <label ref="11481"><![CDATA[Other]]></label>
+   <label ref="11483"><![CDATA[If other, please specify]]></label>
+   <label ref="11484"><![CDATA[Mention in which other appeal the porject is listed in, indicate if the action contributes to a Regional response plans (RRPs), a Regional Refugees and Migrants response plan or Country response plan. (Bytes limit: 2000)]]></label>
+   <label ref="11489"><![CDATA[11.3 Coordination with national and local authorities]]></label>
+   <label ref="11490"><![CDATA[Explain your coordination with national and local authorities. Explain when this is not considered appropriate or relevant. When applicable and in line with the resilience strategy, explain how the Action informs and influences relevant government plans or strategies. (Bytes limit: 2000)]]></label>
+   <label ref="11493"><![CDATA[11.4 Coordination with development actors and programmes]]></label>
+   <label ref="11494"><![CDATA[Describe, when relevant, how the project complements on-going development actions or programmes, how synergies are enhanced and contradictions avoided. (Bytes limit 4000)]]></label>
+   <label ref="11497"><![CDATA[11.5 [INT] Update on field coordination]]></label>
+   <label ref="11498"><![CDATA[If necessary, provide an update on chapter 11, in particular in case difficulties in coordination aspects could have a significant impact on the implementation of the Action. (Bytes limit: 4000)]]></label>
+   <label ref="11503"><![CDATA[7.4 Results Context and Conditions]]></label>
+   <label ref="11505"><![CDATA[7.4 Preconditions]]></label>
+   <label ref="11506"><![CDATA[Provide a brief description ( bullet points) of the preconditions. This section will be shown on the logframe. (Bytes limit: 4000)]]></label>
+   <label ref="11511"><![CDATA[7.5 Assumptions and risks (including risk of fraudulent activities and environmental risk)]]></label>
+   <label ref="11516"><![CDATA[Provide a brief description of assumptions and risks, including those related to fraud, corruption, cash transfer, unintended negative effect of the action. Use bullet points. Consult the guidelines for more information. This section will be shown in the logframe. (Bytes limit: 4000)]]></label>
+   <label ref="11519"><![CDATA[7.6 Contingency measures taken to mitigate the risks described in the section 7.5]]></label>
+   <label ref="11520"><![CDATA[Provide a brief description (bullet points) of the measures envisaged to mitigate the risks identified in section 7.5. (Bytes limit: 4000)]]></label>
+   <label ref="11523"><![CDATA[7.7 [INT] Update on preconditions, assumptions and risks]]></label>
+   <label ref="11524"><![CDATA[If needed, provide the update on the sections 7.4 to 7.6. (Bytes limit: 4000)]]></label>
+   <label ref="11528"><![CDATA[7. Logic of the Intervention]]></label>
+   <label ref="11533"><![CDATA[7.1 Principal objective]]></label>
+   <label ref="11534"><![CDATA[Provide only one principal objective. It should explain the expected longer-term change/  impact of the Action. This section will be shown in the logframe. (Bytes limit: 1000)]]></label>
+   <label ref="11539"><![CDATA[7.1.2 Specific objective description]]></label>
+   <label ref="11540"><![CDATA[Specify only one specific objective referring to the expected  achievements of the action. Should be defined in terms of direct benefits for the target groups (outcome). This section will be shown in the logframe. (Bytes limit: 4000)]]></label>
+   <label ref="11547"><![CDATA[7.2 Indicators]]></label>
+   <label ref="11551"><![CDATA[Indicator]]></label>
+   <label ref="11553"><![CDATA[Select the most relevant Key Outcome Indicator(s) (KOIs) –focus on essential dimension- and/or, at last resort, define one appropriate custom indicator.<br/>]]></label>
+   <label ref="11556"><![CDATA[Source and method of data collection]]></label>
+   <label ref="11557"><![CDATA[Explain how the indicator value was collected, calculated and its source of verification. For pre-defined indicators, adjust the suggested text to match the actual sources and methods of data collection used. (Bytes limit: 2000)]]></label>
+   <label ref="11559"><![CDATA[Baseline]]></label>
+   <label ref="11561"><![CDATA[Provide the baseline value at the beginning of the action. Use the correct unit (% or absolute numbers) as defined in the indicator. (Bytes limit: 40)]]></label>
+   <label ref="11564"><![CDATA[Indicate the target value to be reached by the end of the action. Make sure to use the correct unit (% or absolute numbers) as defined in the indicator. If the target value equals the baseline, it should be explained. (Bytes limit: 40)]]></label>
+   <label ref="11565"><![CDATA[Target value]]></label>
+   <label ref="11568"><![CDATA[Progress value]]></label>
+   <label ref="11569"><![CDATA[Indicate the progress value at interim report stage. Use the correct unit (% or absolute numbers) as defined in the indicator. (Bytes limit: 40)]]></label>
+   <label ref="11572"><![CDATA[Achieved value]]></label>
+   <label ref="11573"><![CDATA[Indicate the value that was achieved at the end of the project. Make sure to use the correct unit (% or absolute numbers) as defined by the indicator. (Bytes limit: 40)]]></label>
+   <label ref="11580"><![CDATA[Comments on the indicator, baseline and target value]]></label>
+   <label ref="11584"><![CDATA[[INT] Update on indicator, baseline, progress and target value]]></label>
+   <label ref="11585"><![CDATA[Provide additional comments if necessary. For example, if necessary, mention difficulties in collecting the data. Provide an update on the progress made towards the achievement of the Specific objective.(Bytes limit: 4000)<br/>]]></label>
+   <label ref="11588"><![CDATA[[FIN] Report on indicator, baseline, progress, target and achieved value]]></label>
+   <label ref="11589"><![CDATA[Report on the level of achievement of the specific objective. Explain why targets have not been achieved or surpassed. If necessary, mention difficulties in collecting the data. (Bytes limit: 4000)]]></label>
+   <label ref="11595"><![CDATA[Describe the monitoring mechanisms in place to control the progresses and achievements (type of monitoring, frequency, tools, staff profiles) including on the project's environmental dimension. DG ECHO requires specific information on monitoring. Consult the relevant policy guidelines and the HIPs. (Bytes limit: 4000)<br/>]]></label>
+   <label ref="11597"><![CDATA[9.2 Monitoring of the action]]></label>
+   <label ref="11599"><![CDATA[Describe the complaint mechanism put in place: process and tools, including  beneficiaries' access, treatment of and response to the complain. (Bytes limit: 4000)]]></label>
+   <label ref="11601"><![CDATA[9.1 Complaint mechanism]]></label>
+   <label ref="11603"><![CDATA[9.4 Which of the following evaluations will be undertaken and charged to the action?]]></label>
+   <label ref="11608"><![CDATA[9.3 Is this action remotely managed?]]></label>
+   <label ref="11620"><![CDATA[Internal evaluation of the action's results]]></label>
+   <label ref="11624"><![CDATA[External evaluation of the action's results]]></label>
+   <label ref="11628"><![CDATA[External audit]]></label>
+   <label ref="11632"><![CDATA[9.4.1 Further details on each evaluation / justification for external audit]]></label>
+   <label ref="11633"><![CDATA[Provide information on each evaluation /audit.For external evaluation, justification and terms of reference have to be pre-approved by ECHO. Evaluation should be mentioned in the work plan. Consult the guidelines for details on eligibility criteria for evaluation/audit. (Bytes limit: 4000)]]></label>
+   <label ref="11635"><![CDATA[When relevant, upload to APPEL the annex with additional documents on audits, evaluations, studies carried out and charged to the action (at the latest with the Final Report).]]></label>
+   <label ref="11640"><![CDATA[9.5 Studies carried out in relation to the action (if relevant)]]></label>
+   <label ref="11644"><![CDATA[9.5.1 Explain in few words the content of these studies]]></label>
+   <label ref="11645"><![CDATA[Explain the purpose, main objectives, methodology, coverage, etc. (Bytes limit: 4000)]]></label>
+   <label ref="11648"><![CDATA[9.6 [INT] Update on monitoring and evaluations (including complaint mechanism)]]></label>
+   <label ref="11657"><![CDATA[7.3 Results]]></label>
+   <label ref="11657"><![CDATA[7.3 Results]]></label>
+   <label ref="11712"><![CDATA[[MR] In case of MR following a suspension, duration could be expressed in days (max 31)]]></label>
+   <label ref="11713"><![CDATA[18.1 Mandatory and optional annexes to be uploaded to APPEL]]></label>
+   <label ref="11717"><![CDATA[10. Implementation]]></label>
+   <label ref="11719"><![CDATA[10.1 Human resources and management capacities]]></label>
+   <label ref="11720"><![CDATA[Explain the HR set-up (including the management/supervision structure), and how it will contribute to the success of the action. For projects where technical expertise is required, specify. (Bytes limit: 4000)]]></label>
+   <label ref="11723"><![CDATA[10.1.1 [INT] Update on human resources and management capacities]]></label>
+   <label ref="11724"><![CDATA[Update in case of major change or difficulties faced (with a potential impact on the project implementation). (Bytes limit: 2000)]]></label>
+   <label ref="11729"><![CDATA[10.2 Do you intend to deploy EU Aid Volunteers in the framework of this action?]]></label>
+   <label ref="11730"><![CDATA[If your organisation participates in the EU Aid Volunteer initiative, indicate if you will deploy them for this project.  Consult the guidelines for more details on the topic.]]></label>
+   <label ref="11758"><![CDATA[10.5 Work Plan]]></label>
+   <label ref="11759"><![CDATA[You are expected to upload to APPEL the work plan of the action.]]></label>
+   <label ref="11761"><![CDATA[10.6 Are there any other participants in the action?]]></label>
+   <label ref="11769"><![CDATA[10.6.1 Partners / Implementing partners ]]></label>
+   <label ref="11773"><![CDATA[Type]]></label>
+   <label ref="11777"><![CDATA[Name]]></label>
+   <label ref="11781"><![CDATA[Name]]></label>
+   <label ref="11782"><![CDATA[Provide the name of the implementing partner. (Bytes limit: 1000)]]></label>
+   <label ref="11785"><![CDATA[Estimated amount of EC budget allocated]]></label>
+   <label ref="11786"><![CDATA[Provide an estimated amount of the budget that will be allocated to this partner, without indirect costs, including both goods and services directly transferred to beneficiaries AND the associated costs to implement by your partner.]]></label>
+   <label ref="11789"><![CDATA[[FIN] Final amount of EC budget allocated]]></label>
+   <label ref="11790"><![CDATA[Provide final amount of the budget allocated to this partner, without indirect costs, including both goods and services directly transferred to beneficiaries AND the associated costs to implement by your partner.]]></label>
+   <label ref="11796"><![CDATA[5.3.1 If yes, please select up to 4 relevant groups/vulnerabilities]]></label>
+   <label ref="11797"><![CDATA[Select only groups that will benefit  from specific targeted (tailor made) activities designed according to their specific vulnerabilities.  Do not refer to main-streaming activities. See guidelines for complete definition of groups. <br/>- Persons with disabilities: this include those with long-term physical, mental, intellectual or sensory impairments;<br/>- Minorities / Marginalised diversity groups: this may include e.g groups often structurally discriminated or socially excluded due to social identity;<br/>- Other: other group that will benefit  from specific targeted responses  based on their particular vulnerability.<br/>]]></label>
+   <label ref="11799"><![CDATA[Address]]></label>
+   <label ref="11800"><![CDATA[Provide the address of implementing partner, if known. (Bytes limit: 1000)]]></label>
+   <label ref="11803"><![CDATA[Status]]></label>
+   <label ref="11807"><![CDATA[If other status, please specify]]></label>
+   <label ref="11815"><![CDATA[Coordination, supervision and controls]]></label>
+   <label ref="11819"><![CDATA[Added value, role and main tasks]]></label>
+   <label ref="11835"><![CDATA[[FIN] Report on this participant in the action]]></label>
+   <label ref="11838"><![CDATA[[INT] Update on this participant in the action]]></label>
+   <label ref="11860"><![CDATA[10.8 [INT] Update on the other participants in the action]]></label>
+   <label ref="11867"><![CDATA[Result title]]></label>
+   <label ref="11868"><![CDATA[In drafting the title of the result, take into account that changes in results trigger the MR. (Bytes limit: 400)]]></label>
+   <label ref="11875"><![CDATA[Sector / Amount]]></label>
+   <label ref="11877"><![CDATA[Sector]]></label>
+   <label ref="11881"><![CDATA[Subsectors]]></label>
+   <label ref="11882"><![CDATA[Select one or all relevant sub-sectors. The category "Other" should only be used in exceptional cases fully justified in the comment field.]]></label>
+   <label ref="11885"><![CDATA[Estimated total amount]]></label>
+   <label ref="11886"><![CDATA[Mention the estimated total costs of the Result (in line with figures provided in the budget). Costs should reflect the entire action and not only ECHO contribution. Single result may cover several countries.]]></label>
+   <label ref="11890"><![CDATA[[FIN] Final total amount]]></label>
+   <label ref="11891"><![CDATA[Mention the actual total amount spent (in line with figures provided in the budget). Costs should reflect the entire action cost and not only ECHO contribution. Single result may cover several countries.]]></label>
+   <label ref="11895"><![CDATA[Indicators]]></label>
+   <label ref="11901"><![CDATA[Type / Subsector]]></label>
+   <label ref="11902"><![CDATA[Select "compulsory" KRIs<b>*</b> and <b>all</b> relevant "standard" KRIs. If the listed KRIs don't encompass an <b>essential</b> aspect of the project, create a "custom indicator" to reflect this <b>different dimension</b> not covered by KRIs. The number of "custom indicators" should be as limited as possible. "Custom" indicator paraphrasing or covering similar aspect as a "standard KRI" will not be accepted at the time of the project analysis by DG ECHO.]]></label>
+   <label ref="11904"><![CDATA[Indicator]]></label>
+   <label ref="11910"><![CDATA[[FIN] General conclusions on this result]]></label>
+   <label ref="11911"><![CDATA[Report on the final achievement of the result, including the potential main challenges encountered. Explain any major variation versus expected/planned achievement for this  result. (Bytes limit: 8000)]]></label>
+   <label ref="11913"><![CDATA[Definition]]></label>
+   <label ref="11914"><![CDATA[(only for custom indicators) Define the indicator. Be specific about what is going to be measured and focus on the main OUTPUTS, i.e. products and services delivered to the beneficiaries. (Bytes limit: 2000)]]></label>
+   <label ref="11916"><![CDATA[Source and method of data collection]]></label>
+   <label ref="11918"><![CDATA[Explain how the indicator value was collected or calculated  and its the source of verification. For pre-defined indicators, adjust the suggested text to match the actual sources and methods of data collection used. (Bytes limit: 2000)]]></label>
+   <label ref="11922"><![CDATA[Justify allocation of over 60.000,00 euros to implementing partner by referring to one of these cases: (a) only a limited number of non-profit NGOs have the capacity, skills or expertise; (b) only a limited number of non-profit NGOs are established in the country of operation or in the region(s) where the action takes place; (c) in (con)federation/family/network of organisation context, the partner would rely on its other members as this set-up would ensure geographical coverage while minimising costs and avoiding duplications. <br/>(Bytes limit: 2000)]]></label>
+   <label ref="11925"><![CDATA[Justify amount exceeding 60.000,00 euros (please, see the guidelines for the justification)]]></label>
+   <label ref="11929"><![CDATA[[FIN] Justify amount exceeding 60.000,00 euros (please, see the guidelines for the justification)]]></label>
+   <label ref="11930"><![CDATA[Justify allocation of over 60.000,00 euros to implementing partner by referring to one of these cases (a) only a limited number of non-profit NGOs have the capacity, skills or expertise; (b) only a limited number of non-profit NGOs are established in the country of operation or in the region(s) where the action takes place; (c) in (con)federation/family/network of organisation context, the partner would rely on its other members as this set-up would ensure  geographical coverage while minimising costs and avoiding duplications.<br/>(Bytes limit: 2000)]]></label>
+   <label ref="11934"><![CDATA[Update information on the source of verification and how the value was collected or calculated. (Bytes limit: 2000)]]></label>
+   <label ref="11936"><![CDATA[[FIN] Source and method of data collection]]></label>
+   <label ref="11939"><![CDATA[Baseline]]></label>
+   <label ref="11940"><![CDATA[Provide the baseline value for the action. Baseline is compulsory. In exceptional cases, would the baseline not be available at  proposal stage, it should be provided asap.]]></label>
+   <label ref="11943"><![CDATA[Target value]]></label>
+   <label ref="11944"><![CDATA[Indicate the target value to be reached by the end of the action. Use the correct unit (% or absolute numbers) as defined by the indicator.]]></label>
+   <label ref="11947"><![CDATA[Progress value]]></label>
+   <label ref="11948"><![CDATA[Indicate the progress value at interim report stage. Use the correct unit (% or absolute numbers) as defined by the indicator.]]></label>
+   <label ref="11951"><![CDATA[Achieved value]]></label>
+   <label ref="11952"><![CDATA[Indicate the value achieved at the end of the project. Use the correct unit (% or absolute numbers) as defined by the indicator.]]></label>
+   <label ref="11955"><![CDATA[Comments on the indicator, baseline and target value]]></label>
+   <label ref="11956"><![CDATA[If necessary, provide additional information on this indicator. If target value equals baseline, it should be explained.  If necessary, mention expected difficulties in collecting the data and how they would be dealt with. (Bytes limit: 1000)]]></label>
+   <label ref="11958"><![CDATA[[INT] Update on all the indicators for this result]]></label>
+   <label ref="11959"><![CDATA[If necessary, provide an update on the indicators for this result. For example, highlight any relevant issues which could not be covered by the indicators but which are important to understand the achievement of results (e.g. qualitative achievements which cannot be adequately captured in a quantitative indicator). (Bytes limit: 4000)]]></label>
+   <label ref="11961"><![CDATA[[FIN] Report on all the indicators for this result]]></label>
+   <label ref="11962"><![CDATA[Provide final comments on the indicators' achievement for this result. Explain why targets have not been achieved or surpassed.   If relevant, mention how difficulties in collecting data were overcome and  issues not covered by the indicators but important to understand the achievement of results (e.g. qualitative achievements not adequately captured in a quantitative indicator). (Bytes limit: 4000)]]></label>
+   <label ref="11964"><![CDATA[Activities (max 10 per result) ]]></label>
+   <label ref="11970"><![CDATA[Short description (for the logframe)]]></label>
+   <label ref="11971"><![CDATA[Mention and describe only key activities. Info will be included in the LogFrame. (Bytes limit: 400)]]></label>
+   <label ref="11974"><![CDATA[Detailed description (if needed)]]></label>
+   <label ref="11975"><![CDATA[If needed, provide additional information on the activity. Include the specific info requested by DG ECHO for some activities or sectors (e.g cash and vouchers). Consult the relevant policy guidelines. (Bytes limit: 4000)]]></label>
+   <label ref="11977"><![CDATA[[FIN] Report on the activity]]></label>
+   <label ref="11978"><![CDATA[Provide final update on this activity's implementation. If relevant, explain  challenges and measures  taken to mitigate these. (Bytes limit: 2000)]]></label>
+   <label ref="11980"><![CDATA[[INT] Update on all the activities for this result]]></label>
+   <label ref="11981"><![CDATA[Provide a general state of play of all activities of the result, including in particular major changes on the planned activities. (Bytes limit: 8000)]]></label>
+   <label ref="11983"><![CDATA[Total direct eligible costs]]></label>
+   <label ref="11984"><![CDATA[% of indirect costs (max 7%)]]></label>
+   <label ref="11985"><![CDATA[Amount of indirect costs (cut after 2nd decimal)]]></label>
+   <label ref="11986"><![CDATA[Total costs]]></label>
+   <label ref="11987"><![CDATA[Initial budget ]]></label>
+   <label ref="11988"><![CDATA[Revised budget]]></label>
+   <label ref="11989"><![CDATA[Interim report incurred costs]]></label>
+   <label ref="11990"><![CDATA[Final report incurred costs]]></label>
+   <label ref="11991"><![CDATA[[RCI] Final update]]></label>
+   <label ref="11993"><![CDATA[13. Financial Overview of the Action]]></label>
+   <label ref="11995"><![CDATA[13.1 Estimated costs]]></label>
+   <label ref="11996"><![CDATA[The amounts provided in this section should be in line with the figures provided in the budget. Provide only the total amount of direct costs and the % of indirect costs. The rest will be automatically calculated.]]></label>
+   <label ref="12006"><![CDATA[Please consider <strong>direct costs</strong> as the implementation costs, <strong>indirect costs</strong> as the remuneration costs.]]></label>
+   <label ref="12006"><![CDATA[Please consider <strong>direct costs</strong> as the implementation costs, <strong>indirect costs</strong> as the remuneration costs.]]></label>
+   <label ref="12009"><![CDATA[13.2 Percentage of direct eligible costs allocated to the support costs]]></label>
+   <label ref="12010"><![CDATA[Indicate in this box the % value of direct eligible costs allocated to support costs for this action. The % provided in this section should be in line with the figures provided in the budget (line: % Support costs versus Total direct costs).]]></label>
+   <label ref="12016"><![CDATA[13.5 You are expected to upload to APPEL the annex with financial statement and detailed budget.]]></label>
+   <label ref="12048"><![CDATA[% of support costs]]></label>
+   <label ref="12049"><![CDATA[Initial budget]]></label>
+   <label ref="12050"><![CDATA[Revised budget]]></label>
+   <label ref="12051"><![CDATA[Interim report incurred costs]]></label>
+   <label ref="12052"><![CDATA[Final report incurred costs]]></label>
+   <label ref="12053"><![CDATA[&nbsp;]]></label>
+   <label ref="12070"><![CDATA[13.3 Funding of action]]></label>
+   <label ref="12071"><![CDATA[Indicate the amount requested to ECHO and the other sources of funding (if applicable). Any change in the % of ECHO contribution versus the total funding,  triggers an amendment request with sound justifications. See guidelines for more information.]]></label>
+   <label ref="12120"><![CDATA[13.4 Justification for 100% funding]]></label>
+   <label ref="12121"><![CDATA[Provide sound justification if 100% funding is requested to ECHO. See guidelines. (Bytes limit: 2000)]]></label>
+   <label ref="12124"><![CDATA[13.6 Contribution in kind]]></label>
+   <label ref="12125"><![CDATA[Explain here whether the action includes contributions in kind and how they contribute to its success. They cannot be included in the financial statements nor be used as co-financing. (Bytes limit: 2000)]]></label>
+   <label ref="12127"><![CDATA[13.7 Financial contributions by other donors]]></label>
+   <label ref="12128"><![CDATA[Provide information on other donors, and explain, when applicable, what will be the fall-back position in case of rejection of funding request(s) by other donors. In particular, explain if  this could lead to a requests for more funding to ECHO or to a reduction of the volume of activities. (Bytes limit: 2000)]]></label>
+   <label ref="12130"><![CDATA[13.8 VAT exemption granted (including to the implementing partners)?]]></label>
+   <label ref="12133"><![CDATA[13.8.1 Details on VAT exemption (mandatory if the answer is "No" or "Do not know yet")]]></label>
+   <label ref="12134"><![CDATA[If VAT is charged, or if exemption not granted yet, explain what actions were or will be taken towards the national authorities to obtain the VAT exemption. (Bytes limit: 2000)]]></label>
+   <label ref="12146"><![CDATA[When relevant, upload to APPEL a copy of the most relevant assessment report.]]></label>
+   <label ref="12147"><![CDATA[<strong>Attention:</strong> <span style='font-weight:500;'>If you reply "Yes - fully" or "Yes - partially" to the above question, you are expected to fill in upload to APPEL the "Remote Management Questionnaire" and "Quarterly Reports". See the embedded guidelines for more instructions.</span>]]></label>
+   <label ref="12149"><![CDATA[13.10 Do you intend to involve and charge HQ staff costs to project?]]></label>
+   <label ref="12152"><![CDATA[13.10.1 Details on HQ staff costs to be charged to project]]></label>
+   <label ref="12153"><![CDATA[Explain which HQ staff costs will be charged to the project and justify it. As a general rule, HQ staff costs are not eligible. For exceptions (specific staff profile/added value, role, period of time), refer to the guidelines. (Bytes limit: 2000)]]></label>
+   <label ref="12199"><![CDATA[This chapter lists all ECHO pre-defined annexes to be uploaded to APPEL at this action stage. Some of them are mandatory (marked with exclamation sign), some other optional (mandatory depending on choices made in the Single Form or depending on some other external conditions).<br><br>If you fail to upload mandatory annexes at this stage, you might be requested by ECHO to submit them at later stage via the 'new version' functionality.]]></label>
+   <label ref="12199"><![CDATA[This chapter lists all ECHO pre-defined annexes to be uploaded to APPEL at this action stage. Some of them are mandatory (marked with exclamation sign), some other optional (mandatory depending on choices made in the Single Form or depending on some other external conditions).<br><br>If you fail to upload mandatory annexes at this stage, you might be requested by ECHO to submit them at later stage via the 'new version' functionality.]]></label>
+   <label ref="12212"><![CDATA[9. Monitoring and Evaluation]]></label>
+   <label ref="12216"><![CDATA[4.4 Have you assessed this project as entailing data protection risks?]]></label>
+   <label ref="12219"><![CDATA[4.4.1 Details of risk mitigation measures, including details of any planned Data Protection Impact Assessment (DPIA)]]></label>
+   <label ref="12220"><![CDATA[Should you determine that there may be data protection risks inherent in the project, you may describe here any risk mitigation measures that you will put in place. This may include details of any Data Protection Impact Assessment (DPIA) that is foreseen. (Bytes limit: 4000)]]></label>
+   <label ref="12226"><![CDATA[2.1 Geographical information]]></label>
+   <label ref="12228"><![CDATA[2.1.1 Country name (or "Group" - if more than 10 countries or "Global - if global action)]]></label>
+   <label ref="12229"><![CDATA[Select a country typing its 4 first letters.</br></br>For projects targetting more than 10 countries - encode "Group of Countries" as a keyword.</br></br>For worldwide actions (worldwide coverage e.g. global response to Covid-19) - encode "Global action" as a keyword.</br></br>NB: For "Global actions" detailed numerical data in this chapter (amounts, beneficiaries, sectors) have to be encoded globally at project level and not at individual country level.<br/>]]></label>
+   <label ref="12231"><![CDATA[2.1.2 Group of countries (min 11)]]></label>
+   <label ref="12232"><![CDATA[To be used only when more than 10 countries of implementation. Please indicate the names of all the countries belonging to a group by typing 4 first letters.]]></label>
+   <label ref="12236"><![CDATA[2.1.3 Name of the "Group of countries"]]></label>
+   <label ref="12237"><![CDATA[Give a short, meaningful name to your group of countries. Examples: Horn of Africa, Great Lakes, Balkans, MENA or WANA countries. (Bytes limit: 100) ]]></label>
+   <label ref="12240"><![CDATA[2.1.4 Details]]></label>
+   <label ref="12241"><![CDATA[Provide further geographical details for actions in a "Group of countries" and for "Global actions". For "Global actions" explain precisely what world areas are targeted by your action. You may upload to APPEL maps as annexes (Bytes limit: 2000)]]></label>
+   <label ref="12243"><![CDATA[2.2 Places of intervention (optional for actions in a group of countries and for global actions)]]></label>
+   <label ref="12256"><![CDATA[Name of the place of intervention (or name of country in case of actions in "Group of countries")]]></label>
+   <label ref="12258"><![CDATA[Name the place of intervention. This name will be used later in this chapter in section 2.4.2 to link sectors with the places of intervention.<br/>If you used "Group of countries" under 2.1.1, create here an entry for each country to link them later with sectors. (Bytes limit: 100)]]></label>
+   <label ref="12261"><![CDATA[Upper administrative level (province)]]></label>
+   <label ref="12262"><![CDATA[Provide name of the administrative region per place of intervention. Indicate first the "upper administrative level " such as  "province". (Bytes limit: 400)]]></label>
+   <label ref="12265"><![CDATA[Indicator]]></label>
+   <label ref="12267"><![CDATA[Activity]]></label>
+   <label ref="12269"><![CDATA[Lowest administrative level (district)]]></label>
+   <label ref="12270"><![CDATA[Please provide the "lowest administrative level" equivalent to "district". Use 'N/A' if administrative region cannot be determined. (Bytes limit: 400)]]></label>
+   <label ref="12272"><![CDATA[Type]]></label>
+   <label ref="12276"><![CDATA[2.3 Information on beneficiaries<br/><br/>Please enter in the fields below only the estimated number of DIRECT beneficiaries.<br/>A direct beneficiary is a unique individual directly benefitting from an action financed by DG ECHO.]]></label>
+   <label ref="12278"><![CDATA[2.3.1 Number of unique beneficiaries]]></label>
+   <label ref="12283"><![CDATA[Female]]></label>
+   <label ref="12284"><![CDATA[Male]]></label>
+   <label ref="12285"><![CDATA[Total]]></label>
+   <label ref="12287"><![CDATA[2.3.2 Number of unique beneficiaries by age and gender  (data per gender compulsory at IR/FR stage)]]></label>
+   <label ref="12292"><![CDATA[0 - 59 months]]></label>
+   <label ref="12293"><![CDATA[5 - 17 years]]></label>
+   <label ref="12294"><![CDATA[18 - 49 years]]></label>
+   <label ref="12295"><![CDATA[50 years and more]]></label>
+   <label ref="12296"><![CDATA[Female]]></label>
+   <label ref="12297"><![CDATA[Male]]></label>
+   <label ref="12299"><![CDATA[2.3.3 Number of unique beneficiaries with disabilities (included in 2.3.1)(data per gender compulsory at IR/FR stage)]]></label>
+   <label ref="12304"><![CDATA[Female]]></label>
+   <label ref="12305"><![CDATA[Male]]></label>
+   <label ref="12310"><![CDATA[2.3.5 Number of organisations directly targeted and benefiting from the action]]></label>
+   <label ref="12316"><![CDATA[Local]]></label>
+   <label ref="12317"><![CDATA[International]]></label>
+   <label ref="12318"><![CDATA[2.3.4 Number of unique beneficiaries by profile]]></label>
+   <label ref="12324"><![CDATA[Local population]]></label>
+   <label ref="12325"><![CDATA[Internally displaced]]></label>
+   <label ref="12326"><![CDATA[Refugees / asylum seekers]]></label>
+   <label ref="12327"><![CDATA[Other persons on the move]]></label>
+   <label ref="12328"><![CDATA[Returnees]]></label>
+   <label ref="12329"><![CDATA[In camp or camp like]]></label>
+   <label ref="12331"><![CDATA[2.4 Sectoral information]]></label>
+   <label ref="12333"><![CDATA[Provide the number of UNIQUE beneficiaries at country level. This should be an 'individual' beneficiary benefiting from at least one component of the action (not households). Avoid double-counting: if the same beneficiary benefits from several interventions, count them only once. Estimates figures are acceptable in RQ/MR; actual numbers to be used in IR/FR.<br/><br/>For actions in 'Group of countries' and for 'Global actions' provide the requested information on beneficiaries for the whole action (all countries), following the method described above.]]></label>
+   <label ref="12335"><![CDATA[For sections 2.3.2 and 2.3.3 Provide the number of UNIQUE beneficiaries at country level. This should be an 'individual' beneficiary benefiting from at least one component of the action (not households). Avoid double-counting: if the same beneficiary benefits from several interventions, count them only once.<br/><br/>Total figures are always compulsory; splits per gender are compulsory at IR/FR. Estimates figures are acceptable in RQ/MR; actual numbers to be used in IR/FR.<br/><br/>NB: For 2.3.3. : The Use of the Washington Group Short Set of Questions is strongly encouraged to define the people with disabilities (PwD)]]></label>
+   <label ref="12336"><![CDATA["Other persons on the move" refers to persons having crossed international borders but who have not lodged an asylum claim or been granted refugee status. The "returnee" subcategory applies both to "refugees returnees" and 'IDPs returnees".  Estimates are acceptable in RQ/MR; actual numbers to be used in IR/FR.<br><br>Attention: aggregated number of local population beneficiaries, internally displaced beneficiaries, refugees, and other persons on the move needs to be equal to total number of beneficiaries in a given country.</br></br>Number of returnees as well as number of beneficiaries in camps needs to be lower or equal to total number of beneficiaries in a given country.<br/>]]></label>
+   <label ref="12348"><![CDATA[2.4.11 Number of unique beneficiaries (in protection sector) - data needed at IR/FR stage]]></label>
+   <label ref="12351"><![CDATA[Provide the number of unique beneficiaries. Avoid double-counting: if the same beneficiaries benefit from several interventions within the same sector, they should be counted only once. Estimates are acceptable in RQ/MR; actual numbers to be used in IR/FR.<br><br>Attention: the number of children in protection sector cannot exceed the total number of beneficiaries in this sector.]]></label>
+   <label ref="12357"><![CDATA[0 - 17 years old children]]></label>
+   <label ref="12359"><![CDATA[2.4.10 Number of unique beneficiaries (in nutrition sector) - data needed at IR/FR stage]]></label>
+   <label ref="12365"><![CDATA[0 - 59 months]]></label>
+   <label ref="12366"><![CDATA[Children with Severe Acute Malnutrition]]></label>
+   <label ref="12367"><![CDATA[Persons with Global Acute Malnutrition]]></label>
+   <label ref="12368"><![CDATA[Pregnant and lactating women]]></label>
+   <label ref="12369"><![CDATA[Provide the number of unique beneficiaries. Avoid double-counting: if the same beneficiaries benefit from several interventions within the same sector ,they should be counted only once. Estimates are acceptable in RQ/MR; actual numbers to be used in IR/FR. <br><br>Attention: the number of children (0 - 59 months old), number of children with Severe Acute Malnutrition, and number persons with Global Acute Malnutrition in nutrition sector cannot exceed the total number of beneficiaries in this sector.</br></br>Number of pregnant and lactating women in nutrition sector cannot exceed the total number of women in this sector.]]></label>
+   <label ref="12370"><![CDATA[2.4.9 Number of unique beneficiaries (in health sector) - data needed at IR/FR stage]]></label>
+   <label ref="12376"><![CDATA[0 - 59 months]]></label>
+   <label ref="12377"><![CDATA[5 - 17 years]]></label>
+   <label ref="12378"><![CDATA[18 - 49 years]]></label>
+   <label ref="12379"><![CDATA[50 years and more]]></label>
+   <label ref="12380"><![CDATA[Pregnant and lactating women]]></label>
+   <label ref="12381"><![CDATA[Provide the number of unique beneficiaries. Avoid double-counting: if the same beneficiaries benefit from several interventions within the same sector, they should be counted only once. Estimates are acceptable in RQ/MR; actual numbers to be used in IR/FR.<br><br>Attention: aggregated number of beneficiaries for all age categories in health sector cannot exceed the total number of beneficiaries in this sector.</br></br>Number of pregnant and lactating women in health sector cannot exceed the total number of women in this sector.]]></label>
+   <label ref="12382"><![CDATA[2.4.8 Number of unique beneficiaries by sex and by education level (in education in emergencies sector) - data needed at IR/FR stage]]></label>
+   <label ref="12388"><![CDATA[Primary education]]></label>
+   <label ref="12389"><![CDATA[Lower secondary education]]></label>
+   <label ref="12390"><![CDATA[Upper secondary education]]></label>
+   <label ref="12391"><![CDATA[Female]]></label>
+   <label ref="12393"><![CDATA[Provide the number of unique beneficiaries. Avoid double-counting: if the same beneficiaries benefit from several interventions within the same sector, they should be counted only once. Estimates are acceptable in RQ/MR; actual numbers to be used in IR/FR.<br><br>Attention: aggregated number of female/male beneficiaries for all education levels cannot exceed respectively the number of female/male beneficiaries for the sector of education in emergencies.]]></label>
+   <label ref="12394"><![CDATA[2.4.5 Transfer modalities (in this sector)]]></label>
+   <label ref="12400"><![CDATA[In cash]]></label>
+   <label ref="12401"><![CDATA[In vouchers]]></label>
+   <label ref="12402"><![CDATA[In kind]]></label>
+   <label ref="12403"><![CDATA[Non-allocated amount]]></label>
+   <label ref="12404"><![CDATA[Female]]></label>
+   <label ref="12405"><![CDATA[Amount]]></label>
+   <label ref="12407"><![CDATA[Provide the amounts by transfer modality for this sector. The "Non-allocated amount" is automatically calculated.<br><br>Attention: aggregated amount of money allocated to all transfer modalities in a specific sector cannot exceed total amount of money for that sector.</br></br>Whenever some budget is allocated to specific transfer modality (cash, vouchers, in kind) the number of beneficiaries of that transfer modality cannot be equal to 0. Consequently when there are some beneficiaries of specific transfer modality there needs to be some budget allocated to that transfer modality.</br></br>Number of beneficiaries for any of the transfer modalities cannot exceed the total number of beneficiaries in given sector. <br/>]]></label>
+   <label ref="12408"><![CDATA[Unique beneficiaries]]></label>
+   <label ref="12410"><![CDATA[2.4.4 Number of unique beneficiaries (in this sector) (data per gender compulsory at IR/FR stage)]]></label>
+   <label ref="12416"><![CDATA[Male]]></label>
+   <label ref="12417"><![CDATA[Total]]></label>
+   <label ref="12418"><![CDATA[Provide the total number of 'individuals' (not households) benefiting from at least one component of the action in that sector. Avoid double-counting: if the same beneficiary benefits from several interventions within that sector of intervention, count them only once. Total figure is always compulsory; splits per gender are compulsory at IR/FR. Estimates are acceptable at RQ/MR. Actual number to be used at FR stage.]]></label>
+   <label ref="12419"><![CDATA[2.4.7 Total cost transfer ratio (for sector or multi-purpose cash with transfers in cash above 1 million euro)]]></label>
+   <label ref="12421"><![CDATA[For sectors with cash transfers above 1 Mio € provide the Total Cash Transfer Ratio (TCTR), which equals:<br/>Net amount of cash transfer/ total eligible costs (direct + indirect) including A and B components.<br/>Include the component "C" only if it is NOT  outsourced.]]></label>
+   <label ref="12440"><![CDATA[2.4.3 Total amount (for this sector)]]></label>
+   <label ref="12446"><![CDATA[Mention the total overall cost for this sector (not limited to ECHO contribution).<br><br>Attention: aggregated amounts for all sectors within all the countries cannot exceed the amount of total costs defined in chapter 13 for respective action stage.]]></label>
+   <label ref="12447"><![CDATA[Sectors (max 10 per country) ]]></label>
+   <label ref="12454"><![CDATA[2.4.1 Sector]]></label>
+   <label ref="12456"><![CDATA[For action in less than 10 countries - select the relevant sector(s) of intervention for the respective country mentioned in 2.1.1. For actions in "Group of countries" and for "Global Action" - select the relevant sector(s) of intervention for the whole action in all countries.<br><br>Attention: the sectors selected in chapter 2 needs to match with sectors used in the result section in chapter 7.3.]]></label>
+   <label ref="12458"><![CDATA[2.4.2 Places for intervention (optional for actions in a group of countries and for global actions)]]></label>
+   <label ref="12460"><![CDATA[For each sector indicate one or more places of intervention defined in 2.2. You may skip this section for "Global actions".]]></label>
+   <label ref="12508"><![CDATA[2.5 Eventual comments]]></label>
+   <label ref="12509"><![CDATA[If relevant, provide information for instance on the calculation used to determine the number of individuals versus households or any other relevant information. (Bytes limit: 4000)]]></label>
+   <label ref="12587"><![CDATA[ ]]></label>
+   <label ref="12588"><![CDATA[Male]]></label>
+   <label ref="12590"><![CDATA[Provide details]]></label>
+   <label ref="12597"><![CDATA[Provide details]]></label>
+   <label ref="12601"><![CDATA[Provide details]]></label>
+   <label ref="12605"><![CDATA[Provide details]]></label>
+   <label ref="12630"><![CDATA[10.3 Logistics]]></label>
+   <label ref="12632"><![CDATA[Include, inter alia, information on:<br/>- specific procurement arrangements, e.g. use of common or pooled services; if applicable, use of Humanitarian Procurement Centre;<br/>- information related to the procurement of the main/essential equipment and goods, including its environmental dimension.<br/>(Bytes limit: 4000)]]></label>
+   <label ref="12633"><![CDATA[10.3.2  Please describe shortly the approaches you are using. If used, please also provide details on the Humanitarian Procurement Centre]]></label>
+   <label ref="12636"><![CDATA[10.3.1 Are you overseeing your entire supply chain? Please answer "No" if you are relying on other entities to do this either fully or partially (e.g. Humanitarian Procurement Centre, Global Logistics Cluster, through joint procurement initiatives etc.)?]]></label>
+   <label ref="12638"><![CDATA[If relevant, provide update on the supply chain. (Bytes limit: 4000)]]></label>
+   <label ref="12639"><![CDATA[10.3.3 [INT] Update on supply chain]]></label>
+   <label ref="12645"><![CDATA[10.4.1  Do you anticipate any implementation challenges in the supply chain?]]></label>
+   <label ref="12647"><![CDATA[Provide information on the main expected challenges linked to the procurement/supply of essential equipment and goods, including the environmental dimension. (Bytes limit: 4000)]]></label>
+   <label ref="12648"><![CDATA[10.4.2 Please describe shortly these challenges and  indicate how you foresee to mitigate them]]></label>
+   <label ref="12650"><![CDATA[If relevant, report on the supply chain management main challenges (including environmental dimension) and measures to mitigate them. (Bytes limit: 4000)]]></label>
+   <label ref="12651"><![CDATA[10.4.3 [INT] Update on supply chain challenges and mitigation measures]]></label>
+   <label ref="12660"><![CDATA[<strong>Attention:</strong> <span style="font-weight: 500;">The numeric data introduced in this chapter at the proposal stage / modification request stage should be understood as target figures (number of beneficiaries, budget amounts) to be achieved during this action.</span>]]></label>
+   <label ref="12666"><![CDATA[A3: Shipments and goods for distribution as part of the humanitarian response (e.g. blankets, sacks, tents, buckets, hygiene kits, debit cards)]]></label>
+   <label ref="12669"><![CDATA[A4: Branding of the operational materials/outreach materials addressing beneficiaries (e.g. training materials, flyers, notebooks, posters etc.)]]></label>
+   <label ref="12672"><![CDATA[A5: Clothing items worn by project staff (e.g. T-shirts, field vests, caps)]]></label>
+   <label ref="12675"><![CDATA[B8: Others]]></label>
+   <label ref="12678"><![CDATA[<strong>Attention:</strong> <span style="font-weight: 500;">For all categories mentioned above, the emblem is to be displayed in a way that clearly highlights EU humanitarian aid as a donor. If the EU visibility obligations will not be implemented fully, justify it below. Should the implementation of any of these activities harm the safety of persons involved in the action, please also introduce a request in chapter 14.2.</span>]]></label>
+   <label ref="12683"><![CDATA[2.4.6 Explain why cash transfers were not used]]></label>
+   <label ref="12704"><![CDATA[Definition]]></label>
+   <label ref="12705"><![CDATA[If one custom indicator is chosen, be specific about what is going to be measured. It should be an OUTCOME indicator, i.e. measuring the benefits drawn by the target group from - or the changes induced by - the services and products delivered. Do NOT provide baseline or target values in this field. (Bytes limit: 2000)]]></label>
+   <label ref="12708"><![CDATA[Comments on all indicators for this result]]></label>
+   <label ref="12709"><![CDATA[If necessary, provide additional information on all the indicators for this result as a whole. For ex., highlight any relevant issues  not covered by the indicators but important to understand the achievement of results. (Bytes limit: 1000)]]></label>
+   <label ref="12710"><![CDATA[Direct revenue of the action]]></label>
+   <label ref="12711"><![CDATA[Contribution by applicant]]></label>
+   <label ref="12712"><![CDATA[Contribution by other donors]]></label>
+   <label ref="12713"><![CDATA[Contribution by beneficiaries]]></label>
+   <label ref="12714"><![CDATA[Contribution requested from ECHO]]></label>
+   <label ref="12715"><![CDATA[% of total funding]]></label>
+   <label ref="12716"><![CDATA[Total funding]]></label>
+   <label ref="12717"><![CDATA[Initial budget]]></label>
+   <label ref="12718"><![CDATA[Revised budget]]></label>
+   <label ref="12719"><![CDATA[Final budget]]></label>
+   <label ref="12739"><![CDATA[The name of humanitarian organisation is inserted automatically from APPEL database. (Bytes limit: 200)]]></label>
+   <label ref="12946"><![CDATA[Fill in a full chapter 2 for each country of implementation. For actions in more than 10 countries, use the "Group of countries" approach in section 2.1.2 and 2.1.3.]]></label>
+   <label ref="12947"><![CDATA[The marker is applicable to all action but those not dealing directly with people in need (e.g. emergency telecommunications, or capacity-building projects targeting only humanitarian organisations or workers).]]></label>
+   <label ref="12948"><![CDATA[You can answer "Yes", only if the following has been explained in the eSF: (1) impact of the crisis on women, girls, boys and men, (2) description of roles and access to/control over resources, (3) their specific needs, (4) identification of discrimination/lack of access to assistance and protection, (5) vulnerabilities and capacities of the different gender and age groups, and (6) any specifically vulnerable groups with specific needs. Information should be included in the sections “problem, needs and risk analysis” and “beneficiaries”.]]></label>
+   <label ref="12949"><![CDATA[You can answer "Yes" only if, based on the gender-age analysis' findings, there is a systematic and coherent adaptation of assistance to different gender and age groups. Concrete examples MUST be provided in the SF. If the action targets specific gender and/or age groups, specific needs must be justified. Information should be included in the section “logic of intervention“.]]></label>
+   <label ref="12950"><![CDATA[Answer "Yes" only if information on how negative effects potentially caused by the action (e.g. SEA) will be prevented and how gender or age related risks linked to the context (e.g. discrimination) will be mitigated are  included in the "risk analysis" and the "logic of intervention" chapter. <br/>]]></label>
+   <label ref="12951"><![CDATA[Answer "Yes" only if 1) a participatory approach of diverse gender and age groups and 2) adequate team composition are demonstrated. Information should be provided in the the section  “Involvement of beneficiaries”.<br/>]]></label>
+   <label ref="12953"><![CDATA[3. Humanitarian Organisation in the Area]]></label>
+   <label ref="12962"><![CDATA[The project is risk-informed, if based on analysis of relevant risks and how mitigate them. The risks cover: natural  and human made hazards; climate change; diseases and epidemics; environmental degradation; etc. See the guidelines for details.]]></label>
+   <label ref="12982"><![CDATA[Encode one or multiple places of intervention located within a given country.<br><br>In case of "Group of countries", provide as much information as possible per country of intervention. Mention at least the upper administrative level (province) per country.<br><br>For "Global actions" this section is optional, you may provide info on the main areas of intervention, if possible at upper administrative level (province).]]></label>
+   <label ref="12988"><![CDATA[Note that external audits are eligible only if they are imposed by the legislation of the coutry/ies of implementation.]]></label>
+   <label ref="12990"><![CDATA[Indicate if the action is listed in the "Humanitarian response plan" or in the "Humanitarian Pool fund".]]></label>
+   <label ref="12991"><![CDATA[The initial mark is automatically calculated based on the 4 replies provided:<br/>0, 1 criteria met: Mark = 0;<br/>2, 3 criteria met: Mark =  1;<br/>4 criteria met: Mark =  2. <br/>The official initial mark will be determined by DG ECHO.]]></label>
+   <label ref="12992"><![CDATA[Total]]></label>
+   <label ref="12993"><![CDATA[Total]]></label>
+   <label ref="13011"><![CDATA[Explain the nature and the necessity of the specific derogation. (Bytes limit: 2000)]]></label>
+   <label ref="13134"><![CDATA[If you want to work together with other participants, you will need to identify them. If it is another certified partner of DG ECHO (see drop-down list in 10.6.1), you will indicate it as a "Partner". Otherwise you will indicate it as "Implementing partner".]]></label>
+   <label ref="13136"><![CDATA[Select a partner from the drop down list.]]></label>
+   <label ref="13137"><![CDATA[Add "Not Applicable" or if relevant, explain the overall coordination, supervision and controls carried out by your organisation on this implementing partner. See guidelines for more details on specific controls. (Bytes limit: 4000)]]></label>
+   <label ref="13138"><![CDATA[Add "Not Applicable" or if relevant, explain our partner's role, main tasks and his added value in the project implementation (Bytes limit: 4000)]]></label>
+   <label ref="13139"><![CDATA[Add "Not Applicable" or if relevant, provide an update on this participant and potential issues faced. For implementing partner provide update on its role, activities, added value. (Bytes limit: 4000)]]></label>
+   <label ref="13140"><![CDATA[Add "Not Applicable" or if relevant, provide final information on this partner and potential issues faced. For implementing partner provide update on its role, activities, added value. (Bytes limit: 4000)]]></label>
+   <label ref="13142"><![CDATA[Add "Not Applicable" or if relevant, provide global update on the section related to other participants in the action. (Bytes limit: 4000)]]></label>
+   <label ref="13183"><![CDATA[10.6 Please provide a rationale for not working with local/national partners]]></label>
+   <label ref="13187"><![CDATA[Grand Bargain Localisation Funding Compliance:<br/><br/>Does the Local/National Non-profit organization or the Local/National Authority comply with the Grand Bargain definitions?<br/><br/>Please note that the cumulative criteria to define a local/national Non-Profit Organisation, according to the Grand Bargain, are:<br/><ol type="1"><li>It should be engaged in relief.</li><li>Its governance structure must be independent.</li><li>Its fundraising system must be independent.</li><li>It should have its Headquarter in the country of operation.</li><li>Its activities should be conducted in the country of operation (the same country where the organisation has its HQ).</li></ol>]]></label>
+   <label ref="13188"><![CDATA[Grand Bargain definitions:<br/>- Local and national nonstate actors: Organizations engaged in relief that are headquartered and operating in their own aid recipient country and which are not affiliated to an international NGO.<br/>- National and sub-national state actors: State authorities of the affected aid recipient country engaged in relief, whether at local or national level.]]></label>
+   <label ref="13191"><![CDATA[Please provide a rationale for not working with local/national partners]]></label>
+   <label ref="13195"><![CDATA[Estimated amount of indirect costs transferred to local partner]]></label>
+   <label ref="13199"><![CDATA[Rationale on the calculation of such costs]]></label>
+   <label ref="13203"><![CDATA[[FIN] Estimated amount of indirect costs transferred to local partner]]></label>
+   <label ref="13207"><![CDATA[[FIN] Rationale on the calculation of such costs]]></label>
+   <label ref="13211"><![CDATA[Capacity strengthening plans]]></label>
+   <label ref="13212"><![CDATA[Please share your capacity strengthening and sharing plan, including institutional strengthening and support alongside project implementation, and the capacity-strengthening methodologies to be used. Please also provide rationale in case the local/national partner does not need specific capacity strengthening.]]></label>
+   <label ref="13215"><![CDATA[Implementing Partner (IP) level]]></label>
+   <label ref="13216"><![CDATA[Indicate "IP level 1" if the organisation mentioned is the IP of the partner or (one of) the co-partner(s).<br/>Indicate "IP level 2" if the organisation mentioned is the IP of the IP of the partner or (one of) the co-partner(s). <br/>Indicate "IP level 3" if the organisation mentioned is the IP of the IP of the IP of the partner or (one of) the co-partner(s).<br/>Up to IP level 5, following the same logic above.]]></label>
+   <label ref="13222"><![CDATA[Is the funding channeled as directly as possible to the local/national actor?]]></label>
+   <label ref="13223"><![CDATA["As directly as possible" funding: <br/>- Funding channelled through a pooled fund that is directly accessed by national and local actors. <br/>- Funding to a single international aid organisation (including a federated/membership organisation) that reaches a local/national actor directly from that one intermediary.]]></label>
+   <label ref="13226"><![CDATA[[FIN] Is the funding channeled as directly as possible to the local/national actor?]]></label>
+   <label ref="13227"><![CDATA["As directly as possible" funding: <br/>- Funding channelled through a pooled fund that is directly accessed by national and local actors. <br/>- Funding to a single international aid organisation (including a federated/membership organisation) that reaches a local/national actor directly from that one intermediary.]]></label>
+  </labels>
+  <dictionnaries>
+   <dic ref="2046">
+    <data>
+     <txt>Yes</txt>
+     <val>1</val>
+    </data>
+    <data>
+     <txt>No</txt>
+     <val>0</val>
+    </data>
+    <data>
+     <txt>Do not know yet</txt>
+     <val>2</val>
+    </data>
+   </dic>
+   <dic ref="2004">
+    <data>
+     <txt>Yes</txt>
+     <val>1</val>
+    </data>
+    <data>
+     <txt>No</txt>
+     <val>0</val>
+    </data>
+   </dic>
+   <dic ref="2023">
+    <data>
+     <txt>Not sufficiently</txt>
+     <val>1</val>
+    </data>
+    <data>
+     <txt>Yes</txt>
+     <val>2</val>
+    </data>
+    <data>
+     <txt>Please select</txt>
+     <val>-1</val>
+    </data>
+   </dic>
+   <dic ref="2052">
+    <data>
+     <txt>0</txt>
+     <val>0</val>
+    </data>
+    <data>
+     <txt>1</txt>
+     <val>1</val>
+    </data>
+    <data>
+     <txt>2</txt>
+     <val>2</val>
+    </data>
+    <data>
+     <txt>Not defined</txt>
+     <val>-1</val>
+    </data>
+    <data>
+     <txt>Not applicable</txt>
+     <val>-2</val>
+    </data>
+   </dic>
+   <dic ref="2025">
+    <data>
+     <txt>Not sufficiently</txt>
+     <val>1</val>
+    </data>
+    <data>
+     <txt>Yes</txt>
+     <val>2</val>
+    </data>
+    <data>
+     <txt>Please select</txt>
+     <val>-1</val>
+    </data>
+   </dic>
+   <dic ref="2053">
+    <data>
+     <txt>0</txt>
+     <val>0</val>
+    </data>
+    <data>
+     <txt>1</txt>
+     <val>1</val>
+    </data>
+    <data>
+     <txt>2</txt>
+     <val>2</val>
+    </data>
+    <data>
+     <txt>Not defined</txt>
+     <val>-1</val>
+    </data>
+    <data>
+     <txt>Not applicable</txt>
+     <val>-2</val>
+    </data>
+   </dic>
+   <dic ref="2049">
+    <data>
+     <txt>No</txt>
+     <val>0</val>
+    </data>
+    <data>
+     <txt>Yes - partially</txt>
+     <val>1</val>
+    </data>
+    <data>
+     <txt>Yes - fully</txt>
+     <val>2</val>
+    </data>
+   </dic>
+   <dic ref="2007">
+    <data>
+     <txt>Yes</txt>
+     <val>1</val>
+    </data>
+    <data>
+     <txt>No</txt>
+     <val>0</val>
+    </data>
+   </dic>
+   <dic ref="2064">
+    <data>
+     <txt>Infants and children under 5</txt>
+     <val>I</val>
+    </data>
+    <data>
+     <txt>Adolescent girls and boys</txt>
+     <val>A</val>
+    </data>
+    <data>
+     <txt>Pregnant and lactating women</txt>
+     <val>P</val>
+    </data>
+    <data>
+     <txt>Elderly &gt; 50</txt>
+     <val>E</val>
+    </data>
+    <data>
+     <txt>Persons with disabilities</txt>
+     <val>D</val>
+    </data>
+    <data>
+     <txt>Victims of explosive devices</txt>
+     <val>V</val>
+    </data>
+   </dic>
+   <dic ref="2061">
+    <data>
+     <txt>Afghanistan</txt>
+     <val>AFG;1</val>
+    </data>
+    <data>
+     <txt>Albania</txt>
+     <val>ALB;1</val>
+    </data>
+    <data>
+     <txt>Algeria</txt>
+     <val>DZA;1</val>
+    </data>
+    <data>
+     <txt>American Samoa</txt>
+     <val>ASM;1</val>
+    </data>
+    <data>
+     <txt>Andorra</txt>
+     <val>AND;1</val>
+    </data>
+    <data>
+     <txt>Angola</txt>
+     <val>AGO;1</val>
+    </data>
+   </dic>
+   <dic ref="2057">
+    <data>
+     <txt>Afghanistan</txt>
+     <val>AFG;1</val>
+    </data>
+    <data>
+     <txt>Albania</txt>
+     <val>ALB;1</val>
+    </data>
+    <data>
+     <txt>Algeria</txt>
+     <val>DZA;1</val>
+    </data>
+    <data>
+     <txt>American Samoa</txt>
+     <val>ASM;1</val>
+    </data>
+    <data>
+     <txt>Andorra</txt>
+     <val>AND;1</val>
+    </data>
+    <data>
+     <txt>Angola</txt>
+     <val>AGO;1</val>
+    </data>
+   </dic>
+   <dic ref="2058">
+    <data>
+     <txt>Please select</txt>
+     <val>-1</val>
+    </data>
+    <data>
+     <txt>Urban</txt>
+     <val>0</val>
+    </data>
+    <data>
+     <txt>Rural</txt>
+     <val>1</val>
+    </data>
+    <data>
+     <txt>Both</txt>
+     <val>2</val>
+    </data>
+   </dic>
+   <dic ref="2027">
+    <data>
+     <txt>Yes</txt>
+     <val>1</val>
+    </data>
+    <data>
+     <txt>No</txt>
+     <val>0</val>
+    </data>
+    <data>
+     <txt>Do not know yet</txt>
+     <val>2</val>
+    </data>
+   </dic>
+   <dic ref="2029">
+    <data>
+     <txt>Yes</txt>
+     <val>1</val>
+    </data>
+    <data>
+     <txt>No</txt>
+     <val>0</val>
+    </data>
+   </dic>
+   <dic ref="2062">
+    <data>
+     <txt>Please select</txt>
+     <val>-1</val>
+    </data>
+    <data>
+     <txt>Yes</txt>
+     <val>1</val>
+    </data>
+    <data>
+     <txt>No</txt>
+     <val>0</val>
+    </data>
+   </dic>
+   <dic ref="2035">
+    <data>
+     <txt>Yes</txt>
+     <val>1</val>
+    </data>
+    <data>
+     <txt>No</txt>
+     <val>0</val>
+    </data>
+    <data>
+     <txt>Do not know yet</txt>
+     <val>2</val>
+    </data>
+   </dic>
+   <dic ref="2041">
+    <data>
+     <txt>Please select</txt>
+     <val>-1</val>
+    </data>
+    <data>
+     <txt>Local/national non-profit organisation</txt>
+     <val>NNPO</val>
+    </data>
+    <data>
+     <txt>Local Authorities</txt>
+     <val>LA</val>
+    </data>
+    <data>
+     <txt>National Authorities</txt>
+     <val>NA</val>
+    </data>
+    <data>
+     <txt>Regional or international actors</txt>
+     <val>RIA</val>
+    </data>
+    <data>
+     <txt>International NGO</txt>
+     <val>NGO</val>
+    </data>
+    <data>
+     <txt>Other</txt>
+     <val>OT</val>
+    </data>
+   </dic>
+   <dic ref="2067">
+    <data>
+     <txt>Please select</txt>
+     <val>-1</val>
+    </data>
+    <data>
+     <txt>IP Level 1</txt>
+     <val>1</val>
+    </data>
+    <data>
+     <txt>IP Level 2</txt>
+     <val>2</val>
+    </data>
+    <data>
+     <txt>IP Level 3</txt>
+     <val>3</val>
+    </data>
+    <data>
+     <txt>IP Level 4</txt>
+     <val>4</val>
+    </data>
+    <data>
+     <txt>IP Level 5</txt>
+     <val>5</val>
+    </data>
+   </dic>
+   <dic ref="2039">
+    <data>
+     <txt>Standard visibility, information and communication activities</txt>
+     <val>0</val>
+    </data>
+    <data>
+     <txt>Above-standard, visibility, information and communication activities</txt>
+     <val>1</val>
+    </data>
+   </dic>
+   <dic ref="2060">
+    <data>
+     <txt>Please select</txt>
+     <val>-1</val>
+    </data>
+    <data>
+     <txt>Implementing partner</txt>
+     <val>0</val>
+    </data>
+    <data>
+     <txt>Partner</txt>
+     <val>1</val>
+    </data>
+   </dic>
+   <dic ref="2065">
+    <data>
+     <txt>Please select</txt>
+     <val>-1</val>
+    </data>
+    <data>
+     <txt>Example Partner 1</txt>
+     <val>9001</val>
+    </data>
+    <data>
+     <txt>Example Partner 2</txt>
+     <val>9002</val>
+    </data>
+    <data>
+     <txt>Example Partner 3</txt>
+     <val>9003</val>
+    </data>
+    <data>
+     <txt>Example Partner 4</txt>
+     <val>9004</val>
+    </data>
+    <data>
+     <txt>Example Partner 5</txt>
+     <val>9005</val>
+    </data>
+    <data>
+     <txt>Example Partner 6</txt>
+     <val>9006</val>
+    </data>
+   </dic>
+   <dic ref="2048"/>
+   <dic ref="2015">
+    <data ref_value="14">
+     <txt>Expenditure basket - KRI</txt>
+     <val>14.1</val>
+    </data>
+    <data ref_value="2">
+     <txt>Water supply - KRI</txt>
+     <val>2.9</val>
+    </data>
+    <data ref_value="10">
+     <txt>Humanitarian demining - KRI</txt>
+     <val>10.1</val>
+    </data>
+    <data ref_value="9">
+     <txt>Logistics</txt>
+     <val>9.1</val>
+    </data>
+    <data ref_value="8">
+     <txt>Country level (sector/intersector) coordination</txt>
+     <val>8.1</val>
+    </data>
+    <data ref_value="7">
+     <txt>Prevention of and response to violence - KRI</txt>
+     <val>7.1</val>
+    </data>
+   </dic>
+   <dic ref="2017">
+    <data ref_value="1">
+     <txt>[Food security and livelihoods] Availability of, access to and consumption of food</txt>
+     <val>1.12</val>
+    </data>
+    <data ref_value="1">
+     <txt>[Food security and livelihoods] Short-term livelihood support</txt>
+     <val>1.5</val>
+    </data>
+    <data ref_value="2">
+     <txt>[WASH] Water supply</txt>
+     <val>2.9</val>
+    </data>
+    <data ref_value="2">
+     <txt>[WASH] Excreta disposal</txt>
+     <val>2.6</val>
+    </data>
+    <data ref_value="2">
+     <txt>[WASH] Hygiene</txt>
+     <val>2.3</val>
+    </data>
+    <data ref_value="2">
+     <txt>[WASH] Drainage</txt>
+     <val>2.8</val>
+    </data>
+   </dic>
+   <dic ref="2038">
+    <data>
+     <txt>Please select</txt>
+     <val>-1</val>
+    </data>
+    <data>
+     <txt>Example Organisation 1</txt>
+     <val>9001</val>
+    </data>
+    <data>
+     <txt>Example Organisation 2</txt>
+     <val>9002</val>
+    </data>
+    <data>
+     <txt>Example Organisation 3</txt>
+     <val>9003</val>
+    </data>
+    <data>
+     <txt>Example Organisation 4</txt>
+     <val>9004</val>
+    </data>
+    <data>
+     <txt>Example Organisation 5</txt>
+     <val>9005</val>
+    </data>
+    <data>
+     <txt>Example Organisation 6</txt>
+     <val>9006</val>
+    </data>
+   </dic>
+   <dic ref="2045">
+    <data>
+     <txt>Please select</txt>
+     <val>-1</val>
+    </data>
+    <data>
+     <txt>Example Representative 1</txt>
+     <val>9001</val>
+    </data>
+    <data>
+     <txt>Example Representative 2</txt>
+     <val>9002</val>
+    </data>
+    <data>
+     <txt>Example Representative 3</txt>
+     <val>9003</val>
+    </data>
+    <data>
+     <txt>Example Representative 4</txt>
+     <val>9004</val>
+    </data>
+    <data>
+     <txt>Example Representative 5</txt>
+     <val>9005</val>
+    </data>
+    <data>
+     <txt>Example Representative 6</txt>
+     <val>9006</val>
+    </data>
+   </dic>
+   <dic ref="2018">
+    <data>
+     <txt>Please select</txt>
+     <val>-1</val>
+    </data>
+    <data>
+     <txt>Number of EiE needs assessments (stand-alone and/or multi-sectoral)</txt>
+     <val>13.8.1</val>
+    </data>
+    <data>
+     <txt>Number of SGBV victims receiving assistance in less than 72 hours</txt>
+     <val>3.16.1</val>
+    </data>
+    <data>
+     <txt>Number of SMART, coverage, NCA or other surveys implemented</txt>
+     <val>4.2.1</val>
+    </data>
+    <data>
+     <txt>Number of advocacy products produced and disseminated and/or number of meetings/events held</txt>
+     <val>7.4.1</val>
+    </data>
+    <data>
+     <txt>Number of beneficiaries having access to sufficient and safe water for domestic use</txt>
+     <val>2.9.1</val>
+    </data>
+    <data>
+     <txt>Number of beneficiaries having regular and appropriate access to soap to meet hygienic needs</txt>
+     <val>2.3.1</val>
+    </data>
+   </dic>
+   <dic ref="2013">
+    <data>
+     <txt>Make a choice.</txt>
+     <val>-1</val>
+    </data>
+    <data>
+     <txt>Custom</txt>
+     <val>0</val>
+    </data>
+    <data>
+     <txt>% of beneficiaries reporting that humanitarian assistance is delivered in a safe, accessible, accountable and participatory manner</txt>
+     <val>16</val>
+    </data>
+    <data>
+     <txt>Crude Mortality Rate (CMR)</txt>
+     <val>1</val>
+    </data>
+    <data>
+     <txt>% of households without crisis and emergency Livelihoods Coping Strategies (LCS)
+</txt>
+     <val>19</val>
+    </data>
+    <data>
+     <txt>% of the target population with acceptable Food Consumption Score (FCS)</txt>
+     <val>3</val>
+    </data>
+    <data>
+     <txt>Severe Acute Malnutrition Recovery rate</txt>
+     <val>4</val>
+    </data>
+   </dic>
+   <dic ref="2059"/>
+   <dic ref="2056">
+    <data>
+     <txt>ECHO/XX/BUD/2020/9100 1</txt>
+     <val>ECHO/XX/BUD/2020/91001</val>
+    </data>
+    <data>
+     <txt>Please select</txt>
+     <val>-1</val>
+    </data>
+    <data>
+     <txt>ECHO/XX/BUD/2020/9100 2</txt>
+     <val>ECHO/XX/BUD/2020/91002</val>
+    </data>
+    <data>
+     <txt>ECHO/XX/BUD/2020/9100 3</txt>
+     <val>ECHO/XX/BUD/2020/91003</val>
+    </data>
+    <data>
+     <txt>ECHO/XX/BUD/2020/9100 4</txt>
+     <val>ECHO/XX/BUD/2020/91004</val>
+    </data>
+    <data>
+     <txt>ECHO/XX/BUD/2020/9100 5</txt>
+     <val>ECHO/XX/BUD/2020/91005</val>
+    </data>
+    <data>
+     <txt>ECHO/XX/BUD/2020/9100 6</txt>
+     <val>ECHO/XX/BUD/2020/91006</val>
+    </data>
+   </dic>
+   <dic ref="2014">
+    <data>
+     <txt>Please select</txt>
+     <val>-1</val>
+    </data>
+    <data>
+     <txt>Food security and livelihoods</txt>
+     <val>1</val>
+    </data>
+    <data>
+     <txt>WASH</txt>
+     <val>2</val>
+    </data>
+    <data>
+     <txt>Health</txt>
+     <val>3</val>
+    </data>
+    <data>
+     <txt>Nutrition</txt>
+     <val>4</val>
+    </data>
+    <data>
+     <txt>Shelter and settlements</txt>
+     <val>5</val>
+    </data>
+    <data>
+     <txt>Disaster Risk Reduction / Disaster Preparedness</txt>
+     <val>6</val>
+    </data>
+   </dic>
+   <dic ref="2066">
+    <data>
+     <txt>Please select</txt>
+     <val>-1</val>
+    </data>
+    <data>
+     <txt>Visibility and communication – safety of persons involved in the action</txt>
+     <val>VISI</val>
+    </data>
+    <data>
+     <txt>Exceptional Extreme Operational Constraints (EEOCs)</txt>
+     <val>EEOC</val>
+    </data>
+    <data>
+     <txt>Agreement of national authorities before the implementation of the action</txt>
+     <val>LHARM</val>
+    </data>
+   </dic>
+  </dictionnaries>
+  <refs>
+   <ref ref="PRE">
+    <data label="11505" type="RTE" guideline="11506"/>
+   </ref>
+   <ref ref="heading511">
+    <data label="11377" type="LABEL" guideline="11379"/>
+   </ref>
+   <ref ref="NAM">
+    <data label="11322" type="RTE" guideline="11323"/>
+   </ref>
+   <ref ref="LR">
+    <data label="11204" type="DROPDOWN" dic="2045"/>
+   </ref>
+   <ref ref="PO">
+    <data label="11533" type="TEXTAREA" guideline="11534"/>
+   </ref>
+   <ref ref="HO">
+    <data label="11114" type="INPUT-TEXT" guideline="12739"/>
+   </ref>
+   <ref ref="HR">
+    <data label="11719" type="RTE" guideline="11720"/>
+   </ref>
+   <ref ref="heading91">
+    <data label="11246" type="LABEL" guideline="11247"/>
+   </ref>
+   <ref ref="heading521">
+    <data label="11415" type="LABEL" guideline="11417"/>
+   </ref>
+   <ref ref="BFSC">
+    <data label="11348" type="RTE" guideline="11349"/>
+   </ref>
+   <ref ref="COME">
+    <data label="11601" type="RTE" guideline="11599"/>
+   </ref>
+   <ref ref="table101">
+    <data label="11995" type="STATIC-TABLE" guideline="11996"/>
+   </ref>
+   <ref ref="table101_empty">
+    <data label="EMPTY_LABEL" type="LABEL"/>
+   </ref>
+   <ref ref="table101_L_1">
+    <data label="11983" type="LABEL"/>
+   </ref>
+   <ref ref="table101_L_2">
+    <data label="11984" type="LABEL"/>
+   </ref>
+   <ref ref="table101_L_3">
+    <data label="11985" type="LABEL"/>
+   </ref>
+   <ref ref="table101_L_4">
+    <data label="11986" type="LABEL"/>
+   </ref>
+   <ref ref="table101_TH_1">
+    <data label="11987" type="LABEL"/>
+   </ref>
+   <ref ref="table101_TH_2">
+    <data label="11988" type="LABEL"/>
+   </ref>
+   <ref ref="table101_TH_3">
+    <data label="11989" type="LABEL"/>
+   </ref>
+   <ref ref="table101_TH_4">
+    <data label="11990" type="LABEL"/>
+   </ref>
+   <ref ref="table101_TH_5">
+    <data label="11991" type="LABEL"/>
+   </ref>
+   <ref ref="mannex18">
+    <data type="CONTAINER" label="11713" dic="2059"/>
+   </ref>
+   <ref ref="RT">
+    <data label="11867" type="TEXTAREA" guideline="11868"/>
+   </ref>
+   <ref ref="PA">
+    <data label="11121" type="RTE" guideline="11122"/>
+   </ref>
+   <ref ref="HOCo">
+    <data label="11135" type="RTE" guideline="11136"/>
+   </ref>
+   <ref ref="FCRD">
+    <data label="11466" type="RTE" guideline="11467"/>
+   </ref>
+   <ref ref="AR">
+    <data label="11511" type="RTE" guideline="11516"/>
+   </ref>
+   <ref ref="HOCoIr">
+    <data label="11138" type="RTE" guideline="11139"/>
+   </ref>
+   <ref ref="HOR">
+    <data label="11208" type="TABLE"/>
+    <cols>
+     <data label="11211"/>
+     <data label="11216"/>
+     <data label="11223"/>
+     <data label="11225"/>
+    </cols>
+   </ref>
+   <ref ref="SOT">
+    <data label="11539" type="RTE" guideline="11540"/>
+   </ref>
+   <ref ref="AT">
+    <data label="11115" type="TEXTAREA" guideline="11117"/>
+   </ref>
+   <ref ref="HRIr">
+    <data label="11723" type="RTE" guideline="11724"/>
+   </ref>
+   <ref ref="headingA">
+    <data label="11249" type="LABEL" guideline="11250"/>
+   </ref>
+   <ref ref="PM_APPLICABLE">
+    <data label="11381" type="INPUT-RADIO" dic="2004" guideline="12947"/>
+   </ref>
+   <ref ref="SM_GAA">
+    <data label="11419" type="DROPDOWN" guideline="12962" dic="2025"/>
+   </ref>
+   <ref ref="BFINV">
+    <data label="11351" type="RTE" guideline="11352"/>
+   </ref>
+   <ref ref="MO">
+    <data label="11597" type="RTE" guideline="11595"/>
+   </ref>
+   <ref ref="mannex_info">
+    <data label="12199" type="LABEL"/>
+   </ref>
+   <ref ref="annex314">
+    <data label="12146" type="LABEL"/>
+   </ref>
+   <ref ref="DCRq">
+    <data type="INPUT-AUTONUMERIC" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="SOA">
+    <data label="11124" type="RTE" guideline="11125"/>
+   </ref>
+   <ref ref="RESULT_TAB">
+    <data label="11342" type="STATIC-TABS"/>
+    <cols>
+     <data label="11875"/>
+     <data label="11895"/>
+     <data label="11964"/>
+    </cols>
+   </ref>
+   <ref ref="heading72">
+    <data label="11470" type="LABEL"/>
+   </ref>
+   <ref ref="CM">
+    <data label="11519" type="RTE" guideline="11520"/>
+   </ref>
+   <ref ref="TGY">
+    <data label="11360" type="INPUT-RADIO" dic="2007" guideline="11361"/>
+   </ref>
+   <ref ref="HORN">
+    <data type="TEXTAREA"/>
+   </ref>
+   <ref ref="heading15">
+    <data label="11172" type="LABEL"/>
+   </ref>
+   <ref ref="VISA1Y_2021">
+    <data label="11252" type="INPUT-RADIO" dic="2004"/>
+   </ref>
+   <ref ref="PM_GAA">
+    <data label="11383" type="DROPDOWN" guideline="12948" dic="2023"/>
+   </ref>
+   <ref ref="SM_GAACo">
+    <data label="12590" type="RTE"/>
+   </ref>
+   <ref ref="ReMeY">
+    <data label="11608" type="INPUT-RADIO" dic="2049" guideline="11346"/>
+   </ref>
+   <ref ref="DCMr">
+    <data type="INPUT-AUTONUMERIC" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="NAPA">
+    <data label="11326" type="RTE" guideline="11327"/>
+   </ref>
+   <ref ref="TG">
+    <data label="11796" type="INPUT-CHECKBOXES" dic="2064" guideline="11797"/>
+   </ref>
+   <ref ref="AliUnY">
+    <data label="11475" type="INPUT-RADIO" dic="2004" guideline="12990"/>
+   </ref>
+   <ref ref="NARA">
+    <data label="11330" type="RTE" guideline="11331"/>
+   </ref>
+   <ref ref="HOROL">
+    <data type="TEXTAREA"/>
+   </ref>
+   <ref ref="SOI">
+    <data label="11547" type="TABS"/>
+   </ref>
+   <ref ref="EAVY">
+    <data label="11729" type="INPUT-RADIO" dic="2027" guideline="11730"/>
+   </ref>
+   <ref ref="ASD">
+    <data label="11174" type="INPUT-DATE" guideline="11175"/>
+   </ref>
+   <ref ref="VISA2Y_2021">
+    <data label="11254" type="INPUT-RADIO" dic="2004"/>
+   </ref>
+   <ref ref="PM_ADA">
+    <data label="11386" type="DROPDOWN" guideline="12949" dic="2023"/>
+   </ref>
+   <ref ref="SM_ADA">
+    <data label="11422" type="DROPDOWN" dic="2025"/>
+   </ref>
+   <ref ref="RS">
+    <data label="11877" type="DROPDOWN" dic="2014"/>
+   </ref>
+   <ref ref="instructions84">
+    <data label="12147" type="LABEL"/>
+   </ref>
+   <ref ref="DCIr">
+    <data type="INPUT-AUTONUMERIC" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="PREIr">
+    <data label="11523" type="RTE" guideline="11524"/>
+   </ref>
+   <ref ref="HORP">
+    <data type="TEXTAREA"/>
+   </ref>
+   <ref ref="TGTXT">
+    <data label="11363" type="RTE" guideline="11364"/>
+   </ref>
+   <ref ref="SOITYP">
+    <data label="11551" type="DROPDOWN" guideline="11553" dic="2013"/>
+   </ref>
+   <ref ref="PM_PMNE">
+    <data label="11391" type="DROPDOWN" guideline="12950" dic="2023"/>
+   </ref>
+   <ref ref="SM_ADACo">
+    <data label="12597" type="RTE"/>
+   </ref>
+   <ref ref="VISA3Y_2021">
+    <data label="12666" type="INPUT-RADIO" dic="2004"/>
+   </ref>
+   <ref ref="AliFaY">
+    <data label="11477" type="INPUT-RADIO" dic="2004"/>
+   </ref>
+   <ref ref="heading82">
+    <data label="11603" type="LABEL"/>
+   </ref>
+   <ref ref="RSSN">
+    <data label="11881" type="INPUT-CHECKBOXES" dic="2015" guideline="11882"/>
+   </ref>
+   <ref ref="DPIA">
+    <data label="12216" type="INPUT-RADIO" dic="2004"/>
+   </ref>
+   <ref ref="DCFr">
+    <data type="INPUT-AUTONUMERIC" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="ADM">
+    <data label="11179" type="INPUT-AUTONUMERIC" guideline="11180" decimal="0"/>
+   </ref>
+   <ref ref="HORE">
+    <data type="TEXTAREA"/>
+   </ref>
+   <ref ref="ADD">
+    <data label="11712" type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="SOISD">
+    <data label="12704" type="TEXTAREA" guideline="12705"/>
+   </ref>
+   <ref ref="PM_AP">
+    <data label="11397" type="DROPDOWN" guideline="12951" dic="2023"/>
+   </ref>
+   <ref ref="SM_PMNE">
+    <data label="11425" type="DROPDOWN" dic="2025"/>
+   </ref>
+   <ref ref="VISA4Y_2021">
+    <data label="12669" type="INPUT-RADIO" dic="2004"/>
+   </ref>
+   <ref ref="AliRcY">
+    <data label="11479" type="INPUT-RADIO" dic="2004"/>
+   </ref>
+   <ref ref="IEVY">
+    <data label="11620" type="INPUT-RADIO" dic="2004"/>
+   </ref>
+   <ref ref="heading103">
+    <data label="12630" type="LABEL"/>
+   </ref>
+   <ref ref="DPIACo">
+    <data label="12219" type="RTE" guideline="12220"/>
+   </ref>
+   <ref ref="RAm">
+    <data label="11885" type="INPUT-AUTONUMERIC" guideline="11886" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="DCFU">
+    <data type="INPUT-AUTONUMERIC" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="SOIS">
+    <data label="11556" type="TEXTAREA" guideline="11557"/>
+   </ref>
+   <ref ref="NAIr">
+    <data label="11334" type="RTE" guideline="11335"/>
+   </ref>
+   <ref ref="PM_IM">
+    <data label="11400" type="DROPDOWN" guideline="12991" dic="2052"/>
+   </ref>
+   <ref ref="VISA5Y_2021">
+    <data label="12672" type="INPUT-RADIO" dic="2004"/>
+   </ref>
+   <ref ref="EEVY">
+    <data label="11624" type="INPUT-RADIO" dic="2004"/>
+   </ref>
+   <ref ref="RAmFr">
+    <data label="11890" type="INPUT-AUTONUMERIC" guideline="11891" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="SM_PMNECo">
+    <data label="12601" type="RTE"/>
+   </ref>
+   <ref ref="LOG_SUP">
+    <data label="12636" type="DROPDOWN" dic="2062"/>
+   </ref>
+   <ref ref="IDCRqProc">
+    <data type="INPUT-AUTONUMERIC" symbol="10417" decimal="2"/>
+   </ref>
+   <ref ref="AliOtY">
+    <data label="11481" type="INPUT-RADIO" dic="2004"/>
+   </ref>
+   <ref ref="SOIVB">
+    <data label="11559" type="INPUT-AUTONUMERIC" guideline="11561" decimal="2"/>
+   </ref>
+   <ref ref="QMCo">
+    <data label="11405" type="RTE" guideline="11403"/>
+   </ref>
+   <ref ref="instructions12">
+    <data label="12678" type="LABEL"/>
+   </ref>
+   <ref ref="AliOt">
+    <data label="11483" type="RTE" guideline="11484"/>
+   </ref>
+   <ref ref="BFCoIr">
+    <data label="11354" type="RTE" guideline="11355"/>
+   </ref>
+   <ref ref="EAUDY">
+    <data label="11628" type="INPUT-RADIO" dic="2004" guideline="12988"/>
+   </ref>
+   <ref ref="LOG_SUPCo">
+    <data label="12633" type="RTE" guideline="12632"/>
+   </ref>
+   <ref ref="IDCMrProc">
+    <data type="INPUT-AUTONUMERIC" symbol="10417" decimal="2"/>
+   </ref>
+   <ref ref="SM_AP">
+    <data label="11428" type="DROPDOWN" dic="2025"/>
+   </ref>
+   <ref ref="SOIV">
+    <data label="11565" type="INPUT-AUTONUMERIC" guideline="11564" decimal="2"/>
+   </ref>
+   <ref ref="NS">
+    <data label="11189" type="RTE" guideline="11190"/>
+   </ref>
+   <ref ref="VISACo">
+    <data label="11258" type="RTE" guideline="11259"/>
+   </ref>
+   <ref ref="QMCoIr">
+    <data label="11409" type="RTE" guideline="11408"/>
+   </ref>
+   <ref ref="IDCIrProc">
+    <data type="INPUT-AUTONUMERIC" symbol="10417" decimal="2"/>
+   </ref>
+   <ref ref="CRDNLA">
+    <data label="11489" type="RTE" guideline="11490"/>
+   </ref>
+   <ref ref="TORD">
+    <data label="11632" type="RTE" guideline="11633"/>
+   </ref>
+   <ref ref="SM_APCo">
+    <data label="12605" type="RTE"/>
+   </ref>
+   <ref ref="LOG_SUPIrCo">
+    <data label="12639" type="RTE" guideline="12638"/>
+   </ref>
+   <ref ref="RI">
+    <data label="12265" type="TABS"/>
+   </ref>
+   <ref ref="SOIVIr">
+    <data label="11568" type="INPUT-AUTONUMERIC" guideline="11569" decimal="2"/>
+   </ref>
+   <ref ref="NSIr">
+    <data label="11193" type="RTE" guideline="11194"/>
+   </ref>
+   <ref ref="headingB">
+    <data label="11261" type="LABEL" guideline="11262"/>
+   </ref>
+   <ref ref="RITYP">
+    <data label="11901" type="DROPDOWN" guideline="11902" dic="2017"/>
+   </ref>
+   <ref ref="SM_IM">
+    <data label="11431" type="DROPDOWN" guideline="12991" dic="2053"/>
+   </ref>
+   <ref ref="IDCFrProc">
+    <data type="INPUT-AUTONUMERIC" symbol="10417" decimal="2"/>
+   </ref>
+   <ref ref="CRDES">
+    <data label="11493" type="RTE" guideline="11494"/>
+   </ref>
+   <ref ref="STUY">
+    <data label="11640" type="INPUT-RADIO" dic="2004"/>
+   </ref>
+   <ref ref="AreaGeo_INST">
+    <data label="12660" type="LABEL"/>
+   </ref>
+   <ref ref="SOIVFr">
+    <data label="11572" type="INPUT-AUTONUMERIC" guideline="11573" decimal="2"/>
+   </ref>
+   <ref ref="VISB1Y_2021">
+    <data label="11264" type="INPUT-RADIO" dic="2004"/>
+   </ref>
+   <ref ref="RIKR">
+    <data label="11904" type="DROPDOWN" dic="2018"/>
+   </ref>
+   <ref ref="RMCoIr">
+    <data label="11437" type="RTE" guideline="11436"/>
+   </ref>
+   <ref ref="IDCFUProc">
+    <data type="INPUT-AUTONUMERIC" symbol="10417" decimal="2"/>
+   </ref>
+   <ref ref="STUCo">
+    <data label="11644" type="RTE" guideline="11645"/>
+   </ref>
+   <ref ref="LOG_CHAL">
+    <data label="12645" type="DROPDOWN" dic="2062"/>
+   </ref>
+   <ref ref="FCRDIr">
+    <data label="11497" type="RTE" guideline="11498"/>
+   </ref>
+   <ref ref="SOICo">
+    <data label="11580" type="RTE"/>
+   </ref>
+   <ref ref="VISB2Y_2021">
+    <data label="11270" type="INPUT-RADIO" dic="2004"/>
+   </ref>
+   <ref ref="RISD">
+    <data label="11913" type="TEXTAREA" guideline="11914"/>
+   </ref>
+   <ref ref="DCSREF">
+    <data label="11199" type="DROPDOWN" guideline="11200" dic="2056"/>
+   </ref>
+   <ref ref="IDCRq">
+    <data type="INPUT-AUTONUMERIC" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="LOG_CHALCo">
+    <data label="12648" type="RTE" guideline="12647"/>
+   </ref>
+   <ref ref="annex821">
+    <data label="11635" type="LABEL"/>
+   </ref>
+   <ref ref="SOIIr">
+    <data label="11584" type="RTE" guideline="11585"/>
+   </ref>
+   <ref ref="VISB3Y_2021">
+    <data label="11273" type="INPUT-RADIO" dic="2004"/>
+   </ref>
+   <ref ref="RIS">
+    <data label="11916" type="TEXTAREA" guideline="11918"/>
+   </ref>
+   <ref ref="HOCoMr">
+    <data label="11148" type="RTE" guideline="11149"/>
+   </ref>
+   <ref ref="IDCMr">
+    <data type="INPUT-AUTONUMERIC" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="LOG_CHALIrCo">
+    <data label="12651" type="RTE" guideline="12650"/>
+   </ref>
+   <ref ref="MOIr">
+    <data label="11648" type="RTE"/>
+   </ref>
+   <ref ref="IDCIr">
+    <data type="INPUT-AUTONUMERIC" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="SOIFr">
+    <data label="11588" type="RTE" guideline="11589"/>
+   </ref>
+   <ref ref="VISB4Y_2021">
+    <data label="11276" type="INPUT-RADIO" dic="2004"/>
+   </ref>
+   <ref ref="RISFr">
+    <data label="11936" type="TEXTAREA" guideline="11934"/>
+   </ref>
+   <ref ref="IDCFr">
+    <data type="INPUT-AUTONUMERIC" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="VISB5Y_2021">
+    <data label="11279" type="INPUT-RADIO" dic="2004"/>
+   </ref>
+   <ref ref="heading65">
+    <data label="11758" type="LABEL"/>
+   </ref>
+   <ref ref="RIB">
+    <data label="11939" type="INPUT-AUTONUMERIC" guideline="11940" decimal="2"/>
+   </ref>
+   <ref ref="annex65">
+    <data label="11759" type="LABEL"/>
+   </ref>
+   <ref ref="RIT">
+    <data label="11943" type="INPUT-AUTONUMERIC" guideline="11944" decimal="2"/>
+   </ref>
+   <ref ref="IDCFU">
+    <data type="INPUT-AUTONUMERIC" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="VISB6Y_2021">
+    <data label="11282" type="INPUT-RADIO" dic="2004"/>
+   </ref>
+   <ref ref="IPY">
+    <data label="11761" type="INPUT-RADIO" dic="2035" guideline="13134"/>
+   </ref>
+   <ref ref="TCRq">
+    <data type="INPUT-AUTONUMERIC" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="RITIr">
+    <data label="11947" type="INPUT-AUTONUMERIC" guideline="11948" decimal="2"/>
+   </ref>
+   <ref ref="VISB7Y_2021">
+    <data label="11285" type="INPUT-RADIO" dic="2004"/>
+   </ref>
+   <ref ref="RITFr">
+    <data label="11951" type="INPUT-AUTONUMERIC" guideline="11952" decimal="2"/>
+   </ref>
+   <ref ref="TCMr">
+    <data type="INPUT-AUTONUMERIC" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="IPYCo">
+    <data label="13183" type="RTE"/>
+   </ref>
+   <ref ref="VISB8Y_2021">
+    <data label="12675" type="INPUT-RADIO" dic="2004"/>
+   </ref>
+   <ref ref="VISBCo">
+    <data label="11302" type="RTE" guideline="11307"/>
+   </ref>
+   <ref ref="RIPC">
+    <data label="11955" type="RTE" guideline="11956"/>
+   </ref>
+   <ref ref="TCIr">
+    <data type="INPUT-AUTONUMERIC" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="IP">
+    <data label="11769" type="TABS"/>
+   </ref>
+   <ref ref="RICo">
+    <data label="12708" type="RTE" guideline="12709"/>
+   </ref>
+   <ref ref="SPD">
+    <data label="11232" type="TABLE" guideline="13011"/>
+    <cols>
+     <data label="11342"/>
+    </cols>
+   </ref>
+   <ref ref="TCFr">
+    <data type="INPUT-AUTONUMERIC" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="AreaGeo_HEAD">
+    <data label="12226" type="LABEL" guideline="12946"/>
+   </ref>
+   <ref ref="VISY">
+    <data label="11309" type="INPUT-RADIO" dic="2039" guideline="11310"/>
+   </ref>
+   <ref ref="RIIr">
+    <data label="11958" type="RTE" guideline="11959"/>
+   </ref>
+   <ref ref="TCFU">
+    <data type="INPUT-AUTONUMERIC" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="annex92">
+    <data label="11311" type="LABEL"/>
+   </ref>
+   <ref ref="SPDN">
+    <data type="RTE"/>
+   </ref>
+   <ref ref="RIFr">
+    <data label="11961" type="RTE" guideline="11962"/>
+   </ref>
+   <ref ref="costs_msg">
+    <data label="12006" type="LABEL"/>
+   </ref>
+   <ref ref="VISCOMIr">
+    <data label="11313" type="RTE" guideline="11314"/>
+   </ref>
+   <ref ref="table102">
+    <data label="12009" type="STATIC-TABLE" guideline="12010"/>
+   </ref>
+   <ref ref="table102_empty">
+    <data label="EMPTY_LABEL" type="LABEL"/>
+   </ref>
+   <ref ref="table102_L_1">
+    <data label="12048" type="LABEL"/>
+   </ref>
+   <ref ref="table102_TH_1">
+    <data label="12049" type="LABEL"/>
+   </ref>
+   <ref ref="table102_TH_2">
+    <data label="12050" type="LABEL"/>
+   </ref>
+   <ref ref="table102_TH_3">
+    <data label="12051" type="LABEL"/>
+   </ref>
+   <ref ref="table102_TH_4">
+    <data label="12052" type="LABEL"/>
+   </ref>
+   <ref ref="table102_TH_5">
+    <data label="12053" type="LABEL"/>
+   </ref>
+   <ref ref="SCRq">
+    <data type="INPUT-AUTONUMERIC" symbol="10417" decimal="2"/>
+   </ref>
+   <ref ref="RA">
+    <data label="12267" type="TABS"/>
+   </ref>
+   <ref ref="SCMr">
+    <data type="INPUT-AUTONUMERIC" symbol="10417" decimal="2"/>
+   </ref>
+   <ref ref="RASD">
+    <data label="11970" type="TEXTAREA" guideline="11971"/>
+   </ref>
+   <ref ref="RALD">
+    <data label="11974" type="RTE" guideline="11975"/>
+   </ref>
+   <ref ref="SCIr">
+    <data type="INPUT-AUTONUMERIC" symbol="10417" decimal="2"/>
+   </ref>
+   <ref ref="RAFr">
+    <data label="11977" type="RTE" guideline="11978"/>
+   </ref>
+   <ref ref="SCFr">
+    <data type="INPUT-AUTONUMERIC" symbol="10417" decimal="2"/>
+   </ref>
+   <ref ref="RIr">
+    <data label="11980" type="RTE" guideline="11981"/>
+   </ref>
+   <ref ref="SC_EMP">
+    <data label="EMPTY_LABEL" type="LABEL"/>
+   </ref>
+   <ref ref="table103">
+    <data label="12070" type="STATIC-TABLE" guideline="12071"/>
+   </ref>
+   <ref ref="table103_empty">
+    <data label="EMPTY_LABEL" type="LABEL"/>
+   </ref>
+   <ref ref="table103_L_1">
+    <data label="12710" type="LABEL"/>
+   </ref>
+   <ref ref="table103_L_2">
+    <data label="12711" type="LABEL"/>
+   </ref>
+   <ref ref="table103_L_3">
+    <data label="12712" type="LABEL"/>
+   </ref>
+   <ref ref="table103_L_4">
+    <data label="12713" type="LABEL"/>
+   </ref>
+   <ref ref="table103_L_5">
+    <data label="12714" type="LABEL"/>
+   </ref>
+   <ref ref="table103_L_6">
+    <data label="12715" type="LABEL"/>
+   </ref>
+   <ref ref="table103_L_7">
+    <data label="12716" type="LABEL"/>
+   </ref>
+   <ref ref="table103_TH_1">
+    <data label="12717" type="LABEL"/>
+   </ref>
+   <ref ref="table103_TH_2">
+    <data label="12718" type="LABEL"/>
+   </ref>
+   <ref ref="table103_TH_3">
+    <data label="12053" type="LABEL"/>
+   </ref>
+   <ref ref="table103_TH_4">
+    <data label="12719" type="LABEL"/>
+   </ref>
+   <ref ref="table103_TH_5">
+    <data label="11991" type="LABEL"/>
+   </ref>
+   <ref ref="RFr">
+    <data label="11910" type="RTE" guideline="11911"/>
+   </ref>
+   <ref ref="der_perm">
+    <data type="CONTAINER" label="11241" guideline="11242"/>
+   </ref>
+   <ref ref="AreaGeo_CTR">
+    <data label="12228" type="AUTOCOMPLETE" guideline="12229" dic="2061"/>
+   </ref>
+   <ref ref="DRAmRq">
+    <data type="INPUT-AUTONUMERIC" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="DRAmMr">
+    <data type="INPUT-AUTONUMERIC" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="DRAm_EMP">
+    <data label="EMPTY_LABEL" type="LABEL"/>
+   </ref>
+   <ref ref="DRAmFr">
+    <data type="INPUT-AUTONUMERIC" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="DRAmFU">
+    <data type="INPUT-AUTONUMERIC" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="HOAmRq">
+    <data type="INPUT-AUTONUMERIC" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="HOAmMr">
+    <data type="INPUT-AUTONUMERIC" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="HOA_EMP">
+    <data label="EMPTY_LABEL" type="LABEL"/>
+   </ref>
+   <ref ref="HOAmFr">
+    <data type="INPUT-AUTONUMERIC" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="HOAmFU">
+    <data type="INPUT-AUTONUMERIC" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="ODAmRq">
+    <data type="INPUT-AUTONUMERIC" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="AreaGeo_CLU">
+    <data label="12231" type="INPUT-MC" guideline="12232" dic="2057"/>
+   </ref>
+   <ref ref="ODAmMr">
+    <data type="INPUT-AUTONUMERIC" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="ODA_EMP">
+    <data label="EMPTY_LABEL" type="LABEL"/>
+   </ref>
+   <ref ref="ODAmFr">
+    <data type="INPUT-AUTONUMERIC" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="ODAmFU">
+    <data type="INPUT-AUTONUMERIC" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="BFAmRq">
+    <data label="EMPTY_LABEL" type="LABEL"/>
+   </ref>
+   <ref ref="IPIr">
+    <data label="11860" type="RTE" guideline="13142"/>
+   </ref>
+   <ref ref="BFAmMr">
+    <data label="EMPTY_LABEL" type="LABEL"/>
+   </ref>
+   <ref ref="BFA_EMP">
+    <data label="EMPTY_LABEL" type="LABEL"/>
+   </ref>
+   <ref ref="BFAmFr">
+    <data type="INPUT-AUTONUMERIC" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="BFAmFU">
+    <data type="INPUT-AUTONUMERIC" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="AreaGeo_NAM">
+    <data label="12236" type="INPUT-TEXT" guideline="12237"/>
+   </ref>
+   <ref ref="ECAmRq">
+    <data type="INPUT-AUTONUMERIC" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="ECAmMr">
+    <data type="INPUT-AUTONUMERIC" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="ECA_EMP">
+    <data label="EMPTY_LABEL" type="LABEL"/>
+   </ref>
+   <ref ref="ECAmFr">
+    <data type="INPUT-AUTONUMERIC" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="ECAmFU">
+    <data type="INPUT-AUTONUMERIC" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="TFprocRQ">
+    <data type="INPUT-AUTONUMERIC" symbol="10417" decimal="2"/>
+   </ref>
+   <ref ref="TFprocMR">
+    <data type="INPUT-AUTONUMERIC" symbol="10417" decimal="2"/>
+   </ref>
+   <ref ref="TFproc_EMP">
+    <data label="EMPTY_LABEL" type="LABEL"/>
+   </ref>
+   <ref ref="TFprocFR">
+    <data type="INPUT-AUTONUMERIC" symbol="10417" decimal="2"/>
+   </ref>
+   <ref ref="TFprocFU">
+    <data type="INPUT-AUTONUMERIC" symbol="10417" decimal="2"/>
+   </ref>
+   <ref ref="TFRq">
+    <data type="INPUT-AUTONUMERIC" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="AreaGeo_DET">
+    <data label="12240" type="RTE" guideline="12241"/>
+   </ref>
+   <ref ref="TFMr">
+    <data type="INPUT-AUTONUMERIC" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="TFM_EMP">
+    <data label="EMPTY_LABEL" type="LABEL"/>
+   </ref>
+   <ref ref="TFFr">
+    <data type="INPUT-AUTONUMERIC" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="TFFU">
+    <data type="INPUT-AUTONUMERIC" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="FIN100Co">
+    <data label="12120" type="RTE" guideline="12121"/>
+   </ref>
+   <ref ref="annex102">
+    <data label="12016" type="LABEL"/>
+   </ref>
+   <ref ref="CIK">
+    <data label="12124" type="RTE" guideline="12125"/>
+   </ref>
+   <ref ref="COFINOD">
+    <data label="12127" type="RTE" guideline="12128"/>
+   </ref>
+   <ref ref="VATY">
+    <data label="12130" type="INPUT-RADIO" dic="2046"/>
+   </ref>
+   <ref ref="VATCo">
+    <data label="12133" type="RTE" guideline="12134"/>
+   </ref>
+   <ref ref="AreaLoc_HEAD">
+    <data label="12243" type="LABEL" guideline="12982"/>
+   </ref>
+   <ref ref="HQstaff">
+    <data label="12149" type="INPUT-RADIO" dic="2004"/>
+   </ref>
+   <ref ref="HQstaffCo">
+    <data label="12152" type="RTE" guideline="12153"/>
+   </ref>
+   <ref ref="AreaLoc_REP">
+    <data label="11342" type="TABLE"/>
+    <cols>
+     <data label="12256"/>
+     <data label="12261"/>
+     <data label="12269"/>
+     <data label="12272"/>
+    </cols>
+   </ref>
+   <ref ref="AreaLoc_NAM">
+    <data type="INPUT-TEXT" guideline="12258"/>
+   </ref>
+   <ref ref="AreaLoc_ADM">
+    <data type="TEXTAREA" guideline="12262"/>
+   </ref>
+   <ref ref="AreaLoc_DET">
+    <data type="TEXTAREA" guideline="12270"/>
+   </ref>
+   <ref ref="AreaLoc_TYP">
+    <data type="DROPDOWN" dic="2058"/>
+   </ref>
+   <ref ref="AreaBen_HEAD">
+    <data label="12276" type="LABEL"/>
+   </ref>
+   <ref ref="AreaBen_TAB1">
+    <data label="12278" type="STATIC-TABLE" guideline="12333"/>
+   </ref>
+   <ref ref="AreaBen_TAB1_empty">
+    <data label="EMPTY_LABEL" type="LABEL"/>
+   </ref>
+   <ref ref="AreaBen_TAB1_L_1">
+    <data label="12285" type="LABEL"/>
+   </ref>
+   <ref ref="AreaBen_TAB1_L_2">
+    <data label="12283" type="LABEL"/>
+   </ref>
+   <ref ref="AreaBen_TAB1_L_3">
+    <data label="12284" type="LABEL"/>
+   </ref>
+   <ref ref="AreaBen_TAB1_TH_1">
+    <data label="12587" type="LABEL"/>
+   </ref>
+   <ref ref="AreaBen_CT1">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="AreaBen_CF1">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="AreaBen_CM1">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="AreaBen_TAB2">
+    <data label="12287" type="STATIC-TABLE"/>
+   </ref>
+   <ref ref="AreaBen_TAB2_empty">
+    <data label="EMPTY_LABEL" type="LABEL"/>
+   </ref>
+   <ref ref="AreaBen_TAB2_L_1">
+    <data label="12292" type="LABEL"/>
+   </ref>
+   <ref ref="AreaBen_TAB2_L_2">
+    <data label="12293" type="LABEL"/>
+   </ref>
+   <ref ref="AreaBen_TAB2_L_3">
+    <data label="12294" type="LABEL"/>
+   </ref>
+   <ref ref="AreaBen_TAB2_L_4">
+    <data label="12295" type="LABEL"/>
+   </ref>
+   <ref ref="AreaBen_TAB2_TH_1">
+    <data label="12992" type="LABEL"/>
+   </ref>
+   <ref ref="AreaBen_TAB2_TH_2">
+    <data label="12296" type="LABEL"/>
+   </ref>
+   <ref ref="AreaBen_TAB2_TH_3">
+    <data label="12297" type="LABEL"/>
+   </ref>
+   <ref ref="AreaBen_GAT1">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="AreaBen_GAF1">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="AreaBen_GAM1">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="IPTYP">
+    <data label="11773" type="DROPDOWN" dic="2060"/>
+   </ref>
+   <ref ref="AreaBen_GAT2">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="AreaBen_GAF2">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="IPN">
+    <data label="11781" type="TEXTAREA" guideline="11782"/>
+   </ref>
+   <ref ref="IPA">
+    <data label="11799" type="RTE" guideline="11800"/>
+   </ref>
+   <ref ref="AreaBen_GAM2">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="AreaBen_GAT3">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="IPST">
+    <data label="11803" type="DROPDOWN" dic="2041"/>
+   </ref>
+   <ref ref="AreaBen_GAF3">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="IPLNAY">
+    <data label="13187" type="INPUT-RADIO" dic="2004" guideline="13188"/>
+   </ref>
+   <ref ref="IPLNACo">
+    <data label="13191" type="RTE"/>
+   </ref>
+   <ref ref="IPCo">
+    <data label="11807" type="RTE"/>
+   </ref>
+   <ref ref="AreaBen_GAM3">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="AreaBen_GAT4">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="AreaBen_GAF4">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="IPID">
+    <data label="11777" type="DROPDOWN" guideline="13136" dic="2065"/>
+   </ref>
+   <ref ref="AreaBen_GAM4">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="IPAm">
+    <data label="11785" type="INPUT-AUTONUMERIC" guideline="11786" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="IPAmFr">
+    <data label="11789" type="INPUT-AUTONUMERIC" guideline="11790" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="IP_VAL">
+    <data label="11925" type="RTE" guideline="11922"/>
+   </ref>
+   <ref ref="IP_VALFr">
+    <data label="11929" type="RTE" guideline="11930"/>
+   </ref>
+   <ref ref="IPLNAFDY">
+    <data label="13222" type="INPUT-RADIO" dic="2035" guideline="13223"/>
+   </ref>
+   <ref ref="IPLNAFDYFr">
+    <data label="13226" type="INPUT-RADIO" dic="2004" guideline="13227"/>
+   </ref>
+   <ref ref="AreaBen_TAB3">
+    <data label="12299" type="STATIC-TABLE" guideline="12335"/>
+   </ref>
+   <ref ref="AreaBen_TAB3_empty">
+    <data label="EMPTY_LABEL" type="LABEL"/>
+   </ref>
+   <ref ref="AreaBen_TAB3_L_1">
+    <data label="12587" type="LABEL"/>
+   </ref>
+   <ref ref="AreaBen_TAB3_TH_1">
+    <data label="12993" type="LABEL"/>
+   </ref>
+   <ref ref="AreaBen_TAB3_TH_2">
+    <data label="12304" type="LABEL"/>
+   </ref>
+   <ref ref="AreaBen_TAB3_TH_3">
+    <data label="12305" type="LABEL"/>
+   </ref>
+   <ref ref="AreaBen_DT1">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="IPLNAIDCAm">
+    <data label="13195" type="INPUT-AUTONUMERIC" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="IPLNAIDCCo">
+    <data label="13199" type="RTE"/>
+   </ref>
+   <ref ref="IPLNAIDCAmFr">
+    <data label="13203" type="INPUT-AUTONUMERIC" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="IPLNAIDCCoFr">
+    <data label="13207" type="RTE"/>
+   </ref>
+   <ref ref="AreaBen_DF1">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="AreaBen_DM1">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="AreaBen_TAB4">
+    <data label="12318" type="STATIC-TABLE" guideline="12336"/>
+   </ref>
+   <ref ref="AreaBen_TAB4_empty">
+    <data label="EMPTY_LABEL" type="LABEL"/>
+   </ref>
+   <ref ref="AreaBen_TAB4_L_1">
+    <data label="12324" type="LABEL"/>
+   </ref>
+   <ref ref="AreaBen_TAB4_L_2">
+    <data label="12325" type="LABEL"/>
+   </ref>
+   <ref ref="AreaBen_TAB4_L_3">
+    <data label="12326" type="LABEL"/>
+   </ref>
+   <ref ref="AreaBen_TAB4_L_4">
+    <data label="12327" type="LABEL"/>
+   </ref>
+   <ref ref="AreaBen_TAB4_L_5">
+    <data label="9975" type="LABEL"/>
+   </ref>
+   <ref ref="AreaBen_TAB4_L_6">
+    <data label="12328" type="LABEL"/>
+   </ref>
+   <ref ref="AreaBen_TAB4_L_7">
+    <data label="12329" type="LABEL"/>
+   </ref>
+   <ref ref="AreaBen_TAB4_TH_1">
+    <data label="12587" type="LABEL"/>
+   </ref>
+   <ref ref="IPAV_IP">
+    <data label="11819" type="RTE" guideline="13138"/>
+   </ref>
+   <ref ref="IPLNACAPA">
+    <data label="13211" type="RTE" guideline="13212"/>
+   </ref>
+   <ref ref="IPCRD_IP">
+    <data label="11815" type="RTE" guideline="13137"/>
+   </ref>
+   <ref ref="AreaBen_LP1">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="AreaBen_ID1">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="IPLEVEL">
+    <data label="13215" type="DROPDOWN" guideline="13216" dic="2067"/>
+   </ref>
+   <ref ref="AreaBen_AS1">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="AreaBen_OP1">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="AreaBen_EMP">
+    <data label="EMPTY_LABEL" type="LABEL"/>
+   </ref>
+   <ref ref="IP_IP_Ir">
+    <data label="11838" type="RTE" guideline="13139"/>
+   </ref>
+   <ref ref="IPFr">
+    <data label="11835" type="RTE" guideline="13140"/>
+   </ref>
+   <ref ref="AreaBen_RE1">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="AreaBen_CA1">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="AreaBen_TAB5">
+    <data label="12310" type="STATIC-TABLE"/>
+   </ref>
+   <ref ref="AreaBen_TAB5_empty">
+    <data label="EMPTY_LABEL" type="LABEL"/>
+   </ref>
+   <ref ref="AreaBen_TAB5_L_1">
+    <data label="12316" type="LABEL"/>
+   </ref>
+   <ref ref="AreaBen_TAB5_L_2">
+    <data label="12317" type="LABEL"/>
+   </ref>
+   <ref ref="AreaBen_TAB5_TH_1">
+    <data label="12587" type="LABEL"/>
+   </ref>
+   <ref ref="AreaBen_LO1">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="AreaBen_IN1">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="AreaSec_HEAD">
+    <data label="12331" type="LABEL"/>
+   </ref>
+   <ref ref="AreaSec_REP">
+    <data label="12447" type="TABS"/>
+   </ref>
+   <ref ref="AreaSec_SEC">
+    <data label="12454" type="DROPDOWN" guideline="12456" dic="2014"/>
+   </ref>
+   <ref ref="AreaSec_LOC">
+    <data label="12458" type="INPUT-CHECKBOXES" guideline="12460" dic="DYNA_AREASEC_LOC"/>
+   </ref>
+   <ref ref="AreaSec_BUD">
+    <data label="12440" type="INPUT-AUTONUMERIC" guideline="12446" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="AreaSec_TAB1">
+    <data label="12410" type="STATIC-TABLE" guideline="12418"/>
+   </ref>
+   <ref ref="AreaSec_TAB1_empty">
+    <data label="EMPTY_LABEL" type="LABEL"/>
+   </ref>
+   <ref ref="AreaSec_TAB1_L_1">
+    <data label="12417" type="LABEL"/>
+   </ref>
+   <ref ref="AreaSec_TAB1_L_2">
+    <data label="12404" type="LABEL"/>
+   </ref>
+   <ref ref="AreaSec_TAB1_L_3">
+    <data label="12416" type="LABEL"/>
+   </ref>
+   <ref ref="AreaSec_TAB1_TH_1">
+    <data label="12587" type="LABEL"/>
+   </ref>
+   <ref ref="AreaSec_ST1">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="AreaSec_SF1">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="AreaSec_SM1">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="AreaSec_TAB2">
+    <data label="12394" type="STATIC-TABLE" guideline="12407"/>
+   </ref>
+   <ref ref="AreaSec_TAB2_empty">
+    <data label="EMPTY_LABEL" type="LABEL"/>
+   </ref>
+   <ref ref="AreaSec_TAB2_L_1">
+    <data label="12400" type="LABEL"/>
+   </ref>
+   <ref ref="AreaSec_TAB2_L_2">
+    <data label="12401" type="LABEL"/>
+   </ref>
+   <ref ref="AreaSec_TAB2_L_3">
+    <data label="12402" type="LABEL"/>
+   </ref>
+   <ref ref="AreaSec_TAB2_L_4">
+    <data label="12403" type="LABEL"/>
+   </ref>
+   <ref ref="AreaSec_TAB2_TH_1">
+    <data label="12405" type="LABEL"/>
+   </ref>
+   <ref ref="AreaSec_TAB2_TH_2">
+    <data label="12408" type="LABEL"/>
+   </ref>
+   <ref ref="AreaSec_TMAC">
+    <data type="INPUT-AUTONUMERIC" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="AreaSec_TMBC">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="AreaSec_TMAV">
+    <data type="INPUT-AUTONUMERIC" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="AreaSec_TMBV">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="AreaSec_TMAK">
+    <data type="INPUT-AUTONUMERIC" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="AreaSec_TMBK">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="AreaSec_TMAN">
+    <data type="INPUT-AUTONUMERIC" symbol="10416" decimal="2"/>
+   </ref>
+   <ref ref="AreaSec_EMP">
+    <data label="EMPTY_LABEL" type="LABEL"/>
+   </ref>
+   <ref ref="AreaSec_NO_CASH">
+    <data label="12683" type="RTE"/>
+   </ref>
+   <ref ref="AreaSec_CASH">
+    <data label="12419" type="INPUT-AUTONUMERIC" guideline="12421" symbol="10417" decimal="2"/>
+   </ref>
+   <ref ref="AreaSec_TAB3">
+    <data label="12382" type="STATIC-TABLE" guideline="12393"/>
+   </ref>
+   <ref ref="AreaSec_TAB3_empty">
+    <data label="EMPTY_LABEL" type="LABEL"/>
+   </ref>
+   <ref ref="AreaSec_TAB3_L_1">
+    <data label="12388" type="LABEL"/>
+   </ref>
+   <ref ref="AreaSec_TAB3_L_2">
+    <data label="12389" type="LABEL"/>
+   </ref>
+   <ref ref="AreaSec_TAB3_L_3">
+    <data label="12390" type="LABEL"/>
+   </ref>
+   <ref ref="AreaSec_TAB3_TH_1">
+    <data label="12391" type="LABEL"/>
+   </ref>
+   <ref ref="AreaSec_TAB3_TH_2">
+    <data label="12588" type="LABEL"/>
+   </ref>
+   <ref ref="AreaSec_EDF1">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="AreaSec_EDM1">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="AreaSec_EDF2">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="AreaSec_EDM2">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="AreaSec_EDF3">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="AreaSec_EDM3">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="AreaSec_TAB4">
+    <data label="12370" type="STATIC-TABLE" guideline="12381"/>
+   </ref>
+   <ref ref="AreaSec_TAB4_empty">
+    <data label="EMPTY_LABEL" type="LABEL"/>
+   </ref>
+   <ref ref="AreaSec_TAB4_L_1">
+    <data label="12376" type="LABEL"/>
+   </ref>
+   <ref ref="AreaSec_TAB4_L_2">
+    <data label="12377" type="LABEL"/>
+   </ref>
+   <ref ref="AreaSec_TAB4_L_3">
+    <data label="12378" type="LABEL"/>
+   </ref>
+   <ref ref="AreaSec_TAB4_L_4">
+    <data label="12379" type="LABEL"/>
+   </ref>
+   <ref ref="AreaSec_TAB4_L_5">
+    <data label="12380" type="LABEL"/>
+   </ref>
+   <ref ref="AreaSec_TAB4_TH_1">
+    <data label="12587" type="LABEL"/>
+   </ref>
+   <ref ref="AreaSec_HE1">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="AreaSec_HE2">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="AreaSec_HE3">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="AreaSec_HE4">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="AreaSec_HE5">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="AreaSec_TAB5">
+    <data label="12359" type="STATIC-TABLE" guideline="12369"/>
+   </ref>
+   <ref ref="AreaSec_TAB5_empty">
+    <data label="EMPTY_LABEL" type="LABEL"/>
+   </ref>
+   <ref ref="AreaSec_TAB5_L_1">
+    <data label="12365" type="LABEL"/>
+   </ref>
+   <ref ref="AreaSec_TAB5_L_2">
+    <data label="12366" type="LABEL"/>
+   </ref>
+   <ref ref="AreaSec_TAB5_L_3">
+    <data label="12367" type="LABEL"/>
+   </ref>
+   <ref ref="AreaSec_TAB5_L_4">
+    <data label="12368" type="LABEL"/>
+   </ref>
+   <ref ref="AreaSec_TAB5_TH_1">
+    <data label="12587" type="LABEL"/>
+   </ref>
+   <ref ref="AreaSec_NU1">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="AreaSec_NU2">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="AreaSec_NU3">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="AreaSec_NU4">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="AreaSec_TAB6">
+    <data label="12348" type="STATIC-TABLE" guideline="12351"/>
+   </ref>
+   <ref ref="AreaSec_TAB6_empty">
+    <data label="EMPTY_LABEL" type="LABEL"/>
+   </ref>
+   <ref ref="AreaSec_TAB6_L_1">
+    <data label="12357" type="LABEL"/>
+   </ref>
+   <ref ref="AreaSec_TAB6_TH_1">
+    <data label="12587" type="LABEL"/>
+   </ref>
+   <ref ref="AreaSec_PR1">
+    <data type="INPUT-AUTONUMERIC" decimal="0"/>
+   </ref>
+   <ref ref="AreaBen_DET">
+    <data label="12508" type="RTE" guideline="12509"/>
+   </ref>
+  </refs>
+ </config>
+ <vars>
+  <doctyp label="THEADER1">MR</doctyp>
+  <action_type label="THEADER2">Non-emergency action</action_type>
+  <partner_type label="THEADER3">NGO</partner_type>
+  <edoc_ref label="THEADER4">2026/00001/MR/01/01</edoc_ref>
+  <agreement_num label="THEADER5">ECHO/XX/BUD/2026/00001</agreement_num>
+  <project_cr_dt label="THEADER6">01/01/2026</project_cr_dt>
+  <fpa label="THEADER11">2021</fpa>
+  <id>1</id>
+ </vars>
+ <edoc>
+  <chapters>
+   <chapter label="11112" name="chapter1">
+    <element ref="HO" uid="1"><![CDATA[Invented line 1]]></element>
+    <element ref="AT" uid="2"><![CDATA[Invented line 2]]></element>
+    <element ref="heading15" uid="3"/>
+    <element ref="ASD" uid="4">2026-02-01</element>
+    <element ref="ADM" uid="5">1004</element>
+    <element ref="ADD" uid="6">1005</element>
+    <element ref="NS" uid="7"><![CDATA[<p><span>Invented text 6</span></p><ul><li>point 6a</li><li>point 6b</li></ul>]]></element>
+    <element ref="NSIr" uid="8"><![CDATA[<p><span>Invented text 7</span></p><ul><li>point 7a</li><li>point 7b</li></ul>]]></element>
+    <element ref="DCSREF" uid="9">ECHO/XX/BUD/2020/91001</element>
+    <element ref="HOCoMr" uid="10"><![CDATA[<p><span>Invented text 9</span></p><ul><li>point 9a</li><li>point 9b</li></ul>]]></element>
+   </chapter>
+   <chapter label="11318" group="AREA" name="chapter2">
+    <element ref="AreaGeo_INST" uid="11">1</element>
+    <element ref="AreaGeo_HEAD" uid="12">1</element>
+    <element ref="AreaGeo_CTR" uid="13">AFG;1</element>
+    <element ref="AreaGeo_CLU" uid="14">AFG;1,ALB;1</element>
+    <element ref="AreaGeo_NAM" uid="15"><![CDATA[Invented line 12]]></element>
+    <element ref="AreaGeo_DET" uid="16"><![CDATA[<p><span>Invented text 13</span></p><ul><li>point 13a</li><li>point 13b</li></ul>]]></element>
+    <element ref="AreaLoc_HEAD" uid="17">1</element>
+    <element ref="AreaLoc_REP" uid="18">
+     <data>
+      <row uid="x">
+       <grp>
+        <element ref="AreaLoc_NAM" uid="19"><![CDATA[Invented line 14]]></element>
+        <element ref="AreaLoc_ADM" uid="20"><![CDATA[Invented line 15]]></element>
+        <element ref="AreaLoc_DET" uid="21"><![CDATA[Invented line 16]]></element>
+        <element ref="AreaLoc_TYP" uid="22">0</element>
+       </grp>
+      </row>
+      <row uid="x">
+       <grp>
+        <element ref="AreaLoc_NAM" uid="23"><![CDATA[Invented line 18]]></element>
+        <element ref="AreaLoc_ADM" uid="24"><![CDATA[Invented line 19]]></element>
+        <element ref="AreaLoc_DET" uid="25"><![CDATA[Invented line 20]]></element>
+        <element ref="AreaLoc_TYP" uid="26">1</element>
+       </grp>
+      </row>
+     </data>
+    </element>
+    <element ref="AreaBen_HEAD" uid="27">1</element>
+    <element ref="AreaBen_TAB1" uid="28">
+     <data>
+      <row uid="22">
+       <grp>
+        <element ref="AreaBen_TAB1_empty" uid="29"/>
+        <element ref="AreaBen_TAB1_TH_1" uid="30"/>
+       </grp>
+      </row>
+      <row uid="25">
+       <grp>
+        <element ref="AreaBen_TAB1_L_1" uid="31"/>
+        <element ref="AreaBen_CT1" uid="32">1022</element>
+       </grp>
+      </row>
+      <row uid="28">
+       <grp>
+        <element ref="AreaBen_TAB1_L_2" uid="33"/>
+        <element ref="AreaBen_CF1" uid="34">1023</element>
+       </grp>
+      </row>
+      <row uid="31">
+       <grp>
+        <element ref="AreaBen_TAB1_L_3" uid="35"/>
+        <element ref="AreaBen_CM1" uid="36">1024</element>
+       </grp>
+      </row>
+     </data>
+    </element>
+    <element ref="AreaBen_TAB2" uid="37">
+     <data>
+      <row uid="35">
+       <grp>
+        <element ref="AreaBen_TAB2_empty" uid="38"/>
+        <element ref="AreaBen_TAB2_TH_1" uid="39"/>
+        <element ref="AreaBen_TAB2_TH_2" uid="40"/>
+        <element ref="AreaBen_TAB2_TH_3" uid="41"/>
+       </grp>
+      </row>
+      <row uid="40">
+       <grp>
+        <element ref="AreaBen_TAB2_L_1" uid="42"/>
+        <element ref="AreaBen_GAT1" uid="43">1025</element>
+        <element ref="AreaBen_GAF1" uid="44">1026</element>
+        <element ref="AreaBen_GAM1" uid="45">1027</element>
+       </grp>
+      </row>
+      <row uid="45">
+       <grp>
+        <element ref="AreaBen_TAB2_L_2" uid="46"/>
+        <element ref="AreaBen_GAT2" uid="47">1028</element>
+        <element ref="AreaBen_GAF2" uid="48">1029</element>
+        <element ref="AreaBen_GAM2" uid="49">1030</element>
+       </grp>
+      </row>
+      <row uid="50">
+       <grp>
+        <element ref="AreaBen_TAB2_L_3" uid="50"/>
+        <element ref="AreaBen_GAT3" uid="51">1031</element>
+        <element ref="AreaBen_GAF3" uid="52">1032</element>
+        <element ref="AreaBen_GAM3" uid="53">1033</element>
+       </grp>
+      </row>
+      <row uid="55">
+       <grp>
+        <element ref="AreaBen_TAB2_L_4" uid="54"/>
+        <element ref="AreaBen_GAT4" uid="55">1034</element>
+        <element ref="AreaBen_GAF4" uid="56">1035</element>
+        <element ref="AreaBen_GAM4" uid="57">1036</element>
+       </grp>
+      </row>
+     </data>
+    </element>
+    <element ref="AreaBen_TAB3" uid="58">
+     <data>
+      <row uid="61">
+       <grp>
+        <element ref="AreaBen_TAB3_empty" uid="59"/>
+        <element ref="AreaBen_TAB3_TH_1" uid="60"/>
+        <element ref="AreaBen_TAB3_TH_2" uid="61"/>
+        <element ref="AreaBen_TAB3_TH_3" uid="62"/>
+       </grp>
+      </row>
+      <row uid="66">
+       <grp>
+        <element ref="AreaBen_TAB3_L_1" uid="63"/>
+        <element ref="AreaBen_DT1" uid="64">1037</element>
+        <element ref="AreaBen_DF1" uid="65">1038</element>
+        <element ref="AreaBen_DM1" uid="66">1039</element>
+       </grp>
+      </row>
+     </data>
+    </element>
+    <element ref="AreaBen_TAB4" uid="67">
+     <data>
+      <row uid="72">
+       <grp>
+        <element ref="AreaBen_TAB4_empty" uid="68"/>
+        <element ref="AreaBen_TAB4_TH_1" uid="69"/>
+       </grp>
+      </row>
+      <row uid="75">
+       <grp>
+        <element ref="AreaBen_TAB4_L_1" uid="70"/>
+        <element ref="AreaBen_LP1" uid="71">1040</element>
+       </grp>
+      </row>
+      <row uid="78">
+       <grp>
+        <element ref="AreaBen_TAB4_L_2" uid="72"/>
+        <element ref="AreaBen_ID1" uid="73">1041</element>
+       </grp>
+      </row>
+      <row uid="81">
+       <grp>
+        <element ref="AreaBen_TAB4_L_3" uid="74"/>
+        <element ref="AreaBen_AS1" uid="75">1042</element>
+       </grp>
+      </row>
+      <row uid="84">
+       <grp>
+        <element ref="AreaBen_TAB4_L_4" uid="76"/>
+        <element ref="AreaBen_OP1" uid="77">1043</element>
+       </grp>
+      </row>
+      <row uid="87">
+       <grp>
+        <element ref="AreaBen_TAB4_L_5" uid="78"/>
+        <element ref="AreaBen_EMP" uid="79">1</element>
+       </grp>
+      </row>
+      <row uid="90">
+       <grp>
+        <element ref="AreaBen_TAB4_L_6" uid="80"/>
+        <element ref="AreaBen_RE1" uid="81">1044</element>
+       </grp>
+      </row>
+      <row uid="93">
+       <grp>
+        <element ref="AreaBen_TAB4_L_7" uid="82"/>
+        <element ref="AreaBen_CA1" uid="83">1045</element>
+       </grp>
+      </row>
+     </data>
+    </element>
+    <element ref="AreaBen_TAB5" uid="84">
+     <data>
+      <row uid="97">
+       <grp>
+        <element ref="AreaBen_TAB5_empty" uid="85"/>
+        <element ref="AreaBen_TAB5_TH_1" uid="86"/>
+       </grp>
+      </row>
+      <row uid="100">
+       <grp>
+        <element ref="AreaBen_TAB5_L_1" uid="87"/>
+        <element ref="AreaBen_LO1" uid="88">1046</element>
+       </grp>
+      </row>
+      <row uid="103">
+       <grp>
+        <element ref="AreaBen_TAB5_L_2" uid="89"/>
+        <element ref="AreaBen_IN1" uid="90">1047</element>
+       </grp>
+      </row>
+     </data>
+    </element>
+    <element ref="AreaSec_HEAD" uid="91">1</element>
+    <element ref="AreaSec_REP" uid="92">
+     <data>
+      <row uid="x">
+       <grp>
+        <element ref="AreaSec_SEC" uid="93">1</element>
+        <element ref="AreaSec_LOC" uid="94"/>
+        <element ref="AreaSec_BUD" uid="95">1050.50</element>
+        <element ref="AreaSec_TAB1" uid="96">
+         <data>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB1_empty" uid="97"/>
+            <element ref="AreaSec_TAB1_TH_1" uid="98"/>
+           </grp>
+          </row>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB1_L_1" uid="99"/>
+            <element ref="AreaSec_ST1" uid="100">1051</element>
+           </grp>
+          </row>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB1_L_2" uid="101"/>
+            <element ref="AreaSec_SF1" uid="102">1052</element>
+           </grp>
+          </row>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB1_L_3" uid="103"/>
+            <element ref="AreaSec_SM1" uid="104">1053</element>
+           </grp>
+          </row>
+         </data>
+        </element>
+        <element ref="AreaSec_TAB2" uid="105">
+         <data>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB2_empty" uid="106"/>
+            <element ref="AreaSec_TAB2_TH_1" uid="107"/>
+            <element ref="AreaSec_TAB2_TH_2" uid="108"/>
+           </grp>
+          </row>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB2_L_1" uid="109"/>
+            <element ref="AreaSec_TMAC" uid="110">1054.50</element>
+            <element ref="AreaSec_TMBC" uid="111">1055</element>
+           </grp>
+          </row>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB2_L_2" uid="112"/>
+            <element ref="AreaSec_TMAV" uid="113">1056.50</element>
+            <element ref="AreaSec_TMBV" uid="114">1057</element>
+           </grp>
+          </row>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB2_L_3" uid="115"/>
+            <element ref="AreaSec_TMAK" uid="116">1058.50</element>
+            <element ref="AreaSec_TMBK" uid="117">1059</element>
+           </grp>
+          </row>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB2_L_4" uid="118"/>
+            <element ref="AreaSec_TMAN" uid="119">1060.50</element>
+            <element ref="AreaSec_EMP" uid="120"/>
+           </grp>
+          </row>
+         </data>
+        </element>
+        <element ref="AreaSec_NO_CASH" uid="121"><![CDATA[<p><span>Invented text 61</span></p><ul><li>point 61a</li><li>point 61b</li></ul>]]></element>
+        <element ref="AreaSec_CASH" uid="122">1062.50</element>
+        <element ref="AreaSec_TAB3" uid="123">
+         <data>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB3_empty" uid="124"/>
+            <element ref="AreaSec_TAB3_TH_1" uid="125"/>
+            <element ref="AreaSec_TAB3_TH_2" uid="126"/>
+           </grp>
+          </row>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB3_L_1" uid="127"/>
+            <element ref="AreaSec_EDF1" uid="128">1063</element>
+            <element ref="AreaSec_EDM1" uid="129">1064</element>
+           </grp>
+          </row>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB3_L_2" uid="130"/>
+            <element ref="AreaSec_EDF2" uid="131">1065</element>
+            <element ref="AreaSec_EDM2" uid="132">1066</element>
+           </grp>
+          </row>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB3_L_3" uid="133"/>
+            <element ref="AreaSec_EDF3" uid="134">1067</element>
+            <element ref="AreaSec_EDM3" uid="135">1068</element>
+           </grp>
+          </row>
+         </data>
+        </element>
+        <element ref="AreaSec_TAB4" uid="136">
+         <data>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB4_empty" uid="137"/>
+            <element ref="AreaSec_TAB4_TH_1" uid="138"/>
+           </grp>
+          </row>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB4_L_1" uid="139"/>
+            <element ref="AreaSec_HE1" uid="140">1069</element>
+           </grp>
+          </row>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB4_L_2" uid="141"/>
+            <element ref="AreaSec_HE2" uid="142">1070</element>
+           </grp>
+          </row>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB4_L_3" uid="143"/>
+            <element ref="AreaSec_HE3" uid="144">1071</element>
+           </grp>
+          </row>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB4_L_4" uid="145"/>
+            <element ref="AreaSec_HE4" uid="146">1072</element>
+           </grp>
+          </row>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB4_L_5" uid="147"/>
+            <element ref="AreaSec_HE5" uid="148">1073</element>
+           </grp>
+          </row>
+         </data>
+        </element>
+        <element ref="AreaSec_TAB5" uid="149">
+         <data>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB5_empty" uid="150"/>
+            <element ref="AreaSec_TAB5_TH_1" uid="151"/>
+           </grp>
+          </row>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB5_L_1" uid="152"/>
+            <element ref="AreaSec_NU1" uid="153">1074</element>
+           </grp>
+          </row>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB5_L_2" uid="154"/>
+            <element ref="AreaSec_NU2" uid="155">1075</element>
+           </grp>
+          </row>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB5_L_3" uid="156"/>
+            <element ref="AreaSec_NU3" uid="157">1076</element>
+           </grp>
+          </row>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB5_L_4" uid="158"/>
+            <element ref="AreaSec_NU4" uid="159">1077</element>
+           </grp>
+          </row>
+         </data>
+        </element>
+        <element ref="AreaSec_TAB6" uid="160">
+         <data>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB6_empty" uid="161"/>
+            <element ref="AreaSec_TAB6_TH_1" uid="162"/>
+           </grp>
+          </row>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB6_L_1" uid="163"/>
+            <element ref="AreaSec_PR1" uid="164">1078</element>
+           </grp>
+          </row>
+         </data>
+        </element>
+       </grp>
+      </row>
+      <row uid="x">
+       <grp>
+        <element ref="AreaSec_SEC" uid="165">2</element>
+        <element ref="AreaSec_LOC" uid="166"/>
+        <element ref="AreaSec_BUD" uid="167">1081.50</element>
+        <element ref="AreaSec_TAB1" uid="168">
+         <data>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB1_empty" uid="169"/>
+            <element ref="AreaSec_TAB1_TH_1" uid="170"/>
+           </grp>
+          </row>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB1_L_1" uid="171"/>
+            <element ref="AreaSec_ST1" uid="172">1082</element>
+           </grp>
+          </row>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB1_L_2" uid="173"/>
+            <element ref="AreaSec_SF1" uid="174">1083</element>
+           </grp>
+          </row>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB1_L_3" uid="175"/>
+            <element ref="AreaSec_SM1" uid="176">1084</element>
+           </grp>
+          </row>
+         </data>
+        </element>
+        <element ref="AreaSec_TAB2" uid="177">
+         <data>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB2_empty" uid="178"/>
+            <element ref="AreaSec_TAB2_TH_1" uid="179"/>
+            <element ref="AreaSec_TAB2_TH_2" uid="180"/>
+           </grp>
+          </row>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB2_L_1" uid="181"/>
+            <element ref="AreaSec_TMAC" uid="182">1085.50</element>
+            <element ref="AreaSec_TMBC" uid="183">1086</element>
+           </grp>
+          </row>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB2_L_2" uid="184"/>
+            <element ref="AreaSec_TMAV" uid="185">1087.50</element>
+            <element ref="AreaSec_TMBV" uid="186">1088</element>
+           </grp>
+          </row>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB2_L_3" uid="187"/>
+            <element ref="AreaSec_TMAK" uid="188">1089.50</element>
+            <element ref="AreaSec_TMBK" uid="189">1090</element>
+           </grp>
+          </row>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB2_L_4" uid="190"/>
+            <element ref="AreaSec_TMAN" uid="191">1091.50</element>
+            <element ref="AreaSec_EMP" uid="192"/>
+           </grp>
+          </row>
+         </data>
+        </element>
+        <element ref="AreaSec_NO_CASH" uid="193"><![CDATA[<p><span>Invented text 92</span></p><ul><li>point 92a</li><li>point 92b</li></ul>]]></element>
+        <element ref="AreaSec_CASH" uid="194">1093.50</element>
+        <element ref="AreaSec_TAB3" uid="195">
+         <data>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB3_empty" uid="196"/>
+            <element ref="AreaSec_TAB3_TH_1" uid="197"/>
+            <element ref="AreaSec_TAB3_TH_2" uid="198"/>
+           </grp>
+          </row>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB3_L_1" uid="199"/>
+            <element ref="AreaSec_EDF1" uid="200">1094</element>
+            <element ref="AreaSec_EDM1" uid="201">1095</element>
+           </grp>
+          </row>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB3_L_2" uid="202"/>
+            <element ref="AreaSec_EDF2" uid="203">1096</element>
+            <element ref="AreaSec_EDM2" uid="204">1097</element>
+           </grp>
+          </row>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB3_L_3" uid="205"/>
+            <element ref="AreaSec_EDF3" uid="206">1098</element>
+            <element ref="AreaSec_EDM3" uid="207">1099</element>
+           </grp>
+          </row>
+         </data>
+        </element>
+        <element ref="AreaSec_TAB4" uid="208">
+         <data>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB4_empty" uid="209"/>
+            <element ref="AreaSec_TAB4_TH_1" uid="210"/>
+           </grp>
+          </row>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB4_L_1" uid="211"/>
+            <element ref="AreaSec_HE1" uid="212">1100</element>
+           </grp>
+          </row>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB4_L_2" uid="213"/>
+            <element ref="AreaSec_HE2" uid="214">1101</element>
+           </grp>
+          </row>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB4_L_3" uid="215"/>
+            <element ref="AreaSec_HE3" uid="216">1102</element>
+           </grp>
+          </row>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB4_L_4" uid="217"/>
+            <element ref="AreaSec_HE4" uid="218">1103</element>
+           </grp>
+          </row>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB4_L_5" uid="219"/>
+            <element ref="AreaSec_HE5" uid="220">1104</element>
+           </grp>
+          </row>
+         </data>
+        </element>
+        <element ref="AreaSec_TAB5" uid="221">
+         <data>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB5_empty" uid="222"/>
+            <element ref="AreaSec_TAB5_TH_1" uid="223"/>
+           </grp>
+          </row>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB5_L_1" uid="224"/>
+            <element ref="AreaSec_NU1" uid="225">1105</element>
+           </grp>
+          </row>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB5_L_2" uid="226"/>
+            <element ref="AreaSec_NU2" uid="227">1106</element>
+           </grp>
+          </row>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB5_L_3" uid="228"/>
+            <element ref="AreaSec_NU3" uid="229">1107</element>
+           </grp>
+          </row>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB5_L_4" uid="230"/>
+            <element ref="AreaSec_NU4" uid="231">1108</element>
+           </grp>
+          </row>
+         </data>
+        </element>
+        <element ref="AreaSec_TAB6" uid="232">
+         <data>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB6_empty" uid="233"/>
+            <element ref="AreaSec_TAB6_TH_1" uid="234"/>
+           </grp>
+          </row>
+          <row uid="x">
+           <grp>
+            <element ref="AreaSec_TAB6_L_1" uid="235"/>
+            <element ref="AreaSec_PR1" uid="236">1109</element>
+           </grp>
+          </row>
+         </data>
+        </element>
+       </grp>
+      </row>
+     </data>
+    </element>
+    <element ref="AreaBen_DET" uid="237"><![CDATA[<p><span>Invented text 110</span></p><ul><li>point 110a</li><li>point 110b</li></ul>]]></element>
+   </chapter>
+   <chapter label="12953" name="chapter3">
+    <element ref="PA" uid="238"><![CDATA[<p><span>Invented text 111</span></p><ul><li>point 111a</li><li>point 111b</li></ul>]]></element>
+    <element ref="SOA" uid="239"><![CDATA[<p><span>Invented text 112</span></p><ul><li>point 112a</li><li>point 112b</li></ul>]]></element>
+   </chapter>
+   <chapter label="11319" name="chapter4">
+    <element ref="NAM" uid="240"><![CDATA[<p><span>Invented text 113</span></p><ul><li>point 113a</li><li>point 113b</li></ul>]]></element>
+    <element ref="annex314" uid="241"/>
+    <element ref="NAPA" uid="242"><![CDATA[<p>Children &lt;5 years, adults &gt;18, and <b>pregnant women</b>.</p><ol><li>First priority</li><li>Second priority</li></ol><p>Contact: Ângela.</p>]]></element>
+    <element ref="NARA" uid="243"><![CDATA[<ol><li>Restarted one</li><li>Restarted two<ul><li>Nested detail</li></ul></li></ol><table><tr><th>Area</th><th>People</th></tr><tr><td>North</td><td>1200</td></tr></table>]]></element>
+    <element ref="DPIA" uid="244">1</element>
+    <element ref="DPIACo" uid="245"><![CDATA[<p><span>Invented text 117</span></p><ul><li>point 117a</li><li>point 117b</li></ul>]]></element>
+    <element ref="NAIr" uid="246"><![CDATA[<p><span>Invented text 118</span></p><ul><li>point 118a</li><li>point 118b</li></ul>]]></element>
+   </chapter>
+   <chapter label="11345" name="chapter5">
+    <element ref="BFSC" uid="247"><![CDATA[<p><span>Invented text 119</span></p><ul><li>point 119a</li><li>point 119b</li></ul>]]></element>
+    <element ref="BFINV" uid="248"><![CDATA[<p><span>Invented text 120</span></p><ul><li>point 120a</li><li>point 120b</li></ul>]]></element>
+    <element ref="TGY" uid="249">1</element>
+    <element ref="TG" uid="250">I,A</element>
+    <element ref="TGTXT" uid="251"><![CDATA[<p><span>Invented text 123</span></p><ul><li>point 123a</li><li>point 123b</li></ul>]]></element>
+    <element ref="BFCoIr" uid="252"><![CDATA[<p><span>Invented text 124</span></p><ul><li>point 124a</li><li>point 124b</li></ul>]]></element>
+   </chapter>
+   <chapter label="11375" name="chapter6">
+    <element ref="heading511" uid="253"/>
+    <element ref="PM_APPLICABLE" uid="254">1</element>
+    <element ref="PM_GAA" uid="255">1</element>
+    <element ref="PM_ADA" uid="256">1</element>
+    <element ref="PM_PMNE" uid="257">1</element>
+    <element ref="PM_AP" uid="258">1</element>
+    <element ref="PM_IM" uid="259">0</element>
+    <element ref="QMCo" uid="260"><![CDATA[<p><span>Invented text 131</span></p><ul><li>point 131a</li><li>point 131b</li></ul>]]></element>
+    <element ref="QMCoIr" uid="261"><![CDATA[<p><span>Invented text 132</span></p><ul><li>point 132a</li><li>point 132b</li></ul>]]></element>
+   </chapter>
+   <chapter label="11528" name="chapter7">
+    <element ref="PO" uid="262"><![CDATA[Invented line 133]]></element>
+    <element ref="SOT" uid="263"><![CDATA[<p><span>Invented text 134</span></p><ul><li>point 134a</li><li>point 134b</li></ul>]]></element>
+    <element ref="SOI" uid="264">
+     <data>
+      <row uid="x">
+       <grp>
+        <element ref="SOITYP" uid="265">0</element>
+        <element ref="SOISD" uid="266"><![CDATA[Invented line 136]]></element>
+        <element ref="SOIS" uid="267"><![CDATA[Invented line 137]]></element>
+        <element ref="SOIVB" uid="268">1138.50</element>
+        <element ref="SOIV" uid="269">1139.50</element>
+        <element ref="SOIVIr" uid="270">1140.50</element>
+        <element ref="SOIVFr" uid="271">1141.50</element>
+        <element ref="SOICo" uid="272"><![CDATA[<p><span>Invented text 142</span></p><ul><li>point 142a</li><li>point 142b</li></ul>]]></element>
+        <element ref="SOIIr" uid="273"><![CDATA[<p><span>Invented text 143</span></p><ul><li>point 143a</li><li>point 143b</li></ul>]]></element>
+        <element ref="SOIFr" uid="274"><![CDATA[<p><span>Invented text 144</span></p><ul><li>point 144a</li><li>point 144b</li></ul>]]></element>
+       </grp>
+      </row>
+      <row uid="x">
+       <grp>
+        <element ref="SOITYP" uid="275">16</element>
+        <element ref="SOISD" uid="276"><![CDATA[Invented line 146]]></element>
+        <element ref="SOIS" uid="277"><![CDATA[Invented line 147]]></element>
+        <element ref="SOIVB" uid="278">1148.50</element>
+        <element ref="SOIV" uid="279">1149.50</element>
+        <element ref="SOIVIr" uid="280">1150.50</element>
+        <element ref="SOIVFr" uid="281">1151.50</element>
+        <element ref="SOICo" uid="282"><![CDATA[<p><span>Invented text 152</span></p><ul><li>point 152a</li><li>point 152b</li></ul>]]></element>
+        <element ref="SOIIr" uid="283"><![CDATA[<p><span>Invented text 153</span></p><ul><li>point 153a</li><li>point 153b</li></ul>]]></element>
+        <element ref="SOIFr" uid="284"><![CDATA[<p><span>Invented text 154</span></p><ul><li>point 154a</li><li>point 154b</li></ul>]]></element>
+       </grp>
+      </row>
+     </data>
+    </element>
+   </chapter>
+   <chapter label="11657" group="RESULT" name="chapter73">
+    <element ref="RT" uid="285"><![CDATA[Invented line 155]]></element>
+    <element ref="RESULT_TAB" uid="286">
+     <data>
+      <row uid="271">
+       <element ref="RS" uid="287">1</element>
+       <element ref="RSSN" uid="288">14.1,2.9</element>
+       <element ref="RAm" uid="289">1158.50</element>
+       <element ref="RAmFr" uid="290">1159.50</element>
+      </row>
+      <row uid="276">
+       <element ref="RI" uid="291">
+        <data>
+         <row uid="x">
+          <grp>
+           <element ref="RITYP" uid="292">1.12</element>
+           <element ref="RIKR" uid="293">13.8.1</element>
+           <element ref="RISD" uid="294"><![CDATA[Invented line 162]]></element>
+           <element ref="RIS" uid="295"><![CDATA[Invented line 163]]></element>
+           <element ref="RISFr" uid="296"><![CDATA[Invented line 164]]></element>
+           <element ref="RIB" uid="297">1165.50</element>
+           <element ref="RIT" uid="298">1166.50</element>
+           <element ref="RITIr" uid="299">1167.50</element>
+           <element ref="RITFr" uid="300">1168.50</element>
+           <element ref="RIPC" uid="301"><![CDATA[<p><span>Invented text 169</span></p><ul><li>point 169a</li><li>point 169b</li></ul>]]></element>
+          </grp>
+         </row>
+         <row uid="x">
+          <grp>
+           <element ref="RITYP" uid="302">1.5</element>
+           <element ref="RIKR" uid="303">3.16.1</element>
+           <element ref="RISD" uid="304"><![CDATA[Invented line 172]]></element>
+           <element ref="RIS" uid="305"><![CDATA[Invented line 173]]></element>
+           <element ref="RISFr" uid="306"><![CDATA[Invented line 174]]></element>
+           <element ref="RIB" uid="307">1175.50</element>
+           <element ref="RIT" uid="308">1176.50</element>
+           <element ref="RITIr" uid="309">1177.50</element>
+           <element ref="RITFr" uid="310">1178.50</element>
+           <element ref="RIPC" uid="311"><![CDATA[<p><span>Invented text 179</span></p><ul><li>point 179a</li><li>point 179b</li></ul>]]></element>
+          </grp>
+         </row>
+        </data>
+       </element>
+       <element ref="RICo" uid="312"><![CDATA[<p><span>Invented text 180</span></p><ul><li>point 180a</li><li>point 180b</li></ul>]]></element>
+       <element ref="RIIr" uid="313"><![CDATA[<p><span>Invented text 181</span></p><ul><li>point 181a</li><li>point 181b</li></ul>]]></element>
+       <element ref="RIFr" uid="314"><![CDATA[<p><span>Invented text 182</span></p><ul><li>point 182a</li><li>point 182b</li></ul>]]></element>
+      </row>
+      <row uid="336">
+       <element ref="RA" uid="315">
+        <data>
+         <row uid="x">
+          <grp>
+           <element ref="RASD" uid="316"><![CDATA[Invented line 183]]></element>
+           <element ref="RALD" uid="317"><![CDATA[<p><span>Invented text 184</span></p><ul><li>point 184a</li><li>point 184b</li></ul>]]></element>
+           <element ref="RAFr" uid="318"><![CDATA[<p><span>Invented text 185</span></p><ul><li>point 185a</li><li>point 185b</li></ul>]]></element>
+          </grp>
+         </row>
+         <row uid="x">
+          <grp>
+           <element ref="RASD" uid="319"><![CDATA[Invented line 186]]></element>
+           <element ref="RALD" uid="320"><![CDATA[<p><span>Invented text 187</span></p><ul><li>point 187a</li><li>point 187b</li></ul>]]></element>
+           <element ref="RAFr" uid="321"><![CDATA[<p><span>Invented text 188</span></p><ul><li>point 188a</li><li>point 188b</li></ul>]]></element>
+          </grp>
+         </row>
+        </data>
+       </element>
+       <element ref="RIr" uid="322"><![CDATA[<p><span>Invented text 189</span></p><ul><li>point 189a</li><li>point 189b</li></ul>]]></element>
+      </row>
+     </data>
+    </element>
+    <element ref="RFr" uid="323"><![CDATA[<p><span>Invented text 190</span></p><ul><li>point 190a</li><li>point 190b</li></ul>]]></element>
+   </chapter>
+   <chapter label="11503" name="chapter74">
+    <element ref="PRE" uid="324"><![CDATA[<p><span>Invented text 191</span></p><ul><li>point 191a</li><li>point 191b</li></ul>]]></element>
+    <element ref="AR" uid="325"><![CDATA[<p><span>Invented text 192</span></p><ul><li>point 192a</li><li>point 192b</li></ul>]]></element>
+    <element ref="CM" uid="326"><![CDATA[<p><span>Invented text 193</span></p><ul><li>point 193a</li><li>point 193b</li></ul>]]></element>
+    <element ref="PREIr" uid="327"><![CDATA[<p><span>Invented text 194</span></p><ul><li>point 194a</li><li>point 194b</li></ul>]]></element>
+   </chapter>
+   <chapter label="11414" name="chapter8">
+    <element ref="heading521" uid="328"/>
+    <element ref="SM_GAA" uid="329">1</element>
+    <element ref="SM_GAACo" uid="330"><![CDATA[<p><span>Invented text 196</span></p><ul><li>point 196a</li><li>point 196b</li></ul>]]></element>
+    <element ref="SM_ADA" uid="331">1</element>
+    <element ref="SM_ADACo" uid="332"><![CDATA[<p><span>Invented text 198</span></p><ul><li>point 198a</li><li>point 198b</li></ul>]]></element>
+    <element ref="SM_PMNE" uid="333">1</element>
+    <element ref="SM_PMNECo" uid="334"><![CDATA[<p><span>Invented text 200</span></p><ul><li>point 200a</li><li>point 200b</li></ul>]]></element>
+    <element ref="SM_AP" uid="335">1</element>
+    <element ref="SM_APCo" uid="336"><![CDATA[<p><span>Invented text 202</span></p><ul><li>point 202a</li><li>point 202b</li></ul>]]></element>
+    <element ref="SM_IM" uid="337">0</element>
+    <element ref="RMCoIr" uid="338"><![CDATA[<p><span>Invented text 204</span></p><ul><li>point 204a</li><li>point 204b</li></ul>]]></element>
+   </chapter>
+   <chapter label="12212" name="chapter9">
+    <element ref="COME" uid="339"><![CDATA[<p><span>Invented text 205</span></p><ul><li>point 205a</li><li>point 205b</li></ul>]]></element>
+    <element ref="MO" uid="340"><![CDATA[<p><span>Invented text 206</span></p><ul><li>point 206a</li><li>point 206b</li></ul>]]></element>
+    <element ref="ReMeY" uid="341">0</element>
+    <element ref="instructions84" uid="342"/>
+    <element ref="heading82" uid="343"/>
+    <element ref="IEVY" uid="344">1</element>
+    <element ref="EEVY" uid="345">1</element>
+    <element ref="EAUDY" uid="346">1</element>
+    <element ref="TORD" uid="347"><![CDATA[<p><span>Invented text 211</span></p><ul><li>point 211a</li><li>point 211b</li></ul>]]></element>
+    <element ref="STUY" uid="348">1</element>
+    <element ref="STUCo" uid="349"><![CDATA[<p><span>Invented text 213</span></p><ul><li>point 213a</li><li>point 213b</li></ul>]]></element>
+    <element ref="annex821" uid="350"/>
+    <element ref="MOIr" uid="351"><![CDATA[<p><span>Invented text 214</span></p><ul><li>point 214a</li><li>point 214b</li></ul>]]></element>
+   </chapter>
+   <chapter label="11717" name="chapter10">
+    <element ref="HR" uid="352"><![CDATA[<p><span>Invented text 215</span></p><ul><li>point 215a</li><li>point 215b</li></ul>]]></element>
+    <element ref="HRIr" uid="353"><![CDATA[<p><span>Invented text 216</span></p><ul><li>point 216a</li><li>point 216b</li></ul>]]></element>
+    <element ref="EAVY" uid="354">1</element>
+    <element ref="heading103" uid="355"/>
+    <element ref="LOG_SUP" uid="356">1</element>
+    <element ref="LOG_SUPCo" uid="357"><![CDATA[<p><span>Invented text 219</span></p><ul><li>point 219a</li><li>point 219b</li></ul>]]></element>
+    <element ref="LOG_SUPIrCo" uid="358"><![CDATA[<p><span>Invented text 220</span></p><ul><li>point 220a</li><li>point 220b</li></ul>]]></element>
+    <element ref="LOG_CHAL" uid="359">1</element>
+    <element ref="LOG_CHALCo" uid="360"><![CDATA[<p><span>Invented text 222</span></p><ul><li>point 222a</li><li>point 222b</li></ul>]]></element>
+    <element ref="LOG_CHALIrCo" uid="361"><![CDATA[<p><span>Invented text 223</span></p><ul><li>point 223a</li><li>point 223b</li></ul>]]></element>
+    <element ref="heading65" uid="362"/>
+    <element ref="annex65" uid="363"/>
+    <element ref="IPY" uid="364">1</element>
+    <element ref="IPYCo" uid="365"><![CDATA[<p><span>Invented text 225</span></p><ul><li>point 225a</li><li>point 225b</li></ul>]]></element>
+    <element ref="IP" uid="366">
+     <data>
+      <row uid="x">
+       <grp>
+        <element ref="IPTYP" uid="367">0</element>
+        <element ref="IPN" uid="368"><![CDATA[Invented line 227]]></element>
+        <element ref="IPA" uid="369"><![CDATA[<p><span>Invented text 228</span></p><ul><li>point 228a</li><li>point 228b</li></ul>]]></element>
+        <element ref="IPST" uid="370">NNPO</element>
+        <element ref="IPLNAY" uid="371">1</element>
+        <element ref="IPLNACo" uid="372"><![CDATA[<p><span>Invented text 231</span></p><ul><li>point 231a</li><li>point 231b</li></ul>]]></element>
+        <element ref="IPCo" uid="373"><![CDATA[<p><span>Invented text 232</span></p><ul><li>point 232a</li><li>point 232b</li></ul>]]></element>
+        <element ref="IPID" uid="374">9001</element>
+        <element ref="IPAm" uid="375">1234.50</element>
+        <element ref="IPAmFr" uid="376">1235.50</element>
+        <element ref="IP_VAL" uid="377"><![CDATA[<p><span>Invented text 236</span></p><ul><li>point 236a</li><li>point 236b</li></ul>]]></element>
+        <element ref="IP_VALFr" uid="378"><![CDATA[<p><span>Invented text 237</span></p><ul><li>point 237a</li><li>point 237b</li></ul>]]></element>
+        <element ref="IPLNAFDY" uid="379">1</element>
+        <element ref="IPLNAFDYFr" uid="380">1</element>
+        <element ref="IPLNAIDCAm" uid="381">1240.50</element>
+        <element ref="IPLNAIDCCo" uid="382"><![CDATA[<p><span>Invented text 241</span></p><ul><li>point 241a</li><li>point 241b</li></ul>]]></element>
+        <element ref="IPLNAIDCAmFr" uid="383">1242.50</element>
+        <element ref="IPLNAIDCCoFr" uid="384"><![CDATA[<p><span>Invented text 243</span></p><ul><li>point 243a</li><li>point 243b</li></ul>]]></element>
+        <element ref="IPAV_IP" uid="385"><![CDATA[<p><span>Invented text 244</span></p><ul><li>point 244a</li><li>point 244b</li></ul>]]></element>
+        <element ref="IPLNACAPA" uid="386"><![CDATA[<p><span>Invented text 245</span></p><ul><li>point 245a</li><li>point 245b</li></ul>]]></element>
+        <element ref="IPCRD_IP" uid="387"><![CDATA[<p><span>Invented text 246</span></p><ul><li>point 246a</li><li>point 246b</li></ul>]]></element>
+        <element ref="IPLEVEL" uid="388">1</element>
+        <element ref="IP_IP_Ir" uid="389"><![CDATA[<p><span>Invented text 248</span></p><ul><li>point 248a</li><li>point 248b</li></ul>]]></element>
+        <element ref="IPFr" uid="390"><![CDATA[<p><span>Invented text 249</span></p><ul><li>point 249a</li><li>point 249b</li></ul>]]></element>
+       </grp>
+      </row>
+      <row uid="x">
+       <grp>
+        <element ref="IPTYP" uid="391">1</element>
+        <element ref="IPN" uid="392"><![CDATA[Invented line 251]]></element>
+        <element ref="IPA" uid="393"><![CDATA[<p><span>Invented text 252</span></p><ul><li>point 252a</li><li>point 252b</li></ul>]]></element>
+        <element ref="IPST" uid="394">LA</element>
+        <element ref="IPLNAY" uid="395">0</element>
+        <element ref="IPLNACo" uid="396"><![CDATA[<p><span>Invented text 255</span></p><ul><li>point 255a</li><li>point 255b</li></ul>]]></element>
+        <element ref="IPCo" uid="397"><![CDATA[<p><span>Invented text 256</span></p><ul><li>point 256a</li><li>point 256b</li></ul>]]></element>
+        <element ref="IPID" uid="398">9002</element>
+        <element ref="IPAm" uid="399">1258.50</element>
+        <element ref="IPAmFr" uid="400">1259.50</element>
+        <element ref="IP_VAL" uid="401"><![CDATA[<p><span>Invented text 260</span></p><ul><li>point 260a</li><li>point 260b</li></ul>]]></element>
+        <element ref="IP_VALFr" uid="402"><![CDATA[<p><span>Invented text 261</span></p><ul><li>point 261a</li><li>point 261b</li></ul>]]></element>
+        <element ref="IPLNAFDY" uid="403">0</element>
+        <element ref="IPLNAFDYFr" uid="404">0</element>
+        <element ref="IPLNAIDCAm" uid="405">1264.50</element>
+        <element ref="IPLNAIDCCo" uid="406"><![CDATA[<p><span>Invented text 265</span></p><ul><li>point 265a</li><li>point 265b</li></ul>]]></element>
+        <element ref="IPLNAIDCAmFr" uid="407">1266.50</element>
+        <element ref="IPLNAIDCCoFr" uid="408"><![CDATA[<p><span>Invented text 267</span></p><ul><li>point 267a</li><li>point 267b</li></ul>]]></element>
+        <element ref="IPAV_IP" uid="409"><![CDATA[<p><span>Invented text 268</span></p><ul><li>point 268a</li><li>point 268b</li></ul>]]></element>
+        <element ref="IPLNACAPA" uid="410"><![CDATA[<p><span>Invented text 269</span></p><ul><li>point 269a</li><li>point 269b</li></ul>]]></element>
+        <element ref="IPCRD_IP" uid="411"><![CDATA[<p><span>Invented text 270</span></p><ul><li>point 270a</li><li>point 270b</li></ul>]]></element>
+        <element ref="IPLEVEL" uid="412">2</element>
+        <element ref="IP_IP_Ir" uid="413"><![CDATA[<p><span>Invented text 272</span></p><ul><li>point 272a</li><li>point 272b</li></ul>]]></element>
+        <element ref="IPFr" uid="414"><![CDATA[<p><span>Invented text 273</span></p><ul><li>point 273a</li><li>point 273b</li></ul>]]></element>
+       </grp>
+      </row>
+     </data>
+    </element>
+    <element ref="IPIr" uid="415"><![CDATA[<p><span>Invented text 274</span></p><ul><li>point 274a</li><li>point 274b</li></ul>]]></element>
+   </chapter>
+   <chapter label="11449" name="chapter11">
+    <element ref="FCRD" uid="416"><![CDATA[<p><span>Invented text 275</span></p><ul><li>point 275a</li><li>point 275b</li></ul>]]></element>
+    <element ref="heading72" uid="417"/>
+    <element ref="AliUnY" uid="418">1</element>
+    <element ref="AliFaY" uid="419">1</element>
+    <element ref="AliRcY" uid="420">1</element>
+    <element ref="AliOtY" uid="421">1</element>
+    <element ref="AliOt" uid="422"><![CDATA[<p><span>Invented text 280</span></p><ul><li>point 280a</li><li>point 280b</li></ul>]]></element>
+    <element ref="CRDNLA" uid="423"><![CDATA[<p><span>Invented text 281</span></p><ul><li>point 281a</li><li>point 281b</li></ul>]]></element>
+    <element ref="CRDES" uid="424"><![CDATA[<p><span>Invented text 282</span></p><ul><li>point 282a</li><li>point 282b</li></ul>]]></element>
+    <element ref="FCRDIr" uid="425"><![CDATA[<p><span>Invented text 283</span></p><ul><li>point 283a</li><li>point 283b</li></ul>]]></element>
+   </chapter>
+   <chapter label="11244" name="chapter12">
+    <element ref="heading91" uid="426"/>
+    <element ref="headingA" uid="427"/>
+    <element ref="VISA1Y_2021" uid="428">1</element>
+    <element ref="VISA2Y_2021" uid="429">1</element>
+    <element ref="VISA3Y_2021" uid="430">1</element>
+    <element ref="VISA4Y_2021" uid="431">1</element>
+    <element ref="VISA5Y_2021" uid="432">1</element>
+    <element ref="instructions12" uid="433"/>
+    <element ref="VISACo" uid="434"><![CDATA[<p><span>Invented text 289</span></p><ul><li>point 289a</li><li>point 289b</li></ul>]]></element>
+    <element ref="headingB" uid="435"/>
+    <element ref="VISB1Y_2021" uid="436">1</element>
+    <element ref="VISB2Y_2021" uid="437">1</element>
+    <element ref="VISB3Y_2021" uid="438">1</element>
+    <element ref="VISB4Y_2021" uid="439">1</element>
+    <element ref="VISB5Y_2021" uid="440">1</element>
+    <element ref="VISB6Y_2021" uid="441">1</element>
+    <element ref="VISB7Y_2021" uid="442">1</element>
+    <element ref="VISB8Y_2021" uid="443">1</element>
+    <element ref="VISBCo" uid="444"><![CDATA[<p><span>Invented text 298</span></p><ul><li>point 298a</li><li>point 298b</li></ul>]]></element>
+    <element ref="VISY" uid="445">0</element>
+    <element ref="annex92" uid="446"/>
+    <element ref="VISCOMIr" uid="447"><![CDATA[<p><span>Invented text 300</span></p><ul><li>point 300a</li><li>point 300b</li></ul>]]></element>
+   </chapter>
+   <chapter label="11993" name="chapter13">
+    <element ref="table101" uid="448">
+     <data>
+      <row uid="437">
+       <grp>
+        <element ref="table101_empty" uid="449"/>
+        <element ref="table101_TH_1" uid="450"/>
+        <element ref="table101_TH_2" uid="451"/>
+        <element ref="table101_TH_3" uid="452"/>
+        <element ref="table101_TH_4" uid="453"/>
+        <element ref="table101_TH_5" uid="454"/>
+       </grp>
+      </row>
+      <row uid="444">
+       <grp>
+        <element ref="table101_L_1" uid="455"/>
+        <element ref="DCRq" uid="456">1301.50</element>
+        <element ref="DCMr" uid="457">1302.50</element>
+        <element ref="DCIr" uid="458">1303.50</element>
+        <element ref="DCFr" uid="459">1304.50</element>
+        <element ref="DCFU" uid="460">1305.50</element>
+       </grp>
+      </row>
+      <row uid="451">
+       <grp>
+        <element ref="table101_L_2" uid="461"/>
+        <element ref="IDCRqProc" uid="462">1306.50</element>
+        <element ref="IDCMrProc" uid="463">1307.50</element>
+        <element ref="IDCIrProc" uid="464">1308.50</element>
+        <element ref="IDCFrProc" uid="465">1309.50</element>
+        <element ref="IDCFUProc" uid="466">1310.50</element>
+       </grp>
+      </row>
+      <row uid="458">
+       <grp>
+        <element ref="table101_L_3" uid="467"/>
+        <element ref="IDCRq" uid="468">1311.50</element>
+        <element ref="IDCMr" uid="469">1312.50</element>
+        <element ref="IDCIr" uid="470">1313.50</element>
+        <element ref="IDCFr" uid="471">1314.50</element>
+        <element ref="IDCFU" uid="472">1315.50</element>
+       </grp>
+      </row>
+      <row uid="465">
+       <grp>
+        <element ref="table101_L_4" uid="473"/>
+        <element ref="TCRq" uid="474">1316.50</element>
+        <element ref="TCMr" uid="475">1317.50</element>
+        <element ref="TCIr" uid="476">1318.50</element>
+        <element ref="TCFr" uid="477">1319.50</element>
+        <element ref="TCFU" uid="478">1320.50</element>
+       </grp>
+      </row>
+     </data>
+    </element>
+    <element ref="costs_msg" uid="479"/>
+    <element ref="table102" uid="480">
+     <data>
+      <row uid="474">
+       <grp>
+        <element ref="table102_empty" uid="481"/>
+        <element ref="table102_TH_1" uid="482"/>
+        <element ref="table102_TH_2" uid="483"/>
+        <element ref="table102_TH_3" uid="484"/>
+        <element ref="table102_TH_4" uid="485"/>
+        <element ref="table102_TH_5" uid="486"/>
+       </grp>
+      </row>
+      <row uid="481">
+       <grp>
+        <element ref="table102_L_1" uid="487"/>
+        <element ref="SCRq" uid="488">1321.50</element>
+        <element ref="SCMr" uid="489">1322.50</element>
+        <element ref="SCIr" uid="490">1323.50</element>
+        <element ref="SCFr" uid="491">1324.50</element>
+        <element ref="SC_EMP" uid="492"/>
+       </grp>
+      </row>
+     </data>
+    </element>
+    <element ref="table103" uid="493">
+     <data>
+      <row uid="489">
+       <grp>
+        <element ref="table103_empty" uid="494"/>
+        <element ref="table103_TH_1" uid="495"/>
+        <element ref="table103_TH_2" uid="496"/>
+        <element ref="table103_TH_3" uid="497"/>
+        <element ref="table103_TH_4" uid="498"/>
+        <element ref="table103_TH_5" uid="499"/>
+       </grp>
+      </row>
+      <row uid="496">
+       <grp>
+        <element ref="table103_L_1" uid="500"/>
+        <element ref="DRAmRq" uid="501">1325.50</element>
+        <element ref="DRAmMr" uid="502">1326.50</element>
+        <element ref="DRAm_EMP" uid="503"/>
+        <element ref="DRAmFr" uid="504">1327.50</element>
+        <element ref="DRAmFU" uid="505">1328.50</element>
+       </grp>
+      </row>
+      <row uid="503">
+       <grp>
+        <element ref="table103_L_2" uid="506"/>
+        <element ref="HOAmRq" uid="507">1329.50</element>
+        <element ref="HOAmMr" uid="508">1330.50</element>
+        <element ref="HOA_EMP" uid="509"/>
+        <element ref="HOAmFr" uid="510">1331.50</element>
+        <element ref="HOAmFU" uid="511">1332.50</element>
+       </grp>
+      </row>
+      <row uid="510">
+       <grp>
+        <element ref="table103_L_3" uid="512"/>
+        <element ref="ODAmRq" uid="513">1333.50</element>
+        <element ref="ODAmMr" uid="514">1334.50</element>
+        <element ref="ODA_EMP" uid="515"/>
+        <element ref="ODAmFr" uid="516">1335.50</element>
+        <element ref="ODAmFU" uid="517">1336.50</element>
+       </grp>
+      </row>
+      <row uid="517">
+       <grp>
+        <element ref="table103_L_4" uid="518"/>
+        <element ref="BFAmRq" uid="519"/>
+        <element ref="BFAmMr" uid="520"/>
+        <element ref="BFA_EMP" uid="521"/>
+        <element ref="BFAmFr" uid="522">1337.50</element>
+        <element ref="BFAmFU" uid="523">1338.50</element>
+       </grp>
+      </row>
+      <row uid="524">
+       <grp>
+        <element ref="table103_L_5" uid="524"/>
+        <element ref="ECAmRq" uid="525">1339.50</element>
+        <element ref="ECAmMr" uid="526">1340.50</element>
+        <element ref="ECA_EMP" uid="527"/>
+        <element ref="ECAmFr" uid="528">1341.50</element>
+        <element ref="ECAmFU" uid="529">1342.50</element>
+       </grp>
+      </row>
+      <row uid="531">
+       <grp>
+        <element ref="table103_L_6" uid="530"/>
+        <element ref="TFprocRQ" uid="531">1343.50</element>
+        <element ref="TFprocMR" uid="532">1344.50</element>
+        <element ref="TFproc_EMP" uid="533"/>
+        <element ref="TFprocFR" uid="534">1345.50</element>
+        <element ref="TFprocFU" uid="535">1346.50</element>
+       </grp>
+      </row>
+      <row uid="538">
+       <grp>
+        <element ref="table103_L_7" uid="536"/>
+        <element ref="TFRq" uid="537">1347.50</element>
+        <element ref="TFMr" uid="538">1348.50</element>
+        <element ref="TFM_EMP" uid="539"/>
+        <element ref="TFFr" uid="540">1349.50</element>
+        <element ref="TFFU" uid="541">1350.50</element>
+       </grp>
+      </row>
+     </data>
+    </element>
+    <element ref="FIN100Co" uid="542"><![CDATA[<p><span>Invented text 351</span></p><ul><li>point 351a</li><li>point 351b</li></ul>]]></element>
+    <element ref="annex102" uid="543"/>
+    <element ref="CIK" uid="544"><![CDATA[<p><span>Invented text 352</span></p><ul><li>point 352a</li><li>point 352b</li></ul>]]></element>
+    <element ref="COFINOD" uid="545"><![CDATA[<p><span>Invented text 353</span></p><ul><li>point 353a</li><li>point 353b</li></ul>]]></element>
+    <element ref="VATY" uid="546">1</element>
+    <element ref="VATCo" uid="547"><![CDATA[<p><span>Invented text 355</span></p><ul><li>point 355a</li><li>point 355b</li></ul>]]></element>
+    <element ref="HQstaff" uid="548">1</element>
+    <element ref="HQstaffCo" uid="549"><![CDATA[<p><span>Invented text 357</span></p><ul><li>point 357a</li><li>point 357b</li></ul>]]></element>
+   </chapter>
+   <chapter label="11230" name="chapter14">
+    <element ref="SPD" uid="550">
+     <data>
+      <row uid="x">
+       <grp>
+        <element ref="SPDN" uid="551"><![CDATA[<p><span>Invented text 358</span></p><ul><li>point 358a</li><li>point 358b</li></ul>]]></element>
+       </grp>
+      </row>
+      <row uid="x">
+       <grp>
+        <element ref="SPDN" uid="552"><![CDATA[<p><span>Invented text 359</span></p><ul><li>point 359a</li><li>point 359b</li></ul>]]></element>
+       </grp>
+      </row>
+     </data>
+    </element>
+    <element ref="der_perm" uid="553"><![CDATA[<dd>Container line 360a</dd><dd>Container line 360b</dd>]]></element>
+   </chapter>
+   <chapter label="11202" name="chapter15">
+    <element ref="LR" uid="554">9001</element>
+    <element ref="HOR" uid="555">
+     <data>
+      <tpl uid="{{HOR_0}}">
+       <grp>
+        <element ref="HORN" uid="{{HOR_0}}"><![CDATA[Invented line 362]]></element>
+        <element ref="HOROL" uid="{{HOR_0}}"><![CDATA[Invented line 363]]></element>
+        <element ref="HORP" uid="{{HOR_0}}"><![CDATA[Invented line 364]]></element>
+        <element ref="HORE" uid="{{HOR_0}}"><![CDATA[Invented line 365]]></element>
+       </grp>
+      </tpl>
+      <row uid="x">
+       <grp>
+        <element ref="HORN" uid="556"><![CDATA[Invented line 366]]></element>
+        <element ref="HOROL" uid="557"><![CDATA[Invented line 367]]></element>
+        <element ref="HORP" uid="558"><![CDATA[Invented line 368]]></element>
+        <element ref="HORE" uid="559"><![CDATA[Invented line 369]]></element>
+       </grp>
+      </row>
+      <row uid="x">
+       <grp>
+        <element ref="HORN" uid="560"><![CDATA[Invented line 370]]></element>
+        <element ref="HOROL" uid="561"><![CDATA[Invented line 371]]></element>
+        <element ref="HORP" uid="562"><![CDATA[Invented line 372]]></element>
+        <element ref="HORE" uid="563"><![CDATA[Invented line 373]]></element>
+       </grp>
+      </row>
+     </data>
+    </element>
+   </chapter>
+   <chapter label="11133" name="chapter16">
+    <element ref="HOCo" uid="564"><![CDATA[<p><span>Invented text 374</span></p><ul><li>point 374a</li><li>point 374b</li></ul>]]></element>
+    <element ref="HOCoIr" uid="565"><![CDATA[<p><span>Invented text 375</span></p><ul><li>point 375a</li><li>point 375b</li></ul>]]></element>
+   </chapter>
+   <chapter label="11131" m="CUSTOM"/>
+   <chapter label="11130" name="chapter18">
+    <element ref="mannex18" uid="566"><![CDATA[<dd>Container line 376a</dd><dd>Container line 376b</dd>]]></element>
+    <element ref="mannex_info" uid="567"/>
+   </chapter>
+  </chapters>
+ </edoc>
+</project>

@@ -5,6 +5,8 @@ let pyodideReady = false;
 
 const fileInput = document.getElementById('xmlFile');
 const formatSelect = document.getElementById('format');
+const guidelinesGroup = document.getElementById('guidelinesGroup');
+const guidelinesCheckbox = document.getElementById('guidelines');
 const convertBtn = document.getElementById('convertBtn');
 const status = document.getElementById('status');
 
@@ -26,6 +28,12 @@ async function initPyodide() {
         // Install python-docx and esf-convert from PyPI
         await micropip.install('python-docx');
         await micropip.install('esf-convert');
+
+        // Optional tips and the completeness check need esf-convert > 1.1.1
+        guidelinesGroup.hidden = !pyodide.runPython(`
+import esf_convert.cli
+hasattr(esf_convert.cli, 'find_missing_answers')
+        `);
 
         pyodideReady = true;
         updateButtonState();
@@ -69,31 +77,42 @@ convertBtn.addEventListener('click', async () => {
         // Pass to Python
         pyodide.globals.set('xml_bytes', uint8Array);
         pyodide.globals.set('output_format', format);
+        pyodide.globals.set('include_guidelines', guidelinesCheckbox.checked);
 
         const result = await pyodide.runPythonAsync(`
+from esf_convert import cli
 from esf_convert.cli import parse_esf_xml, generate_markdown, generate_docx
 
 # Parse the XML bytes directly (supported in esf-convert >= 0.2.0)
 data = parse_esf_xml(bytes(xml_bytes))
+
+# Older releases have neither optional tips nor the completeness check
+options = {}
+problems = 0
+if hasattr(cli, 'find_missing_answers'):
+    options['include_guidelines'] = include_guidelines
+    problems = len(cli.find_missing_answers(data)) + len(data['warnings'])
 
 # Get a suggested filename from the reference number
 ref = data.get('metadata', {}).get('edoc_ref', 'output')
 base_filename = ref.replace('/', '_').replace('\\\\', '_')
 
 if output_format == 'md':
-    md_text = generate_markdown(data)
+    md_text = generate_markdown(data, **options)
     result = (
         md_text.encode('utf-8'),
         f"{base_filename}.md",
-        'text/markdown'
+        'text/markdown',
+        problems
     )
 else:
     # generate_docx returns bytes when output_path is None (esf-convert >= 0.2.0)
-    docx_bytes = generate_docx(data)
+    docx_bytes = generate_docx(data, **options)
     result = (
         docx_bytes,
         f"{base_filename}.docx",
-        'application/vnd.openxmlformats-officedocument.wordprocessingml.document'
+        'application/vnd.openxmlformats-officedocument.wordprocessingml.document',
+        problems
     )
 result
         `);
@@ -102,6 +121,7 @@ result
         const outputBytes = result.get(0);
         const filename = result.get(1);
         const mimeType = result.get(2);
+        const problems = result.get(3);
 
         // Convert Python bytes to JavaScript Uint8Array
         const jsBytes = outputBytes.toJs();
@@ -109,7 +129,11 @@ result
         // Trigger download
         downloadFile(jsBytes, filename, mimeType);
 
-        setStatus('success', 'Conversion complete! Download started.');
+        if (problems) {
+            setStatus('loading', `Download started, but ${problems} filled-in field(s) may be missing or incomplete. Please check the result against the form.`);
+        } else {
+            setStatus('success', 'Conversion complete! Download started.');
+        }
 
     } catch (error) {
         setStatus('error', 'Conversion failed: ' + error.message);
