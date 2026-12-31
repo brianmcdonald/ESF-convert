@@ -1,4 +1,5 @@
 from contextlib import redirect_stderr, redirect_stdout
+from copy import deepcopy
 from io import BytesIO, StringIO
 from pathlib import Path
 from tempfile import TemporaryDirectory
@@ -307,6 +308,60 @@ class FullFormTests(unittest.TestCase):
             self.assertNotIn("The numeric data introduced in this chapter", output)
             self.assertIn("Start date", output)
         self.assertLess(len(markdown), len(self.markdown))
+
+
+class MultipleCountryTests(unittest.TestCase):
+    @classmethod
+    def setUpClass(cls):
+        root = etree.parse(str(FULL_FORM)).getroot()
+        area = next(c for c in root.iter("chapter") if c.get("group") == "AREA")
+        for _ in range(5):
+            area.addnext(deepcopy(area))
+        codes = [
+            option.findtext("val")
+            for dictionary in root.iter("dic") if dictionary.get("ref") == "2061"
+            for option in dictionary.findall("data")
+        ]
+        countries = [e for e in root.iter("element") if e.get("ref") == "AreaGeo_CTR"]
+        for element, code in zip(countries, codes):
+            element.text = code
+        cls.data = parse_esf_xml(etree.tostring(root))
+
+    def test_chapter_is_printed_once_with_the_countries_below_it(self):
+        document = Document(BytesIO(generate_docx(self.data)))
+        headings = [
+            (int(p.style.name[-1]), p.text)
+            for p in document.paragraphs if p.style.name.startswith("Heading")
+        ]
+        self.assertEqual(
+            [text for level, text in headings if level == 1 and text.startswith("2.")],
+            ["2. Project Data Overview by Country"],
+        )
+        countries = [text for level, text in headings if text.startswith("Country ")]
+        self.assertEqual(len(set(countries)), 6)
+        self.assertRegex(countries[1], r"^Country 2 of 6: \w+")
+        levels = {
+            prefix: [level for level, text in headings if text.startswith(prefix)]
+            for prefix in ("Country ", "2.1. ", "2.1.1. ", "3.1. ")
+        }
+        self.assertEqual(levels["Country "], [2] * 6)
+        self.assertEqual(levels["2.1. "], [3] * 6)
+        self.assertEqual(levels["2.1.1. "], [4] * 6)
+        self.assertEqual(levels["3.1. "], [2])
+
+    def test_markdown_has_the_same_structure(self):
+        markdown = generate_markdown(self.data)
+        self.assertEqual(len(re.findall(r"(?m)^## 2\. ", markdown)), 1)
+        self.assertEqual(len(re.findall(r"(?m)^### Country \d of 6: ", markdown)), 6)
+        self.assertEqual(len(re.findall(r"(?m)^#### 2\.1\. ", markdown)), 6)
+
+    def test_nothing_is_lost(self):
+        self.assertEqual(find_missing_answers(self.data), [])
+
+    def test_a_single_country_has_no_extra_level(self):
+        markdown = generate_markdown(parse_esf_xml(FULL_FORM))
+        self.assertNotIn("Country 1 of 1", markdown)
+        self.assertIn("\n### 2.1. ", markdown)
 
 
 class RichTextTests(unittest.TestCase):

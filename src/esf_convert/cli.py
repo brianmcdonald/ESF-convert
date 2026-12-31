@@ -716,6 +716,8 @@ def parse_esf_xml(xml_source: Path | bytes) -> dict:
                 'label_ref': chapter.get('label', ''),
                 'name': name,
                 'title': title,
+                'group': chapter.get('group', ''),
+                'group_label': schema.labels.get(chapter.get('default_label', ''), ''),
                 'elements': elements,
                 'outcome_indicators': outcome_indicators,
             })
@@ -742,6 +744,7 @@ def parse_esf_xml(xml_source: Path | bytes) -> dict:
 class ReportDocument:
     """The converted form, independent of the output format."""
     include_guidelines: bool = True
+    indent: int = 0  # extra heading levels, for chapters repeated per country
     blocks: list = field(default_factory=list)
     printed: dict = field(default_factory=dict)  # answer source -> printed text
 
@@ -751,7 +754,7 @@ class ReportDocument:
             self.printed[source] = self.printed.get(source, '') + text
 
     def heading(self, level: int, text: str, source: int | None = None):
-        block = Heading(level, ' '.join(text.split()))
+        block = Heading(level + self.indent, ' '.join(text.split()))
         self.blocks.append(block)
         self.record(source, [block])
 
@@ -934,6 +937,14 @@ def add_results(document: ReportDocument, results: list[dict]):
         )
 
 
+def repeated_chapter_title(chapter: dict, number: int, total: int) -> str:
+    """Name one copy of a repeated chapter, such as "Country 2 of 6: Kenya"."""
+    title = f"{plain_text(chapter.get('group_label', '')) or 'Country'} {number} of {total}"
+    answers = {element['ref']: plain_text(element['content']) for element in chapter['elements']}
+    country = answers.get('AreaGeo_CTR') or answers.get('AreaGeo_NAM')
+    return f'{title}: {country}' if country else title
+
+
 def build_document(data: dict, include_guidelines: bool = True) -> ReportDocument:
     """Lay out parsed ESF data as a list of blocks."""
     document = ReportDocument(include_guidelines)
@@ -946,13 +957,25 @@ def build_document(data: dict, include_guidelines: bool = True) -> ReportDocumen
         document.heading(0, 'ECHO Single Form')
 
     results = data['results']
+    previous_group = ''
     for chapter in data['chapters']:
-        chapter_title, instructions = split_label(chapter['title'])
-        section, name = extract_section_number(chapter_title)
-        if name:
-            document.heading(1, f'{section}. {name}' if section else name)
-        document.guideline(instructions)
+        # A form for several countries repeats chapter 2 for each of them.
+        # Print the chapter once, with the countries below it.
+        group = chapter.get('group', '')
+        repeats = [c for c in data['chapters'] if group and c.get('group') == group]
+        if not group or group != previous_group:
+            chapter_title, instructions = split_label(chapter['title'])
+            section, name = extract_section_number(chapter_title)
+            if name:
+                document.heading(1, f'{section}. {name}' if section else name)
+            document.guideline(instructions)
+        previous_group = group
+        if len(repeats) > 1:
+            number = next(i for i, c in enumerate(repeats, 1) if c is chapter)
+            document.heading(2, repeated_chapter_title(chapter, number, len(repeats)))
+            document.indent = 1
         add_elements(document, chapter['elements'])
+        document.indent = 0
         if chapter.get('outcome_indicators'):
             add_outcome_indicators(document, chapter['outcome_indicators'])
         if chapter['name'] == 'chapter7' and results:
